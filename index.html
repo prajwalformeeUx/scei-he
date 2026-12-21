@@ -7,7 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/site.css?v=202612211452">
+<link rel="stylesheet" href="css/site.css?v=202612211503">
 </head>
 <body>
 
@@ -220,7 +220,7 @@
 <section class="hero">
   <img class="hero-photo" src="assets/hero.png" alt="Smiling SCEI-HE students sitting together on steps">
   <div class="hero-copy">
-    <h1>Qualify for<br>a career<span class="serif">that matters</span></h1>
+    <h1 aria-label="Qualify for a career that matters">Qualify for<br>a career<span class="serif rot" aria-hidden="true"><span class="rw">that matters</span></span></h1>
     <p class="sub">Practice-based degrees in early childhood, teaching and community services, with placements built in. Study in Melbourne or Adelaide.</p>
     <div class="hseg" role="group" aria-label="I am a">
       <button type="button" aria-pressed="true" data-type="domestic"><span class="ico" style="-webkit-mask-image:url(assets/h-user.svg);mask-image:url(assets/h-user.svg)"></span>Domestic students</button>
@@ -513,6 +513,18 @@ document.getElementById("tNext").onclick=()=>{ti++;tUpdate()};
 addEventListener("resize",tUpdate);tUpdate();
 </script>
 <script>
+// Hero headline: cycle the italic phrase (pauses while hovered or the tab is hidden)
+(function(){
+  const w=document.querySelector(".hero h1 .rw");if(!w)return;
+  const words=["that matters","in early childhood","in teaching","in social work","that changes lives"];
+  let i=0,hover=false;const h1=w.closest("h1");
+  h1.addEventListener("mouseenter",()=>hover=true);h1.addEventListener("mouseleave",()=>hover=false);
+  setInterval(()=>{
+    if(hover||document.hidden)return;
+    i=(i+1)%words.length;w.classList.add("out");
+    setTimeout(()=>{w.textContent=words[i];w.classList.remove("out");w.classList.add("in");void w.offsetWidth;w.classList.remove("in")},450);
+  },3000);
+})();
 // Hero student type: remembered for search and Browse all courses
 document.querySelectorAll(".hseg button").forEach(b=>b.addEventListener("click",()=>{
   document.querySelectorAll(".hseg button").forEach(x=>x.setAttribute("aria-pressed",x===b));
@@ -520,6 +532,6 @@ document.querySelectorAll(".hseg button").forEach(b=>b.addEventListener("click",
   document.getElementById("browseAll").href="courses.html"+(t==="international"?"?student=international":"");
 }));
 </script>
-<script src="js/site.js?v=202612211452"></script>
+<script src="js/site.js?v=202612211503"></script>
 </body>
 </html>

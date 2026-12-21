@@ -113,6 +113,11 @@ section.pad{padding-top:80px;padding-bottom:80px}
 .hero-copy{position:absolute;left:80px;top:74px;width:600px;display:flex;flex-direction:column;gap:28px}
 .hero h1{font-weight:300;font-size:84px;line-height:88px;letter-spacing:-2.1px;color:var(--primary)}
 .hero h1 .serif{font-size:91px;letter-spacing:-.91px;color:var(--accent);display:block}
+.hero h1 .rot{height:88px;white-space:nowrap}
+.hero h1 .rw{display:inline-block;transition:transform .55s cubic-bezier(.2,.7,.2,1),opacity .45s ease}
+.hero h1 .rw.out{transform:translateY(-35%);opacity:0}
+.hero h1 .rw.in{transform:translateY(35%);opacity:0;transition:none}
+@media (prefers-reduced-motion:reduce){.hero h1 .rw.out,.hero h1 .rw.in{transform:none}}
 .hero .sub{width:540px;font-weight:300;font-size:20px;line-height:31px;color:var(--text-soft)}
 .hseg{display:inline-flex;align-self:flex-start;gap:4px;padding:4px;background:#fff;border:1px solid var(--line);border-radius:999px}
 .hseg button{display:flex;align-items:center;gap:8px;padding:12px 20px;border-radius:999px;font-weight:500;font-size:15px;line-height:20px;color:var(--primary);transition:background .15s,color .15s}
