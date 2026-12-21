@@ -7,7 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/site.css?v=202612211506">
+<link rel="stylesheet" href="css/site.css?v=202612211509">
 </head>
 <body>
 
@@ -536,13 +536,13 @@ addEventListener("resize",tUpdate);tUpdate();
     const oc=[...old.children],nc=[...next.children];
     oc.forEach((c,k)=>c.animate(calm?[{opacity:1},{opacity:0}]:
       [{transform:"translateY(0)",opacity:1,filter:"blur(0)"},{transform:"translateY(-38%)",opacity:0,filter:"blur(8px)"}],
-      {duration:calm?300:480,delay:calm?0:k*16,easing:EASE_OUT,fill:"forwards"}));
+      {duration:calm?250:320,delay:calm?0:k*10,easing:EASE_OUT,fill:"forwards"}));
     const anims=nc.map((c,k)=>c.animate(calm?[{opacity:0},{opacity:1}]:
       [{transform:"translateY(42%)",opacity:0,filter:"blur(8px)"},{transform:"translateY(0)",opacity:1,filter:"blur(0)"}],
-      {duration:calm?400:760,delay:calm?200:220+k*24,easing:EASE_IN,fill:"backwards"}));
+      {duration:calm?300:500,delay:calm?150:130+k*14,easing:EASE_IN,fill:"backwards"}));
     Promise.all(anims.map(a=>a.finished)).then(()=>{old.remove();busy=false});
   }
-  (function loop(){setTimeout(()=>{if(!hover&&!document.hidden&&!busy)swap();loop()},3200)})();
+  (function loop(){setTimeout(()=>{if(!hover&&!document.hidden&&!busy)swap();loop()},2800)})();
 })();
 // Hero student type: remembered for search and Browse all courses
 document.querySelectorAll(".hseg button").forEach(b=>b.addEventListener("click",()=>{
@@ -551,6 +551,6 @@ document.querySelectorAll(".hseg button").forEach(b=>b.addEventListener("click",
   document.getElementById("browseAll").href="courses.html"+(t==="international"?"?student=international":"");
 }));
 </script>
-<script src="js/site.js?v=202612211506"></script>
+<script src="js/site.js?v=202612211509"></script>
 </body>
 </html>
