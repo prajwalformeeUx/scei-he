@@ -11,9 +11,6 @@
 <style>
 /* Page hero */
 .c-hero{border-bottom:1px solid var(--line);padding-top:32px;padding-bottom:64px;display:flex;flex-direction:column;gap:40px}
-.crumb{display:flex;align-items:center;gap:8px;font-size:14px;line-height:20px;color:var(--text-soft)}
-.crumb a:hover{text-decoration:underline}
-.crumb [aria-current]{font-weight:500;color:var(--primary)}
 .c-top{display:flex;align-items:center;gap:64px}
 .c-intro{flex:1;display:flex;flex-direction:column;gap:24px}
 .c-intro h1{font-weight:300;font-size:84px;line-height:88px;letter-spacing:-2.1px;color:var(--primary);white-space:nowrap}
@@ -25,12 +22,6 @@
 .c-fact b{font-weight:300;font-size:84px;line-height:88px;letter-spacing:-2.1px;color:var(--primary)}
 .c-fact span{font-size:14px;line-height:20px;color:var(--text)}
 .c-find{display:flex;flex-direction:column;gap:24px}
-.seg{display:inline-flex;gap:4px;padding:4px;background:#fff;border-radius:999px;align-self:flex-start}
-.seg button{display:flex;align-items:center;gap:8px;padding:10px 18px;border-radius:999px;font-weight:500;font-size:14px;line-height:20px;color:var(--primary)}
-.seg button img{width:16px;height:16px}
-.seg button[aria-pressed="true"]{background:var(--primary);color:#fff}
-.seg button[aria-pressed="true"] img{filter:brightness(0) invert(1)}
-.seg button:not([aria-pressed="true"]):hover{background:var(--tint)}
 .kw{display:flex;align-items:center;gap:12px;background:#fff;border-radius:8px;padding:6px 6px 6px 18px}
 .kw input{flex:1;border:0;outline:0;background:none;font:inherit;font-size:16px;line-height:25px;color:var(--text);padding:9.5px 0}
 .kw input::placeholder{color:var(--text-soft)}
@@ -62,22 +53,6 @@
 .sort select{appearance:none;background:#fff;border:0;border-radius:6px;padding:10px 38px 10px 14px;font:inherit;font-weight:500;font-size:14px;line-height:20px;color:var(--primary);cursor:pointer}
 .sort .sel img{position:absolute;right:14px;top:13px;pointer-events:none}
 .ccards{display:grid;grid-template-columns:1fr 1fr;gap:24px}
-.ccard{background:#fff;border-radius:8px;padding:8px;display:flex;flex-direction:column}
-.ccard .ph{height:210px;border-radius:6px;overflow:hidden}
-.ccard .ph img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
-.ccard:hover .ph img{transform:scale(1.03)}
-.ccard .body{padding:18px 12px 12px;display:flex;flex-direction:column;gap:16px;flex:1}
-.cpills{display:flex;gap:6px}
-.cpill{padding:5px 11px;border-radius:999px;font-weight:500;font-size:12px;line-height:16px;white-space:nowrap}
-.cpill.aqf{background:var(--tint);color:var(--primary)}
-.cpill.fund{border:1px solid var(--line);padding:4px 10px;color:var(--accent)}
-.cpill.closed{color:var(--text-soft)}
-.ccard h3{font-weight:300;font-size:24px;line-height:30px;letter-spacing:-.36px;color:var(--primary)}
-.cfacts{font-size:14px;line-height:20px}
-.cfacts div{display:flex;justify-content:space-between;border-top:1px solid var(--line);padding:9px 0}
-.cfacts dt{color:var(--text-soft)}
-.cfacts dd{font-weight:500;color:var(--text);text-align:right}
-.ccard .btn{align-self:flex-start;margin-top:auto}
 .empty{grid-column:1/-1;background:#fff;border-radius:8px;padding:48px;text-align:center;color:var(--text-soft);font-size:16px;line-height:25px}
 .empty h3{font-weight:300;font-size:24px;line-height:30px;color:var(--primary);margin-bottom:8px}
 .empty button{margin-top:16px;font-weight:500;color:var(--accent)}
@@ -150,7 +125,7 @@
       <div class="mega-cols">
         <div class="mega-col by-area">
           <div class="mega-col-head"><span class="mega-ic"><img src="assets/mm-cap.svg" width="16" height="16" alt=""></span><span>Education Services<small>3 courses</small></span></div>
-          <a class="mega-link" href="courses.html#finder"><span>Bachelor of Early Childhood Education (3 Years)<small>Bachelor · AQF 7</small></span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="course-details.html"><span>Bachelor of Early Childhood Education (3 Years)<small>Bachelor · AQF 7</small></span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
           <a class="mega-link" href="courses.html#finder"><span>Graduate Diploma in Early Childhood Education<small>Graduate Diploma · AQF 8</small></span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
           <a class="mega-link" href="courses.html#finder"><span>Master of Teaching (Early Childhood and Primary)<small>Master · AQF 9</small></span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
           <a class="mega-all" href="courses.html"><span>View all Education Services</span><img src="assets/mm-arrow-a.svg" width="14" height="14" alt=""></a>
@@ -405,23 +380,14 @@
   </div>
 </footer>
 
+<script src="js/courses.js"></script>
 <script>
-// Course data (from the Figma "Our courses" page)
-const COURSES=[
-  {name:"Bachelor of Early Childhood Education (3 Years)",area:"Education Services",level:"Bachelor",aqf:7,open:true,duration:"3 years FT · 6 years PT",campus:["Melbourne","Adelaide"],placement:"85 days",img:"area-education.png",alt:"Teacher leading a classroom of young children"},
-  {name:"Bachelor of Early Childhood Education (4 Years)",area:"Education Services",level:"Bachelor",aqf:7,open:false,duration:"4 years FT · 8 years PT",campus:["Melbourne","Adelaide"],placement:"85 days",img:"gallery-5.png",alt:"Educator playing with a young child"},
-  {name:"Graduate Diploma in Early Childhood Education",area:"Education Services",level:"Graduate Diploma",aqf:8,open:true,duration:"1 year FT · 2 years PT",campus:["Melbourne"],placement:"60 days",img:"course-graddip.png",alt:"Early childhood educator with children"},
-  {name:"Master of Teaching (Early Childhood and Primary)",area:"Education Services",level:"Master",aqf:9,open:true,duration:"2 years full time",campus:["Melbourne"],placement:"95 days",img:"course-mteach.png",alt:"Primary teacher in a classroom"},
-  {name:"Bachelor of Human and Community Services",area:"Human Welfare Services",level:"Bachelor",aqf:7,open:true,duration:"3 years FT · 6 years PT",campus:["Melbourne","Adelaide"],placement:"400 hours",img:"area-welfare.png",alt:"Smiling student holding books and folders"},
-  {name:"Master of Social Work (Qualifying)",area:"Human Welfare Services",level:"Master",aqf:9,open:true,duration:"2 years FT · 4 years PT",campus:["Melbourne","Adelaide"],placement:"1000 hours",img:"course-msw.png",alt:"Social work student in a discussion"}
-];
 const GROUPS={
   area:{all:"All study areas",opts:["Education Services","Human Welfare Services","ELICOS"],test:(c,v)=>c.area===v},
   level:{all:"All levels",opts:["Bachelor","Graduate Diploma","Master"],test:(c,v)=>c.level===v},
   campus:{all:"All campuses",opts:["Melbourne","Adelaide"],test:(c,v)=>c.campus.includes(v)},
   open:{all:"All courses",opts:["Open to new applications"],test:c=>c.open}
 };
-const esc=s=>s.replace(/&/g,"&amp;").replace(/</g,"&lt;");
 
 // Build the filter radios (counts come from the data)
 document.querySelectorAll(".fgroup").forEach(fs=>{
@@ -431,14 +397,6 @@ document.querySelectorAll(".fgroup").forEach(fs=>{
 });
 
 const cardsEl=document.getElementById("cards"),countEl=document.getElementById("count"),kw=document.getElementById("kw"),sortEl=document.getElementById("sort");
-function card(c){
-  const camp=c.campus.length>1?c.campus.join(" &amp; "):c.campus[0];
-  return `<article class="ccard"><div class="ph"><img src="assets/${c.img}" alt="${esc(c.alt)}"></div><div class="body">
-    <div class="cpills"><span class="cpill aqf">AQF Level ${c.aqf}</span>${c.open?'<span class="cpill fund">FEE-HELP available</span>':'<span class="cpill fund closed">Closed to new applications</span>'}</div>
-    <h3>${esc(c.name)}</h3>
-    <dl class="cfacts"><div><dt>Duration</dt><dd>${c.duration}</dd></div><div><dt>Campus</dt><dd>${camp}</dd></div><div><dt>Placement</dt><dd>${c.placement}</dd></div></dl>
-    <a class="btn btn-teal" href="#">View course</a></div></article>`;
-}
 function applyFilters(scroll){
   const q=kw.value.trim().toLowerCase();
   let list=COURSES.filter(c=>(!q||c.name.toLowerCase().includes(q)||c.area.toLowerCase().includes(q)||c.level.toLowerCase().includes(q)));

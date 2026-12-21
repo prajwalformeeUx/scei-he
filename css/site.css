@@ -302,3 +302,30 @@ footer .wrap{padding-top:80px;padding-bottom:32px}
 .f-bottom{margin-top:48px;border-top:1px solid rgba(255,255,255,.15);padding-top:24px;display:flex;justify-content:space-between;align-items:center}
 .f-legal{display:flex;gap:20px;font-size:13px;line-height:18px;color:rgba(255,255,255,.85)}
 .f-meta{text-align:right;font-size:12px;line-height:17px;color:rgba(255,255,255,.6);display:flex;flex-direction:column;gap:3px}
+
+/* Shared course components (courses + course details) */
+.crumb{display:flex;align-items:center;gap:8px;font-size:14px;line-height:20px;color:var(--text-soft)}
+.crumb a:hover{text-decoration:underline}
+.crumb [aria-current]{font-weight:500;color:var(--primary)}
+.seg{display:inline-flex;gap:4px;padding:4px;background:#fff;border-radius:999px;align-self:flex-start}
+.seg button{display:flex;align-items:center;gap:8px;padding:10px 18px;border-radius:999px;font-weight:500;font-size:14px;line-height:20px;color:var(--primary)}
+.seg button img{width:16px;height:16px}
+.seg button[aria-pressed="true"]{background:var(--primary);color:#fff}
+.seg button[aria-pressed="true"] img{filter:brightness(0) invert(1)}
+.seg button:not([aria-pressed="true"]):hover{background:var(--tint)}
+.ccard{background:#fff;border-radius:8px;padding:8px;display:flex;flex-direction:column}
+.ccard .ph{height:210px;border-radius:6px;overflow:hidden}
+.ccard .ph img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.ccard:hover .ph img{transform:scale(1.03)}
+.ccard .body{padding:18px 12px 12px;display:flex;flex-direction:column;gap:16px;flex:1}
+.cpills{display:flex;gap:6px}
+.cpill{padding:5px 11px;border-radius:999px;font-weight:500;font-size:12px;line-height:16px;white-space:nowrap}
+.cpill.aqf{background:var(--tint);color:var(--primary)}
+.cpill.fund{border:1px solid var(--line);padding:4px 10px;color:var(--accent)}
+.cpill.closed{color:var(--text-soft)}
+.ccard h3{font-weight:300;font-size:24px;line-height:30px;letter-spacing:-.36px;color:var(--primary)}
+.cfacts{font-size:14px;line-height:20px}
+.cfacts div{display:flex;justify-content:space-between;border-top:1px solid var(--line);padding:9px 0}
+.cfacts dt{color:var(--text-soft)}
+.cfacts dd{font-weight:500;color:var(--text);text-align:right}
+.ccard .btn{align-self:flex-start;margin-top:auto}
