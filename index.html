@@ -45,7 +45,7 @@ img{display:block}
 section.pad{padding-top:80px;padding-bottom:80px}
 
 /* Header */
-.utility{background:var(--primary);color:rgba(255,255,255,.85);font-size:13px;line-height:18px}
+.utility{position:relative;z-index:20;background:var(--primary);color:rgba(255,255,255,.85);font-size:13px;line-height:18px}
 .utility .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:10px;padding-bottom:10px}
 .utility .left,.utility .right{display:flex;align-items:center}
 .utility .left{gap:28px}.utility .right{gap:24px}
@@ -56,8 +56,63 @@ section.pad{padding-top:80px;padding-bottom:80px}
 .mainbar .wrap{height:84px;display:flex;justify-content:space-between;align-items:center}
 .logo img{width:150.5px;height:47.4px}
 .menu{display:flex;gap:4px}
-.menu a{display:flex;align-items:center;gap:4px;padding:10px 14px;border-radius:6px;font-weight:500;font-size:15px;line-height:20px;color:var(--text)}
-.menu a:hover{background:var(--tint)}
+.menu>a,.menu>button{display:flex;align-items:center;gap:4px;padding:10px 14px;border-radius:6px;font-weight:500;font-size:15px;line-height:20px;color:var(--text);border-bottom:2px solid transparent}
+.menu>a:hover,.menu>button:hover{background:var(--tint)}
+.menu>button img{transition:transform .2s}
+.menu>button[aria-expanded="true"]{color:var(--accent);border-bottom-color:var(--accent);border-radius:0;background:none}
+.menu>button[aria-expanded="true"] img{transform:rotate(180deg)}
+
+/* Mega menu */
+.mega{position:absolute;left:0;right:0;top:100%;background:#fff;box-shadow:0 24px 48px rgba(0,20,41,.18);display:none;z-index:2}
+.mega.open{display:block;animation:megaIn .18s ease-out}
+@keyframes megaIn{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.mega.open{animation:none}}
+.mega-body{max-width:1440px;margin:0 auto;padding:40px 80px;display:flex;gap:40px;align-items:flex-start}
+.mega-intro{width:230px;flex-shrink:0;display:flex;flex-direction:column;gap:16px}
+.mega-intro .eyebrow{color:var(--accent);letter-spacing:1.2px}
+.mega-intro h2{font-weight:300;font-size:40px;line-height:46px;letter-spacing:-.8px;color:var(--primary)}
+.mega-intro h2 .serif{font-size:44px;letter-spacing:-.44px;color:var(--accent)}
+.mega-intro h2 .serif.block{display:block}
+.mega-intro p{font-size:14px;line-height:20px;color:var(--text-soft)}
+.mega-quick{display:flex;flex-direction:column}
+.mega-quick.pt{padding-top:8px}
+.mega-quick a{display:flex;align-items:center;gap:10px;padding:12px 0;border-top:1px solid var(--line);font-weight:500;font-size:14px;line-height:20px;color:var(--primary)}
+.mega-quick.boxed a{border-bottom:1px solid var(--line)}
+.mega-quick a span{flex:1}
+.mega-quick a .arr{transition:transform .15s}
+.mega-quick a:hover .arr{transform:translateX(3px)}
+.mega-rule{width:1px;align-self:stretch;background:var(--line);flex-shrink:0}
+.mega-cols{flex:1;min-width:0;display:flex;gap:24px}
+.mega-col{flex:1;min-width:0;display:flex;flex-direction:column;gap:4px}
+.mega-col.by-area{gap:6px}
+.mega-col-head{display:flex;align-items:center;gap:10px;padding-bottom:14px;border-bottom:1px solid var(--line);margin-bottom:10px;font-weight:500;font-size:15px;line-height:20px;color:var(--primary)}
+.mega-col.by-area .mega-col-head{align-items:flex-start;height:73px;margin-bottom:10px}
+.mega-col-head small{display:block;font-weight:400;font-size:13px;line-height:18px;color:var(--text-soft)}
+.mega-ic{width:36px;height:36px;border-radius:999px;background:var(--tint);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.mega-link{display:flex;align-items:center;gap:10px;padding:10px;border-radius:6px;font-weight:500;font-size:14px;line-height:20px;color:var(--text);transition:background .12s}
+.mega-link span{flex:1;min-width:0}
+.mega-link .chev{visibility:hidden;flex-shrink:0}
+.mega-link small{display:block;margin-top:2px;font-weight:400;font-size:13px;line-height:18px;color:var(--text-soft)}
+.mega-col.by-area .mega-link{color:var(--primary)}
+.mega-link:hover,.mega-link:focus-visible{background:var(--tint);color:var(--primary)}
+.mega-link:hover .chev,.mega-link:focus-visible .chev{visibility:visible}
+.mega-link:hover small{color:var(--accent)}
+.mega-all{display:flex;align-items:center;gap:6px;padding:8px 10px 0;font-weight:500;font-size:14px;line-height:20px;color:var(--accent)}
+.mega-all span{flex:1}
+.mega-all:hover span{text-decoration:underline}
+.mega-feature{width:260px;flex-shrink:0;background:var(--primary);border-radius:8px;padding:6px;display:flex;flex-direction:column}
+.mega-feature .ph{position:relative;height:140px;border-radius:6px;overflow:hidden}
+.mega-feature .ph img{width:100%;height:100%;object-fit:cover}
+.mega-feature .ph img.crop{position:absolute;width:414.32%;height:1593.77%;left:-96.9%;top:-383.66%;max-width:none;object-fit:fill}
+.mega-feature .txt{padding:16px 12px 12px;display:flex;flex-direction:column;gap:8px}
+.mega-feature h3{font-weight:300;font-size:24px;line-height:30px;letter-spacing:-.36px;color:#fff}
+.mega-feature p{font-size:13px;line-height:18px;color:rgba(255,255,255,.8);margin-bottom:4px}
+.mega-feature .btn{width:100%;padding:12px 20px}
+.mega-feature.tall .ph{height:150px}
+.mega-feature.tall .txt{padding:18px 14px 14px;gap:10px}
+.mega-feature.tall p{margin-bottom:0}
+.scrim{position:fixed;inset:0;background:rgba(0,28,51,.45);z-index:19;opacity:0;pointer-events:none;transition:opacity .18s}
+.scrim.show{opacity:1;pointer-events:auto}
 .actions{display:flex;gap:10px;align-items:center}
 .icon-btn{width:46px;height:46px;border:1px solid rgba(0,48,89,.3);border-radius:6px;display:flex;align-items:center;justify-content:center}
 .icon-btn:hover,.btn-outline:hover{background:var(--tint);filter:none}
@@ -282,11 +337,11 @@ footer .wrap{padding-top:80px;padding-bottom:32px}
   <div class="wrap">
     <a class="logo" href="#" aria-label="SCEI-HE home"><img src="assets/logo.svg" alt="SCEI Higher Education"></a>
     <nav class="menu" aria-label="Main">
-      <a href="#courses">Courses <img src="assets/icon-chev-nav.svg" width="14" height="14" alt=""></a>
-      <a href="#enrol">Apply &amp; Fees <img src="assets/icon-chev-nav.svg" width="14" height="14" alt=""></a>
-      <a href="#enrol">International <img src="assets/icon-chev-nav.svg" width="14" height="14" alt=""></a>
-      <a href="#audience">Students <img src="assets/icon-chev-nav.svg" width="14" height="14" alt=""></a>
-      <a href="#about">About <img src="assets/icon-chev-nav.svg" width="14" height="14" alt=""></a>
+      <button type="button" aria-expanded="false" aria-controls="mm-courses">Courses <img src="assets/icon-chev-nav.svg" width="14" height="14" alt=""></button>
+      <button type="button" aria-expanded="false" aria-controls="mm-apply">Apply &amp; Fees <img src="assets/icon-chev-nav.svg" width="14" height="14" alt=""></button>
+      <button type="button" aria-expanded="false" aria-controls="mm-intl">International <img src="assets/icon-chev-nav.svg" width="14" height="14" alt=""></button>
+      <button type="button" aria-expanded="false" aria-controls="mm-students">Students <img src="assets/icon-chev-nav.svg" width="14" height="14" alt=""></button>
+      <button type="button" aria-expanded="false" aria-controls="mm-about">About <img src="assets/icon-chev-nav.svg" width="14" height="14" alt=""></button>
       <a href="#contact">Contact</a>
     </nav>
     <div class="actions">
@@ -295,7 +350,175 @@ footer .wrap{padding-top:80px;padding-bottom:32px}
       <a class="btn btn-teal btn-lg" href="#enrol">Apply now</a>
     </div>
   </div>
+
+  <!-- Mega menu: Courses -->
+  <div class="mega" id="mm-courses">
+    <div class="mega-body">
+      <div class="mega-intro">
+        <p class="eyebrow">Courses</p>
+        <h2>Explore our <span class="serif">courses</span></h2>
+        <p>Prepare for a career in early childhood and teaching or human and community services, or build your English for degree study.</p>
+        <div class="mega-quick pt">
+          <a href="#areas"><img src="assets/mm-grid-a.svg" width="16" height="16" alt=""><span>Courses overview</span><img class="arr" src="assets/mm-arrow-a.svg" width="14" height="14" alt=""></a>
+          <a href="#courses"><img src="assets/mm-search.svg" width="16" height="16" alt=""><span>Course finder (all courses)</span><img class="arr" src="assets/mm-arrow-a.svg" width="14" height="14" alt=""></a>
+        </div>
+      </div>
+      <div class="mega-rule"></div>
+      <div class="mega-cols">
+        <div class="mega-col by-area">
+          <div class="mega-col-head"><span class="mega-ic"><img src="assets/mm-cap.svg" width="16" height="16" alt=""></span><span>Education Services<small>3 courses</small></span></div>
+          <a class="mega-link" href="#courses"><span>Bachelor of Early Childhood Education (3 Years)<small>Bachelor · AQF 7</small></span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="#courses"><span>Graduate Diploma in Early Childhood Education<small>Graduate Diploma · AQF 8</small></span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="#courses"><span>Master of Teaching (Early Childhood and Primary)<small>Master · AQF 9</small></span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-all" href="#areas"><span>View all Education Services</span><img src="assets/mm-arrow-a.svg" width="14" height="14" alt=""></a>
+        </div>
+        <div class="mega-col by-area">
+          <div class="mega-col-head"><span class="mega-ic"><img src="assets/mm-heart-a.svg" width="16" height="16" alt=""></span><span>Human Welfare Services<small>2 courses</small></span></div>
+          <a class="mega-link" href="#courses"><span>Bachelor of Human and Community Services<small>Bachelor · AQF 7</small></span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="#courses"><span>Master of Social Work (Qualifying)<small>Master · AQF 9</small></span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-all" href="#areas"><span>View all Human Welfare Services</span><img src="assets/mm-arrow-a.svg" width="14" height="14" alt=""></a>
+        </div>
+        <div class="mega-col by-area">
+          <div class="mega-col-head"><span class="mega-ic"><img src="assets/mm-globe-a.svg" width="16" height="16" alt=""></span><span>ELICOS<small>1 course</small></span></div>
+          <a class="mega-link" href="#areas"><span>English for Academic Purposes<small>English language</small></span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-all" href="#areas"><span>View all ELICOS</span><img src="assets/mm-arrow-a.svg" width="14" height="14" alt=""></a>
+        </div>
+      </div>
+      <div class="mega-feature tall">
+        <div class="ph"><img class="crop" src="assets/mm-courses.png" alt="Group of smiling students"></div>
+        <div class="txt"><h3>Not sure where to start?</h3><p>Filter by study area, level, campus and intake to find your match.</p><a class="btn btn-white" href="#courses">Course finder (all courses)</a></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mega menu: Apply & Fees -->
+  <div class="mega" id="mm-apply">
+    <div class="mega-body">
+      <div class="mega-intro">
+        <p class="eyebrow">Apply &amp; Fees</p>
+        <h2>Apply <span class="serif">&amp; fees</span></h2>
+        <div class="mega-quick boxed"><a href="#enrol"><img src="assets/mm-grid.svg" width="16" height="16" alt=""><span>Apply &amp; Fees overview</span><img class="arr" src="assets/mm-arrow.svg" width="14" height="14" alt=""></a></div>
+      </div>
+      <div class="mega-rule"></div>
+      <div class="mega-cols">
+        <div class="mega-col">
+          <div class="mega-col-head"><span class="mega-ic"><img src="assets/mm-pen.svg" width="16" height="16" alt=""></span>Apply</div>
+          <a class="mega-link" href="#enrol"><span>How to apply</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="#"><span>Intakes &amp; key dates</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="#"><span>Pathways</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="#"><span>Credit for prior study</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+        </div>
+        <div class="mega-col">
+          <div class="mega-col-head"><span class="mega-ic"><img src="assets/mm-card.svg" width="16" height="16" alt=""></span>Fees</div>
+          <a class="mega-link" href="#"><span>Fees &amp; FEE-HELP</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="#"><span>Domestic fees</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="#"><span>International fees</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+        </div>
+        <div class="mega-col">
+          <div class="mega-col-head"><span class="mega-ic"><img src="assets/mm-msg.svg" width="16" height="16" alt=""></span>Next steps</div>
+          <a class="mega-link" href="#contact"><span>Enquire</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="#contact"><span>Contact us</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+        </div>
+      </div>
+      <div class="mega-feature">
+        <div class="ph"><img src="assets/enrol-intl.png" alt="Students working together"></div>
+        <div class="txt"><h3>Ready to apply?</h3><p>Start your application for the next intake.</p><a class="btn btn-white" href="#enrol">Apply now</a></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mega menu: International -->
+  <div class="mega" id="mm-intl">
+    <div class="mega-body">
+      <div class="mega-intro">
+        <p class="eyebrow">International</p>
+        <h2>International <span class="serif block">students</span></h2>
+        <div class="mega-quick boxed"><a href="#enrol"><img src="assets/mm-grid.svg" width="16" height="16" alt=""><span>International overview</span><img class="arr" src="assets/mm-arrow.svg" width="14" height="14" alt=""></a></div>
+      </div>
+      <div class="mega-rule"></div>
+      <div class="mega-cols">
+        <div class="mega-col">
+          <div class="mega-col-head"><span class="mega-ic"><img src="assets/mm-globe.svg" width="16" height="16" alt=""></span>Study in Australia</div>
+          <a class="mega-link" href="#"><span>Living in Australia</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="#courses"><span>International courses</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="#"><span>International fees</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+        </div>
+        <div class="mega-col">
+          <div class="mega-col-head"><span class="mega-ic"><img src="assets/mm-users.svg" width="16" height="16" alt=""></span>Support</div>
+          <a class="mega-link" href="#"><span>Find an agent</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="#"><span>ESOS framework</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="#"><span>Student support</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+        </div>
+      </div>
+      <div class="mega-feature">
+        <div class="ph"><img src="assets/area-elicos.png" alt="Smiling student in a classroom"></div>
+        <div class="txt"><h3>CRICOS 03739K</h3><p>Our courses are registered for international students.</p><a class="btn btn-white" href="#enrol">Explore</a></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mega menu: Students -->
+  <div class="mega" id="mm-students">
+    <div class="mega-body">
+      <div class="mega-intro">
+        <p class="eyebrow">Students</p>
+        <h2>For <span class="serif">students</span></h2>
+        <div class="mega-quick boxed"><a href="#audience"><img src="assets/mm-grid.svg" width="16" height="16" alt=""><span>Students overview</span><img class="arr" src="assets/mm-arrow.svg" width="14" height="14" alt=""></a></div>
+      </div>
+      <div class="mega-rule"></div>
+      <div class="mega-cols">
+        <div class="mega-col">
+          <div class="mega-col-head"><span class="mega-ic"><img src="assets/mm-heart.svg" width="16" height="16" alt=""></span>Support</div>
+          <a class="mega-link" href="#"><span>Student support</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="#"><span>Professional practice</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="#"><span>Safety (SASH)</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+        </div>
+        <div class="mega-col">
+          <div class="mega-col-head"><span class="mega-ic"><img src="assets/mm-book.svg" width="16" height="16" alt=""></span>Policies</div>
+          <a class="mega-link" href="#"><span>Policies &amp; forms</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="#"><span>Rights &amp; responsibilities</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="#"><span>Complaints &amp; appeals</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+        </div>
+      </div>
+      <div class="mega-feature">
+        <div class="ph"><img src="assets/area-welfare.png" alt="Student holding books"></div>
+        <div class="txt"><h3>My SCEI-HE</h3><p>Log in to the student portal.</p><a class="btn btn-white" href="#">Log in to My SCEI-HE</a></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mega menu: About -->
+  <div class="mega" id="mm-about">
+    <div class="mega-body">
+      <div class="mega-intro">
+        <p class="eyebrow">About</p>
+        <h2>About <span class="serif block">SCEI-HE</span></h2>
+        <div class="mega-quick boxed"><a href="#about"><img src="assets/mm-grid.svg" width="16" height="16" alt=""><span>About overview</span><img class="arr" src="assets/mm-arrow.svg" width="14" height="14" alt=""></a></div>
+      </div>
+      <div class="mega-rule"></div>
+      <div class="mega-cols">
+        <div class="mega-col">
+          <div class="mega-col-head"><span class="mega-ic"><img src="assets/mm-users.svg" width="16" height="16" alt=""></span>Who we are</div>
+          <a class="mega-link" href="#about"><span>About SCEI-HE</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="#"><span>Our campuses</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="#"><span>Governance &amp; management</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+        </div>
+        <div class="mega-col">
+          <div class="mega-col-head"><span class="mega-ic"><img src="assets/mm-shield.svg" width="16" height="16" alt=""></span>Trust &amp; compliance</div>
+          <a class="mega-link" href="#"><span>Accreditation &amp; registration</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="#"><span>Financial standing</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="#"><span>Enrolment history</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="#"><span>Records verification</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+        </div>
+      </div>
+      <div class="mega-feature">
+        <div class="ph"><img src="assets/mm-about.png" alt="SCEI-HE campus"></div>
+        <div class="txt"><h3>TEQSA PRV14066</h3><p>Nationally recognised, quality assured higher education provider.</p><a class="btn btn-white" href="#about">Explore</a></div>
+      </div>
+    </div>
+  </div>
 </div>
+<div class="scrim" id="scrim"></div>
 
 <main>
 <!-- Hero -->
@@ -584,6 +807,43 @@ function tUpdate(){const maxI=Math.max(0,cards.length-visible());ti=Math.min(ti,
 document.getElementById("tPrev").onclick=()=>{ti--;tUpdate()};
 document.getElementById("tNext").onclick=()=>{ti++;tUpdate()};
 addEventListener("resize",tUpdate);tUpdate();
+
+// Mega menus: hover or click a nav item to open; Esc, click outside or leaving the header closes
+(function(){
+  const bar=document.querySelector(".mainbar"),scrim=document.getElementById("scrim");
+  const triggers=[...document.querySelectorAll('.menu>button[aria-controls]')];
+  let current=null,openT,closeT;
+  function open(btn){
+    clearTimeout(closeT);
+    if(current===btn)return;
+    if(current)setState(current,false);
+    setState(btn,true);current=btn;scrim.classList.add("show");
+  }
+  function close(focus){
+    clearTimeout(openT);
+    if(!current)return;
+    const btn=current;setState(btn,false);current=null;scrim.classList.remove("show");
+    if(focus)btn.focus();
+  }
+  function setState(btn,on){
+    btn.setAttribute("aria-expanded",on);
+    document.getElementById(btn.getAttribute("aria-controls")).classList.toggle("open",on);
+  }
+  triggers.forEach(btn=>{
+    btn.addEventListener("click",()=>current===btn?close():open(btn));
+    btn.addEventListener("mouseenter",()=>{clearTimeout(openT);openT=setTimeout(()=>open(btn),current?0:140)});
+    btn.addEventListener("mouseleave",()=>clearTimeout(openT));
+  });
+  // Hovering a plain link (Contact) or the actions area closes an open menu
+  bar.querySelectorAll('.menu>a,.actions,.logo').forEach(el=>el.addEventListener("mouseenter",()=>{if(current)closeT=setTimeout(close,150)}));
+  bar.addEventListener("mouseleave",()=>{clearTimeout(openT);if(current)closeT=setTimeout(close,250)});
+  bar.addEventListener("mouseenter",()=>clearTimeout(closeT));
+  scrim.addEventListener("click",()=>close());
+  document.addEventListener("keydown",e=>{if(e.key==="Escape"&&current)close(true)});
+  // Close when a link inside a menu is followed, or focus leaves the header
+  document.querySelectorAll(".mega a").forEach(a=>a.addEventListener("click",()=>close()));
+  bar.addEventListener("focusout",e=>{if(current&&!bar.contains(e.relatedTarget))close()});
+})();
 </script>
 </body>
 </html>
