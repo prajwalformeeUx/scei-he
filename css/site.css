@@ -129,6 +129,7 @@ section.pad{padding-top:80px;padding-bottom:80px}
 .dd select{appearance:none;-webkit-appearance:none;border:0;background:transparent url(../assets/icon-chev.svg) no-repeat right 14px center/14px;font:inherit;font-size:15px;line-height:20px;color:var(--text);padding:0 34px 0 14px;height:32px;cursor:pointer;outline:0}
 .search .row{display:flex;align-items:center;gap:16px;padding-top:6px}
 .search .row span{font-size:14px;line-height:18px;color:var(--text-soft)}
+.search .row .btn-browse{border-color:var(--primary)}
 
 /* Brand stripe ticker */
 .stripe{background:var(--aqua);height:64px;overflow:hidden;position:relative}
