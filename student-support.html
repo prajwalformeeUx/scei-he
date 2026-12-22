@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SCEI-HE — Student support (prototype)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css?v=202612221600">
+<link rel="stylesheet" href="css/pages.css?v=202612221600">
+<style>
+.p-hero{padding-bottom:64px;gap:32px}.p-copy{gap:24px}
+.qc{width:480px;flex-shrink:0;padding:28px 28px 12px}.qc a{display:flex;gap:14px;align-items:center;padding:16px 0;border-bottom:1px solid var(--line)}.qc a:last-child{border:0}.qc a>.i{transform:rotate(-90deg)}.qc a:hover .m15{color:var(--accent)}
+.sv .ul li{align-items:flex-start;gap:10px;font-size:14px;line-height:20px;color:var(--x)}.sv .n .ck{background:var(--aqua);color:var(--primary)}
+.nf{padding:16px;border-radius:6px;display:flex;flex-direction:column;gap:8px;margin-top:auto;background:var(--page)}.n .nf{background:rgba(255,255,255,.08)}.nf>*{display:flex;gap:8px;font-size:13px;line-height:18px;color:var(--x)}.nf a{font-weight:500;font-size:14px;line-height:20px;color:var(--accent)}.n .nf a{color:#fff}
+.cat .ul li{padding:10px 0;gap:10px;font-size:14px;line-height:20px;color:var(--text);border-top:1px solid var(--line)}
+.ac2{background:#fff;border-radius:8px;padding:0 24px}.ac2 details{border-bottom:1px solid var(--line)}.ac2 details:last-child{border:0}
+.ac2 summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:18px 0;cursor:pointer;font-weight:500;font-size:15px;line-height:20px;color:var(--primary)}.ac2 summary::-webkit-details-marker{display:none}
+.ac2 .pl{width:32px;height:32px;color:var(--primary);transition:transform .2s}.ac2 [open] .pl{transform:rotate(45deg)}.ac2 details p{padding:0 48px 20px 0}.ac2 details a{color:var(--accent);text-decoration:underline;text-underline-offset:2px}
+</style>
+</head>
+<body>
+<!-- Header -->
+<header>
+  <div class="utility">
+    <div class="wrap">
+      <div class="left">
+        <a class="item" href="tel:0396024110"><img src="assets/util-phone.svg" width="16" height="16" alt="">(03) 9602 4110</a>
+        <a class="item" href="mailto:enrol@scei-he.edu.au"><img src="assets/util-mail.svg" width="16" height="16" alt="">enrol@scei-he.edu.au</a>
+        <span class="item"><img src="assets/util-clock.svg" width="16" height="16" alt="">Mon - Fri : 08.00-17.00</span>
+      </div>
+      <div class="right">
+        <a href="find-an-agent.html">International Agents</a>
+        <a href="#">My SCEI-HE <img src="assets/icon-ext.svg" width="12" height="12" alt=""></a>
+        <a href="#">Staff logins <img src="assets/icon-ext.svg" width="12" height="12" alt=""></a>
+      </div>
+    </div>
+  </div>
+</header>
+<div class="mainbar">
+  <div class="wrap">
+    <a class="logo" href="index.html" aria-label="SCEI-HE home"><img src="assets/logo.svg" alt="SCEI Higher Education"></a>
+    <nav class="menu" aria-label="Main">
+      <button type="button" aria-expanded="false" aria-controls="mm-courses">Courses <img src="assets/icon-chev-nav.svg" width="14" height="14" alt=""></button>
+      <button type="button" aria-expanded="false" aria-controls="mm-apply">Apply &amp; Fees <img src="assets/icon-chev-nav.svg" width="14" height="14" alt=""></button>
+      <button type="button" aria-expanded="false" aria-controls="mm-intl">International <img src="assets/icon-chev-nav.svg" width="14" height="14" alt=""></button>
+      <button type="button" aria-expanded="false" aria-controls="mm-students" aria-current="page">Students <img src="assets/icon-chev-nav.svg" width="14" height="14" alt=""></button>
+      <button type="button" aria-expanded="false" aria-controls="mm-about">About <img src="assets/icon-chev-nav.svg" width="14" height="14" alt=""></button>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="actions">
+      <a class="icon-btn" aria-label="Search" href="search.html"><img src="assets/icon-search-nav.svg" width="18" height="18" alt=""></a>
+      <a class="btn btn-outline" href="contact.html#enquiry">Enquire</a>
+      <a class="btn btn-teal btn-lg" href="how-to-apply.html">Apply now</a>
+    </div>
+  </div>
+
+  <!-- Mega menu: Courses -->
+  <div class="mega" id="mm-courses">
+    <div class="mega-body">
+      <div class="mega-intro">
+        <p class="eyebrow">Courses</p>
+        <h2>Explore our <span class="serif">courses</span></h2>
+        <p>Prepare for a career in early childhood and teaching or human and community services, or build your English for degree study.</p>
+        <div class="mega-quick pt">
+          <a href="courses.html"><img src="assets/mm-grid-a.svg" width="16" height="16" alt=""><span>Courses overview</span><img class="arr" src="assets/mm-arrow-a.svg" width="14" height="14" alt=""></a>
+          <a href="courses.html#finder"><img src="assets/mm-search.svg" width="16" height="16" alt=""><span>Course finder (all courses)</span><img class="arr" src="assets/mm-arrow-a.svg" width="14" height="14" alt=""></a>
+        </div>
+      </div>
+      <div class="mega-rule"></div>
+      <div class="mega-cols">
+        <div class="mega-col by-area">
+          <div class="mega-col-head"><span class="mega-ic"><img src="assets/mm-cap.svg" width="16" height="16" alt=""></span><span>Education Services<small>3 courses</small></span></div>
+          <a class="mega-link" href="course-details.html"><span>Bachelor of Early Childhood Education (3 Years)<small>Bachelor · AQF 7</small></span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="courses.html#finder"><span>Graduate Diploma in Early Childhood Education<small>Graduate Diploma · AQF 8</small></span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="courses.html#finder"><span>Master of Teaching (Early Childhood and Primary)<small>Master · AQF 9</small></span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-all" href="courses.html"><span>View all Education Services</span><img src="assets/mm-arrow-a.svg" width="14" height="14" alt=""></a>
+        </div>
+        <div class="mega-col by-area">
+          <div class="mega-col-head"><span class="mega-ic"><img src="assets/mm-heart-a.svg" width="16" height="16" alt=""></span><span>Human Welfare Services<small>2 courses</small></span></div>
+          <a class="mega-link" href="courses.html#finder"><span>Bachelor of Human and Community Services<small>Bachelor · AQF 7</small></span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="courses.html#finder"><span>Master of Social Work (Qualifying)<small>Master · AQF 9</small></span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-all" href="courses.html"><span>View all Human Welfare Services</span><img src="assets/mm-arrow-a.svg" width="14" height="14" alt=""></a>
+        </div>
+        <div class="mega-col by-area">
+          <div class="mega-col-head"><span class="mega-ic"><img src="assets/mm-globe-a.svg" width="16" height="16" alt=""></span><span>ELICOS<small>1 course</small></span></div>
+          <a class="mega-link" href="courses.html"><span>English for Academic Purposes<small>English language</small></span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-all" href="courses.html"><span>View all ELICOS</span><img src="assets/mm-arrow-a.svg" width="14" height="14" alt=""></a>
+        </div>
+      </div>
+      <div class="mega-feature tall">
+        <div class="ph"><img class="crop" src="assets/mm-courses.png" alt="Group of smiling students"></div>
+        <div class="txt"><h3>Not sure where to start?</h3><p>Filter by study area, level, campus and intake to find your match.</p><a class="btn btn-white" href="courses.html#finder">Course finder (all courses)</a></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mega menu: Apply & Fees -->
+  <div class="mega" id="mm-apply">
+    <div class="mega-body">
+      <div class="mega-intro">
+        <p class="eyebrow">Apply &amp; Fees</p>
+        <h2>Apply <span class="serif">&amp; fees</span></h2>
+        <div class="mega-quick boxed"><a href="how-to-apply.html"><img src="assets/mm-grid.svg" width="16" height="16" alt=""><span>Apply &amp; Fees overview</span><img class="arr" src="assets/mm-arrow.svg" width="14" height="14" alt=""></a></div>
+      </div>
+      <div class="mega-rule"></div>
+      <div class="mega-cols">
+        <div class="mega-col">
+          <div class="mega-col-head"><span class="mega-ic"><img src="assets/mm-pen.svg" width="16" height="16" alt=""></span>Apply</div>
+          <a class="mega-link" href="how-to-apply.html"><span>How to apply</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="key-dates.html"><span>Intakes &amp; key dates</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="pathways.html"><span>Pathways</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="credit.html"><span>Credit for prior study</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+        </div>
+        <div class="mega-col">
+          <div class="mega-col-head"><span class="mega-ic"><img src="assets/mm-card.svg" width="16" height="16" alt=""></span>Fees</div>
+          <a class="mega-link" href="fees.html"><span>Fees &amp; FEE-HELP</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="fees.html"><span>Domestic fees</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="fees.html?student=international"><span>International fees</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+        </div>
+        <div class="mega-col">
+          <div class="mega-col-head"><span class="mega-ic"><img src="assets/mm-msg.svg" width="16" height="16" alt=""></span>Next steps</div>
+          <a class="mega-link" href="contact.html#enquiry"><span>Enquire</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="contact.html"><span>Contact us</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+        </div>
+      </div>
+      <div class="mega-feature">
+        <div class="ph"><img src="assets/enrol-intl.png" alt="Students working together"></div>
+        <div class="txt"><h3>Ready to apply?</h3><p>Start your application for the next intake.</p><a class="btn btn-white" href="how-to-apply.html">Apply now</a></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mega menu: International -->
+  <div class="mega" id="mm-intl">
+    <div class="mega-body">
+      <div class="mega-intro">
+        <p class="eyebrow">International</p>
+        <h2>International <span class="serif block">students</span></h2>
+        <div class="mega-quick boxed"><a href="living-in-australia.html"><img src="assets/mm-grid.svg" width="16" height="16" alt=""><span>International overview</span><img class="arr" src="assets/mm-arrow.svg" width="14" height="14" alt=""></a></div>
+      </div>
+      <div class="mega-rule"></div>
+      <div class="mega-cols">
+        <div class="mega-col">
+          <div class="mega-col-head"><span class="mega-ic"><img src="assets/mm-globe.svg" width="16" height="16" alt=""></span>Study in Australia</div>
+          <a class="mega-link" href="living-in-australia.html"><span>Living in Australia</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="index.html#courses"><span>International courses</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="fees.html?student=international"><span>International fees</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+        </div>
+        <div class="mega-col">
+          <div class="mega-col-head"><span class="mega-ic"><img src="assets/mm-users.svg" width="16" height="16" alt=""></span>Support</div>
+          <a class="mega-link" href="find-an-agent.html"><span>Find an agent</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="esos.html"><span>ESOS framework</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="student-support.html"><span>Student support</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+        </div>
+      </div>
+      <div class="mega-feature">
+        <div class="ph"><img src="assets/area-elicos.png" alt="Smiling student in a classroom"></div>
+        <div class="txt"><h3>CRICOS 03739K</h3><p>Our courses are registered for international students.</p><a class="btn btn-white" href="how-to-apply.html?student=international">Explore</a></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mega menu: Students -->
+  <div class="mega" id="mm-students">
+    <div class="mega-body">
+      <div class="mega-intro">
+        <p class="eyebrow">Students</p>
+        <h2>For <span class="serif">students</span></h2>
+        <div class="mega-quick boxed"><a href="student-support.html"><img src="assets/mm-grid.svg" width="16" height="16" alt=""><span>Students overview</span><img class="arr" src="assets/mm-arrow.svg" width="14" height="14" alt=""></a></div>
+      </div>
+      <div class="mega-rule"></div>
+      <div class="mega-cols">
+        <div class="mega-col">
+          <div class="mega-col-head"><span class="mega-ic"><img src="assets/mm-heart.svg" width="16" height="16" alt=""></span>Support</div>
+          <a class="mega-link" href="student-support.html"><span>Student support</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="professional-practice.html"><span>Professional practice</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="#"><span>Safety (SASH)</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+        </div>
+        <div class="mega-col">
+          <div class="mega-col-head"><span class="mega-ic"><img src="assets/mm-book.svg" width="16" height="16" alt=""></span>Policies</div>
+          <a class="mega-link" href="policies.html"><span>Policies &amp; forms</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="student-support.html#policies"><span>Rights &amp; responsibilities</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="#"><span>Complaints &amp; appeals</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+        </div>
+      </div>
+      <div class="mega-feature">
+        <div class="ph"><img src="assets/area-welfare.png" alt="Student holding books"></div>
+        <div class="txt"><h3>My SCEI-HE</h3><p>Log in to the student portal.</p><a class="btn btn-white" href="#">Log in to My SCEI-HE</a></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mega menu: About -->
+  <div class="mega" id="mm-about">
+    <div class="mega-body">
+      <div class="mega-intro">
+        <p class="eyebrow">About</p>
+        <h2>About <span class="serif block">SCEI-HE</span></h2>
+        <div class="mega-quick boxed"><a href="about.html"><img src="assets/mm-grid.svg" width="16" height="16" alt=""><span>About overview</span><img class="arr" src="assets/mm-arrow.svg" width="14" height="14" alt=""></a></div>
+      </div>
+      <div class="mega-rule"></div>
+      <div class="mega-cols">
+        <div class="mega-col">
+          <div class="mega-col-head"><span class="mega-ic"><img src="assets/mm-users.svg" width="16" height="16" alt=""></span>Who we are</div>
+          <a class="mega-link" href="about.html"><span>About SCEI-HE</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="campuses.html"><span>Our campuses</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="governance.html"><span>Governance &amp; management</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+        </div>
+        <div class="mega-col">
+          <div class="mega-col-head"><span class="mega-ic"><img src="assets/mm-shield.svg" width="16" height="16" alt=""></span>Trust &amp; compliance</div>
+          <a class="mega-link" href="about.html#accreditation"><span>Accreditation &amp; registration</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="financial-standing.html"><span>Financial standing</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="enrolment-history.html"><span>Enrolment history</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="#"><span>Records verification</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+        </div>
+      </div>
+      <div class="mega-feature">
+        <div class="ph"><img src="assets/mm-about.png" alt="SCEI-HE campus"></div>
+        <div class="txt"><h3>TEQSA PRV14066</h3><p>Nationally recognised, quality assured higher education provider.</p><a class="btn btn-white" href="about.html">Explore</a></div>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="scrim" id="scrim"></div>
+
+<main>
+<section class="wrap p-hero">
+<nav class="crumb" aria-label="Breadcrumb"><a href="index.html">Home</a><svg class="i" width="12" height="12" aria-hidden="true"><use href="assets/icons.svg#chev"/></svg><span>Students</span><svg class="i" width="12" height="12" aria-hidden="true"><use href="assets/icons.svg#chev"/></svg><span aria-current="page">Student support</span></nav>
+<div class="p-top"><div class="p-copy"><h1>Student <span class="serif">support</span></h1><p class="t30">Your wellbeing matters as much as your results.</p><p class="b20">At SCEI-HE, your personal experience and academic performance go hand in hand. Our Student Welfare Coordinator and Support Officers offer a full range of services and facilities to help you stay well and succeed in your studies.</p></div>
+<div class="bx w qc"><p class="eyebrow soft" style="padding-bottom:8px">Quick contacts</p>
+<a href="mailto:enrol@scei-he.edu.au"><span class="ci" style="width:44px;height:44px"><svg class="i" width="20" height="20" aria-hidden="true"><use href="assets/icons.svg#cap"/></svg></span><span class="f1"><span class="m15" style="display:block">Enrolments</span><span class="row ac b14 tl" style="gap:6px;margin-top:2px"><svg class="i" width="13" height="13" aria-hidden="true"><use href="assets/icons.svg#mail"/></svg>enrol@scei-he.edu.au</span></span><svg class="i" width="16" height="16" aria-hidden="true"><use href="assets/icons.svg#chev"/></svg></a>
+<a href="mailto:student.support@scei-he.edu.au"><span class="ci" style="width:44px;height:44px"><svg class="i" width="20" height="20" aria-hidden="true"><use href="assets/icons.svg#admin"/></svg></span><span class="f1"><span class="m15" style="display:block">Student administration</span><span class="row ac b14 tl" style="gap:6px;margin-top:2px"><svg class="i" width="13" height="13" aria-hidden="true"><use href="assets/icons.svg#mail"/></svg>student.support@scei-he.edu.au</span></span><svg class="i" width="16" height="16" aria-hidden="true"><use href="assets/icons.svg#chev"/></svg></a>
+<a href="mailto:academic.support@scei-he.edu.au"><span class="ci" style="width:44px;height:44px"><svg class="i" width="20" height="20" aria-hidden="true"><use href="assets/icons.svg#access"/></svg></span><span class="f1"><span class="m15" style="display:block">Academic and disability support</span><span class="row ac b14 tl" style="gap:6px;margin-top:2px"><svg class="i" width="13" height="13" aria-hidden="true"><use href="assets/icons.svg#mail"/></svg>academic.support@scei-he.edu.au</span></span><svg class="i" width="16" height="16" aria-hidden="true"><use href="assets/icons.svg#chev"/></svg></a>
+<a href="mailto:student.welfare@scei-he.edu.au"><span class="ci" style="width:44px;height:44px"><svg class="i" width="20" height="20" aria-hidden="true"><use href="assets/icons.svg#heart"/></svg></span><span class="f1"><span class="m15" style="display:block">Student welfare</span><span class="row ac b14 tl" style="gap:6px;margin-top:2px"><svg class="i" width="13" height="13" aria-hidden="true"><use href="assets/icons.svg#mail"/></svg>student.welfare@scei-he.edu.au</span></span><svg class="i" width="16" height="16" aria-hidden="true"><use href="assets/icons.svg#chev"/></svg></a></div></div>
+</section>
+<section class="pad wrap" id="services">
+<div class="sec-head"><h2 class="h1">Our support <span class="serif">services</span></h2><p class="lede">Three teams on the Melbourne campus, each with a clear area of support.</p></div>
+<div class="c3 mt48 sv">
+<div class="bx n p28 g20"><span class="ci" style="width:48px;height:48px"><svg class="i" width="22" height="22" aria-hidden="true"><use href="assets/icons.svg#admin"/></svg></span><div class="col g8"><h3 class="t30">Student administration</h3><p class="b14">Your one-stop shop for enrolments, records and campus information.</p></div><div class="ln col g10" style="padding-top:16px"><p class="eyebrow soft">What we help with</p><ul class="ul g10"><li><span class="ci ck s"><svg class="i" width="12" height="12" aria-hidden="true"><use href="assets/icons.svg#check"/></svg></span><span>Enrolments, credit and RPL applications</span></li><li><span class="ci ck s"><svg class="i" width="12" height="12" aria-hidden="true"><use href="assets/icons.svg#check"/></svg></span><span>Questions about your course</span></li><li><span class="ci ck s"><svg class="i" width="12" height="12" aria-hidden="true"><use href="assets/icons.svg#check"/></svg></span><span>Academic transcripts and enrolment letters</span></li><li><span class="ci ck s"><svg class="i" width="12" height="12" aria-hidden="true"><use href="assets/icons.svg#check"/></svg></span><span>Updating your personal details</span></li><li><span class="ci ck s"><svg class="i" width="12" height="12" aria-hidden="true"><use href="assets/icons.svg#check"/></svg></span><span>Library, IT and teaching department contacts</span></li><li><span class="ci ck s"><svg class="i" width="12" height="12" aria-hidden="true"><use href="assets/icons.svg#check"/></svg></span><span>PTV concession card applications</span></li><li><span class="ci ck s"><svg class="i" width="12" height="12" aria-hidden="true"><use href="assets/icons.svg#check"/></svg></span><span>Timetables, campus info and policies</span></li></ul></div><i class="sp"></i><div class="nf"><span><svg class="i" width="14" height="14" aria-hidden="true"><use href="assets/icons.svg#pin"/></svg>41 Boundary Road, Melbourne campus</span><span><svg class="i" width="14" height="14" aria-hidden="true"><use href="assets/icons.svg#clock"/></svg>Mon–Thu 8.30am – 4.30pm · Fri 8.30am – 4.00pm</span><a href="mailto:student.support@scei-he.edu.au"><svg class="i" width="14" height="14" aria-hidden="true"><use href="assets/icons.svg#mail"/></svg>student.support@scei-he.edu.au</a></div></div>
+<div class="bx w p28 g20"><span class="ci" style="width:48px;height:48px"><svg class="i" width="22" height="22" aria-hidden="true"><use href="assets/icons.svg#access"/></svg></span><div class="col g8"><h3 class="t30">Disability services</h3><p class="b14">Equal rights and opportunities for students with learning difficulties, disabilities or impairments.</p></div><div class="ln col g10" style="padding-top:16px"><p class="eyebrow soft">What we help with</p><ul class="ul g10"><li><span class="ci ck s"><svg class="i" width="12" height="12" aria-hidden="true"><use href="assets/icons.svg#check"/></svg></span><span>Reasonable adjustments to assessments</span></li><li><span class="ci ck s"><svg class="i" width="12" height="12" aria-hidden="true"><use href="assets/icons.svg#check"/></svg></span><span>Changes to the learning environment or teaching methods</span></li><li><span class="ci ck s"><svg class="i" width="12" height="12" aria-hidden="true"><use href="assets/icons.svg#check"/></svg></span><span>A support plan with the Academic Support Coordinator</span></li><li><span class="ci ck s"><svg class="i" width="12" height="12" aria-hidden="true"><use href="assets/icons.svg#check"/></svg></span><span>Lecturers briefed to support your learning</span></li></ul></div><i class="sp"></i><div class="nf"><span><svg class="i" width="14" height="14" aria-hidden="true"><use href="assets/icons.svg#pin"/></svg>41 Boundary Road, Melbourne campus</span><span><svg class="i" width="14" height="14" aria-hidden="true"><use href="assets/icons.svg#clock"/></svg>Mon–Thu 8.30am – 4.30pm · Fri 8.30am – 4.00pm</span><a href="mailto:academic.support@scei-he.edu.au"><svg class="i" width="14" height="14" aria-hidden="true"><use href="assets/icons.svg#mail"/></svg>academic.support@scei-he.edu.au</a></div></div>
+<div class="bx w p28 g20"><span class="ci" style="width:48px;height:48px"><svg class="i" width="22" height="22" aria-hidden="true"><use href="assets/icons.svg#lang"/></svg></span><div class="col g8"><h3 class="t30">Language and academic services</h3><p class="b14">Build your English and academic skills so you can take part fully and succeed.</p></div><div class="ln col g10" style="padding-top:16px"><p class="eyebrow soft">What we help with</p><ul class="ul g10"><li><span class="ci ck s"><svg class="i" width="12" height="12" aria-hidden="true"><use href="assets/icons.svg#check"/></svg></span><span>Individual academic support sessions</span></li><li><span class="ci ck s"><svg class="i" width="12" height="12" aria-hidden="true"><use href="assets/icons.svg#check"/></svg></span><span>Weekly support sessions and workshops</span></li><li><span class="ci ck s"><svg class="i" width="12" height="12" aria-hidden="true"><use href="assets/icons.svg#check"/></svg></span><span>English tutoring classes</span></li><li><span class="ci ck s"><svg class="i" width="12" height="12" aria-hidden="true"><use href="assets/icons.svg#check"/></svg></span><span>Moodle resources: academic integrity, report writing, referencing, library databases, time management</span></li></ul></div><i class="sp"></i><div class="nf"><span><svg class="i" width="14" height="14" aria-hidden="true"><use href="assets/icons.svg#pin"/></svg>41 Boundary Road, Melbourne campus</span><span><svg class="i" width="14" height="14" aria-hidden="true"><use href="assets/icons.svg#clock"/></svg>Mon–Thu 8.30am – 4.30pm · Fri 8.30am – 4.00pm</span><a href="mailto:academic.support@scei-he.edu.au"><svg class="i" width="14" height="14" aria-hidden="true"><use href="assets/icons.svg#mail"/></svg>academic.support@scei-he.edu.au</a></div></div>
+</div></section>
+<section class="pad wrap cat">
+<div class="sec-head"><h2 class="h1">Available to <span class="serif">every student</span></h2><p class="lede">Free services and groups you can use at any point in your studies.</p></div>
+<div class="c3 mt48">
+<div class="bx t p24 g16"><div class="row ac g12"><span class="ci" style="width:44px;height:44px"><svg class="i" width="20" height="20" aria-hidden="true"><use href="assets/icons.svg#heart"/></svg></span><h3 class="t24">Wellbeing</h3></div><ul class="ul"><li><svg class="i" width="16" height="16" aria-hidden="true"><use href="assets/icons.svg#dot"/></svg><span>Personal counselling</span></li><li><svg class="i" width="16" height="16" aria-hidden="true"><use href="assets/icons.svg#dot"/></svg><span>eCounselling</span></li><li><svg class="i" width="16" height="16" aria-hidden="true"><use href="assets/icons.svg#dot"/></svg><span>Student welfare</span></li><li><svg class="i" width="16" height="16" aria-hidden="true"><use href="assets/icons.svg#dot"/></svg><span>Chaplain services</span></li><li><svg class="i" width="16" height="16" aria-hidden="true"><use href="assets/icons.svg#dot"/></svg><span>Muslim prayer rooms and multi-faith spaces</span></li></ul></div>
+<div class="bx t p24 g16"><div class="row ac g12"><span class="ci" style="width:44px;height:44px"><svg class="i" width="20" height="20" aria-hidden="true"><use href="assets/icons.svg#book"/></svg></span><h3 class="t24">Study skills</h3></div><ul class="ul"><li><svg class="i" width="16" height="16" aria-hidden="true"><use href="assets/icons.svg#dot"/></svg><span>Academic progress support</span></li><li><svg class="i" width="16" height="16" aria-hidden="true"><use href="assets/icons.svg#dot"/></svg><span>English language and academic writing workshops</span></li><li><svg class="i" width="16" height="16" aria-hidden="true"><use href="assets/icons.svg#dot"/></svg><span>Time management and study habit workshops</span></li><li><svg class="i" width="16" height="16" aria-hidden="true"><use href="assets/icons.svg#dot"/></svg><span>Disability services</span></li></ul></div>
+<div class="bx t p24 g16"><div class="row ac g12"><span class="ci" style="width:44px;height:44px"><svg class="i" width="20" height="20" aria-hidden="true"><use href="assets/icons.svg#users"/></svg></span><h3 class="t24">Community</h3></div><ul class="ul"><li><svg class="i" width="16" height="16" aria-hidden="true"><use href="assets/icons.svg#dot"/></svg><span>Official Student Association and special interest groups</span></li><li><svg class="i" width="16" height="16" aria-hidden="true"><use href="assets/icons.svg#dot"/></svg><span>Aboriginal and Torres Strait Islander support groups and services</span></li><li><svg class="i" width="16" height="16" aria-hidden="true"><use href="assets/icons.svg#dot"/></svg><span>Mature age student support groups</span></li><li><svg class="i" width="16" height="16" aria-hidden="true"><use href="assets/icons.svg#dot"/></svg><span>Cross-cultural awareness seminars</span></li></ul></div>
+</div><div class="c2 mt48" style="gap:16px">
+<div class="bx t p24 g16" style="min-height:208px"><div class="row ac g12"><span class="ci" style="width:44px;height:44px"><svg class="i" width="20" height="20" aria-hidden="true"><use href="assets/icons.svg#scale"/></svg></span><h3 class="t24">Rights and advice</h3></div><div class="row g8 wrapf"><span class="pill w" style="padding:8px 12px">Student legal services</span><span class="pill w" style="padding:8px 12px">Student advocacy</span></div></div>
+<div class="bx t p24 g16"><div class="row ac g12"><span class="ci" style="width:44px;height:44px"><svg class="i" width="20" height="20" aria-hidden="true"><use href="assets/icons.svg#globe"/></svg></span><h3 class="t24">Living in Australia</h3></div><div class="row g8 wrapf"><span class="pill w" style="padding:8px 12px">Living and studying in Australia seminars</span><span class="pill w" style="padding:8px 12px">Student life and money management seminars</span><span class="pill w" style="padding:8px 12px">Campus information</span></div></div>
+</div></section>
+<section class="pad wrap row g80" id="policies">
+<div class="col g16" style="width:400px;flex-shrink:0"><h2 class="h1">Your rights, policies <span class="serif">and getting help</span></h2><p class="b20">Everything you need to know about accommodation, counselling, confidentiality, complaints and your rights as a student.</p></div>
+<div class="col f1" style="gap:28px">
+<div class="col g8"><h3 class="eyebrow">Wellbeing and facilities</h3><div class="ac2"><details><summary>Accommodation<span class="ci ck pl"><svg class="i" width="16" height="16" aria-hidden="true"><use href="assets/icons.svg#plus"/></svg></span></summary><p class="b16">Our student welfare team can talk you through your options. Email <a href="mailto:student.welfare@scei-he.edu.au">student.welfare@scei-he.edu.au</a>.</p></details><details><summary>Counselling<span class="ci ck pl"><svg class="i" width="16" height="16" aria-hidden="true"><use href="assets/icons.svg#plus"/></svg></span></summary><p class="b16">Personal counselling and eCounselling are free for every student. Email <a href="mailto:student.welfare@scei-he.edu.au">student.welfare@scei-he.edu.au</a> to find out more.</p></details><details><summary>Multi-faith prayer rooms<span class="ci ck pl"><svg class="i" width="16" height="16" aria-hidden="true"><use href="assets/icons.svg#plus"/></svg></span></summary><p class="b16">Muslim prayer rooms and multi-faith spaces are available to all students. Ask student administration for the location on your campus.</p></details><details><summary>Getting help and support<span class="ci ck pl"><svg class="i" width="16" height="16" aria-hidden="true"><use href="assets/icons.svg#plus"/></svg></span></summary><p class="b16">Email <a href="mailto:student.support@scei-he.edu.au">student.support@scei-he.edu.au</a>, or drop in at 41 Boundary Road, Melbourne campus.</p></details></div></div>
+<div class="col g8"><h3 class="eyebrow">Rights and complaints</h3><div class="ac2"><details><summary>Discrimination, harassment and bullying<span class="ci ck pl"><svg class="i" width="16" height="16" aria-hidden="true"><use href="assets/icons.svg#plus"/></svg></span></summary><p class="b16">If something has happened, contact our student welfare team. See <a href="policies.html">Policies and forms</a> for the policies that apply.</p></details><details><summary>Maintaining confidentiality<span class="ci ck pl"><svg class="i" width="16" height="16" aria-hidden="true"><use href="assets/icons.svg#plus"/></svg></span></summary><p class="b16">See <a href="policies.html">Policies and forms</a> for how we handle your information.</p></details><details><summary>Four key steps in complaints resolution<span class="ci ck pl"><svg class="i" width="16" height="16" aria-hidden="true"><use href="assets/icons.svg#plus"/></svg></span></summary><p class="b16">See <a href="policies.html">Policies and forms</a> for the complaints and appeals process.</p></details><details><summary>Information about lodging a complaint<span class="ci ck pl"><svg class="i" width="16" height="16" aria-hidden="true"><use href="assets/icons.svg#plus"/></svg></span></summary><p class="b16">Student administration can explain how to lodge a complaint. Email <a href="mailto:student.support@scei-he.edu.au">student.support@scei-he.edu.au</a>.</p></details><details><summary>ESOS Act: student rights and support<span class="ci ck pl"><svg class="i" width="16" height="16" aria-hidden="true"><use href="assets/icons.svg#plus"/></svg></span></summary><p class="b16">Read about the <a href="esos.html">ESOS framework</a> and how it protects international students.</p></details></div></div>
+<div class="col g8"><h3 class="eyebrow">External support</h3><div class="ac2"><details><summary>External agencies<span class="ci ck pl"><svg class="i" width="16" height="16" aria-hidden="true"><use href="assets/icons.svg#plus"/></svg></span></summary><p class="b16">Our student welfare team can refer you to external agencies. Email <a href="mailto:student.welfare@scei-he.edu.au">student.welfare@scei-he.edu.au</a>.</p></details><details><summary>Legal services for students<span class="ci ck pl"><svg class="i" width="16" height="16" aria-hidden="true"><use href="assets/icons.svg#plus"/></svg></span></summary><p class="b16">Student legal services and student advocacy are available to every student. Ask our student welfare team for details.</p></details></div></div>
+</div></section>
+<section class="pad wrap"><div class="bx a p-cta"><div class="msg"><p class="eyebrow">Student welfare</p><h2 class="h1">Need further <span class="serif">assistance?</span></h2><p class="b20">Our student welfare team is here for you. Send us an email, or drop in to see us on campus.</p><div class="btns"><a class="btn btn-white btn-lg" href="mailto:student.welfare@scei-he.edu.au">Email student welfare</a><a class="btn btn-outline-light" href="contact.html">Contact us</a></div></div><ul>
+<li><span class="ci" style="width:44px;height:44px"><svg class="i" width="18" height="18" aria-hidden="true"><use href="assets/icons.svg#mail"/></svg></span><span><small>Email</small><a class="m15" href="mailto:student.welfare@scei-he.edu.au">student.welfare@scei-he.edu.au</a></span></li><li><span class="ci" style="width:44px;height:44px"><svg class="i" width="18" height="18" aria-hidden="true"><use href="assets/icons.svg#pin"/></svg></span><span><small>Drop in</small><span class="m15">41 Boundary Road, Melbourne campus</span></span></li><li><span class="ci" style="width:44px;height:44px"><svg class="i" width="18" height="18" aria-hidden="true"><use href="assets/icons.svg#clock"/></svg></span><span><small>Opening hours</small><span class="m15">Mon–Thu 8.30am – 4.30pm · Fri 8.30am – 4.00pm</span></span></li></ul></div></section>
+</main>
+
+<div class="stripe" aria-hidden="true"><div class="ticker" data-clone></div></div>
+
+<footer>
+  <div class="wrap">
+    <div class="f-top">
+      <div class="f-brand">
+        <img src="assets/logo-sche-dark.svg" alt="SCEI Higher Education" style="width:199.758px;height:64px">
+        <p>SCEI-HE acknowledges the Traditional Custodians of the lands on which we live, work and learn, and pays respect to Elders past and present.</p>
+        <div><p class="eyebrow" style="color:rgba(255,255,255,.55);font-size:12px;line-height:16px">Our partner</p><img src="assets/logo-scei-dark.svg" alt="SCEI" style="width:128.451px;height:48px;margin-top:10px"></div>
+      </div>
+      <div class="f-cols">
+        <nav class="f-col"><h4>Courses</h4><a href="courses.html#finder">Course finder</a><a href="courses.html#areas">Education Services</a><a href="courses.html#areas">Human Welfare Services</a></nav>
+        <nav class="f-col"><h4>Apply &amp; Fees</h4><a href="how-to-apply.html">How to apply</a><a href="fees.html">Fees &amp; FEE-HELP</a><a href="key-dates.html">Intakes &amp; key dates</a><a href="pathways.html">Pathways</a><a href="credit.html">Credit for prior study</a><a href="#">Student Handbook</a></nav>
+        <nav class="f-col"><h4>Students</h4><a href="student-support.html">Student support</a><a href="professional-practice.html">Professional practice</a><a href="policies.html">Policies &amp; forms</a><a href="student-support.html#policies">Rights &amp; responsibilities</a><a href="#">Safety (SASH)</a><a href="#">Complaints &amp; appeals</a></nav>
+        <nav class="f-col"><h4>About</h4><a href="about.html">About SCEI-HE</a><a href="campuses.html">Our campuses</a><a href="governance.html">Governance &amp; management</a><a href="about.html#accreditation">Accreditation &amp; registration</a><a href="financial-standing.html">Financial standing</a><a href="enrolment-history.html">Enrolment history</a><a href="#">Records verification</a></nav>
+        <nav class="f-col"><h4>Contact</h4><a href="contact.html">Contact us</a><a href="contact.html#enquiry">Enquire</a><a href="find-an-agent.html">Find an agent</a><a href="living-in-australia.html">Living in Australia</a><a href="#">My SCEI-HE</a></nav>
+      </div>
+    </div>
+    <div class="f-bottom">
+      <div class="f-legal"><a href="#">Privacy</a><a href="esos.html">ESOS &amp; tuition protection</a><a href="#">Accessibility</a><a href="#">Complaints &amp; appeals</a><a href="#">Staff</a><a href="#">Sitemap</a></div>
+      <div class="f-meta"><p>TEQSA Provider Number PRV14066 | CRICOS Provider Code 03739K | ABN Number 79 605 294 997</p><p>© 2026 Southern Cross Education Institute – Higher Education. All rights reserved.</p></div>
+    </div>
+  </div>
+</footer>
+
+<script src="js/site.js?v=202612221600"></script>
+<script src="js/courses.js?v=202612221600"></script>
+<script src="js/pages.js?v=202612221600"></script>
+</body>
+</html>

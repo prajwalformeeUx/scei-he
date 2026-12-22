@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SCEI-HE — Fees &amp; FEE-HELP (prototype)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css?v=202612221600">
+<link rel="stylesheet" href="css/pages.css?v=202612221600">
+<style>
+.fh{width:440px;flex-shrink:0;padding:32px;gap:16px}
+.ft td,.ft th{text-align:right}.ft td:first-child,.ft th:first-child{text-align:left}.ft td{padding:24px 8px}.ft th{padding:16px 8px}.ft td:last-child{font-weight:300;font-size:24px;line-height:30px;letter-spacing:-.36px;color:var(--accent)}
+.of{padding:28px 32px 12px}.of dl div{display:flex;justify-content:space-between;gap:24px;padding:14px 0;border-top:1px solid var(--line)}.of dt{font-size:16px;line-height:25px;color:var(--text)}.of dd{font-weight:500;font-size:15px;line-height:20px;color:var(--primary);padding-top:3px;white-space:nowrap}
+.stp{display:grid;grid-template-columns:56px 300px 1fr;gap:40px;padding:32px 40px 32px 32px}
+.stp>ul{list-style:none}.stp>ul>li{display:flex;gap:14px;padding:20px 0;border-top:1px solid var(--line)}.stp>ul>li:first-child{border:0;padding-top:0}.stp>ul>li>div{display:flex;flex-direction:column;gap:8px;flex:1}
+.stp .lk{gap:8px}
+.ift{flex-direction:row;padding:32px;gap:48px}
+.it{width:868px;border:1px solid var(--line);border-radius:6px;border-spacing:0;overflow:hidden;table-layout:fixed;font-size:14px;line-height:20px;color:var(--text);flex-shrink:0;align-self:flex-start}
+.it th{padding:12px 6px;font-weight:500;font-size:12px;line-height:16px;letter-spacing:1.2px;text-transform:uppercase;text-align:right;background:var(--tint);color:var(--primary)}
+.it td{padding:13px 6px;text-align:right;border-bottom:1px solid var(--line);font-weight:500;font-size:15px;color:var(--primary)}.it td:nth-child(2){font-weight:400;font-size:14px;color:var(--text-soft)}
+.it th:first-child,.it td:first-child{text-align:left;padding-left:20px;font-weight:400;font-size:14px;color:var(--text)}.it th:first-child{font-weight:500;font-size:12px;color:var(--primary)}.it th:last-child,.it td:last-child{padding-right:20px}
+.it tr:nth-last-child(2) td,.it tr:last-child td{border:0}.it tbody tr:last-child td{background:var(--primary);color:#fff;font-weight:500;font-size:15px}
+</style>
+</head>
+<body>
+<!-- Header -->
+<header>
+  <div class="utility">
+    <div class="wrap">
+      <div class="left">
+        <a class="item" href="tel:0396024110"><img src="assets/util-phone.svg" width="16" height="16" alt="">(03) 9602 4110</a>
+        <a class="item" href="mailto:enrol@scei-he.edu.au"><img src="assets/util-mail.svg" width="16" height="16" alt="">enrol@scei-he.edu.au</a>
+        <span class="item"><img src="assets/util-clock.svg" width="16" height="16" alt="">Mon - Fri : 08.00-17.00</span>
+      </div>
+      <div class="right">
+        <a href="find-an-agent.html">International Agents</a>
+        <a href="#">My SCEI-HE <img src="assets/icon-ext.svg" width="12" height="12" alt=""></a>
+        <a href="#">Staff logins <img src="assets/icon-ext.svg" width="12" height="12" alt=""></a>
+      </div>
+    </div>
+  </div>
+</header>
+<div class="mainbar">
+  <div class="wrap">
+    <a class="logo" href="index.html" aria-label="SCEI-HE home"><img src="assets/logo.svg" alt="SCEI Higher Education"></a>
+    <nav class="menu" aria-label="Main">
+      <button type="button" aria-expanded="false" aria-controls="mm-courses">Courses <img src="assets/icon-chev-nav.svg" width="14" height="14" alt=""></button>
+      <button type="button" aria-expanded="false" aria-controls="mm-apply" aria-current="page">Apply &amp; Fees <img src="assets/icon-chev-nav.svg" width="14" height="14" alt=""></button>
+      <button type="button" aria-expanded="false" aria-controls="mm-intl">International <img src="assets/icon-chev-nav.svg" width="14" height="14" alt=""></button>
+      <button type="button" aria-expanded="false" aria-controls="mm-students">Students <img src="assets/icon-chev-nav.svg" width="14" height="14" alt=""></button>
+      <button type="button" aria-expanded="false" aria-controls="mm-about">About <img src="assets/icon-chev-nav.svg" width="14" height="14" alt=""></button>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="actions">
+      <a class="icon-btn" aria-label="Search" href="search.html"><img src="assets/icon-search-nav.svg" width="18" height="18" alt=""></a>
+      <a class="btn btn-outline" href="contact.html#enquiry">Enquire</a>
+      <a class="btn btn-teal btn-lg" href="how-to-apply.html">Apply now</a>
+    </div>
+  </div>
+
+  <!-- Mega menu: Courses -->
+  <div class="mega" id="mm-courses">
+    <div class="mega-body">
+      <div class="mega-intro">
+        <p class="eyebrow">Courses</p>
+        <h2>Explore our <span class="serif">courses</span></h2>
+        <p>Prepare for a career in early childhood and teaching or human and community services, or build your English for degree study.</p>
+        <div class="mega-quick pt">
+          <a href="courses.html"><img src="assets/mm-grid-a.svg" width="16" height="16" alt=""><span>Courses overview</span><img class="arr" src="assets/mm-arrow-a.svg" width="14" height="14" alt=""></a>
+          <a href="courses.html#finder"><img src="assets/mm-search.svg" width="16" height="16" alt=""><span>Course finder (all courses)</span><img class="arr" src="assets/mm-arrow-a.svg" width="14" height="14" alt=""></a>
+        </div>
+      </div>
+      <div class="mega-rule"></div>
+      <div class="mega-cols">
+        <div class="mega-col by-area">
+          <div class="mega-col-head"><span class="mega-ic"><img src="assets/mm-cap.svg" width="16" height="16" alt=""></span><span>Education Services<small>3 courses</small></span></div>
+          <a class="mega-link" href="course-details.html"><span>Bachelor of Early Childhood Education (3 Years)<small>Bachelor · AQF 7</small></span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="courses.html#finder"><span>Graduate Diploma in Early Childhood Education<small>Graduate Diploma · AQF 8</small></span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="courses.html#finder"><span>Master of Teaching (Early Childhood and Primary)<small>Master · AQF 9</small></span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-all" href="courses.html"><span>View all Education Services</span><img src="assets/mm-arrow-a.svg" width="14" height="14" alt=""></a>
+        </div>
+        <div class="mega-col by-area">
+          <div class="mega-col-head"><span class="mega-ic"><img src="assets/mm-heart-a.svg" width="16" height="16" alt=""></span><span>Human Welfare Services<small>2 courses</small></span></div>
+          <a class="mega-link" href="courses.html#finder"><span>Bachelor of Human and Community Services<small>Bachelor · AQF 7</small></span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="courses.html#finder"><span>Master of Social Work (Qualifying)<small>Master · AQF 9</small></span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-all" href="courses.html"><span>View all Human Welfare Services</span><img src="assets/mm-arrow-a.svg" width="14" height="14" alt=""></a>
+        </div>
+        <div class="mega-col by-area">
+          <div class="mega-col-head"><span class="mega-ic"><img src="assets/mm-globe-a.svg" width="16" height="16" alt=""></span><span>ELICOS<small>1 course</small></span></div>
+          <a class="mega-link" href="courses.html"><span>English for Academic Purposes<small>English language</small></span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-all" href="courses.html"><span>View all ELICOS</span><img src="assets/mm-arrow-a.svg" width="14" height="14" alt=""></a>
+        </div>
+      </div>
+      <div class="mega-feature tall">
+        <div class="ph"><img class="crop" src="assets/mm-courses.png" alt="Group of smiling students"></div>
+        <div class="txt"><h3>Not sure where to start?</h3><p>Filter by study area, level, campus and intake to find your match.</p><a class="btn btn-white" href="courses.html#finder">Course finder (all courses)</a></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mega menu: Apply & Fees -->
+  <div class="mega" id="mm-apply">
+    <div class="mega-body">
+      <div class="mega-intro">
+        <p class="eyebrow">Apply &amp; Fees</p>
+        <h2>Apply <span class="serif">&amp; fees</span></h2>
+        <div class="mega-quick boxed"><a href="how-to-apply.html"><img src="assets/mm-grid.svg" width="16" height="16" alt=""><span>Apply &amp; Fees overview</span><img class="arr" src="assets/mm-arrow.svg" width="14" height="14" alt=""></a></div>
+      </div>
+      <div class="mega-rule"></div>
+      <div class="mega-cols">
+        <div class="mega-col">
+          <div class="mega-col-head"><span class="mega-ic"><img src="assets/mm-pen.svg" width="16" height="16" alt=""></span>Apply</div>
+          <a class="mega-link" href="how-to-apply.html"><span>How to apply</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="key-dates.html"><span>Intakes &amp; key dates</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="pathways.html"><span>Pathways</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="credit.html"><span>Credit for prior study</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+        </div>
+        <div class="mega-col">
+          <div class="mega-col-head"><span class="mega-ic"><img src="assets/mm-card.svg" width="16" height="16" alt=""></span>Fees</div>
+          <a class="mega-link" href="fees.html"><span>Fees &amp; FEE-HELP</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="fees.html"><span>Domestic fees</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="fees.html?student=international"><span>International fees</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+        </div>
+        <div class="mega-col">
+          <div class="mega-col-head"><span class="mega-ic"><img src="assets/mm-msg.svg" width="16" height="16" alt=""></span>Next steps</div>
+          <a class="mega-link" href="contact.html#enquiry"><span>Enquire</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="contact.html"><span>Contact us</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+        </div>
+      </div>
+      <div class="mega-feature">
+        <div class="ph"><img src="assets/enrol-intl.png" alt="Students working together"></div>
+        <div class="txt"><h3>Ready to apply?</h3><p>Start your application for the next intake.</p><a class="btn btn-white" href="how-to-apply.html">Apply now</a></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mega menu: International -->
+  <div class="mega" id="mm-intl">
+    <div class="mega-body">
+      <div class="mega-intro">
+        <p class="eyebrow">International</p>
+        <h2>International <span class="serif block">students</span></h2>
+        <div class="mega-quick boxed"><a href="living-in-australia.html"><img src="assets/mm-grid.svg" width="16" height="16" alt=""><span>International overview</span><img class="arr" src="assets/mm-arrow.svg" width="14" height="14" alt=""></a></div>
+      </div>
+      <div class="mega-rule"></div>
+      <div class="mega-cols">
+        <div class="mega-col">
+          <div class="mega-col-head"><span class="mega-ic"><img src="assets/mm-globe.svg" width="16" height="16" alt=""></span>Study in Australia</div>
+          <a class="mega-link" href="living-in-australia.html"><span>Living in Australia</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="index.html#courses"><span>International courses</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="fees.html?student=international"><span>International fees</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+        </div>
+        <div class="mega-col">
+          <div class="mega-col-head"><span class="mega-ic"><img src="assets/mm-users.svg" width="16" height="16" alt=""></span>Support</div>
+          <a class="mega-link" href="find-an-agent.html"><span>Find an agent</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="esos.html"><span>ESOS framework</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="student-support.html"><span>Student support</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+        </div>
+      </div>
+      <div class="mega-feature">
+        <div class="ph"><img src="assets/area-elicos.png" alt="Smiling student in a classroom"></div>
+        <div class="txt"><h3>CRICOS 03739K</h3><p>Our courses are registered for international students.</p><a class="btn btn-white" href="how-to-apply.html?student=international">Explore</a></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mega menu: Students -->
+  <div class="mega" id="mm-students">
+    <div class="mega-body">
+      <div class="mega-intro">
+        <p class="eyebrow">Students</p>
+        <h2>For <span class="serif">students</span></h2>
+        <div class="mega-quick boxed"><a href="student-support.html"><img src="assets/mm-grid.svg" width="16" height="16" alt=""><span>Students overview</span><img class="arr" src="assets/mm-arrow.svg" width="14" height="14" alt=""></a></div>
+      </div>
+      <div class="mega-rule"></div>
+      <div class="mega-cols">
+        <div class="mega-col">
+          <div class="mega-col-head"><span class="mega-ic"><img src="assets/mm-heart.svg" width="16" height="16" alt=""></span>Support</div>
+          <a class="mega-link" href="student-support.html"><span>Student support</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="professional-practice.html"><span>Professional practice</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="#"><span>Safety (SASH)</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+        </div>
+        <div class="mega-col">
+          <div class="mega-col-head"><span class="mega-ic"><img src="assets/mm-book.svg" width="16" height="16" alt=""></span>Policies</div>
+          <a class="mega-link" href="policies.html"><span>Policies &amp; forms</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="student-support.html#policies"><span>Rights &amp; responsibilities</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="#"><span>Complaints &amp; appeals</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+        </div>
+      </div>
+      <div class="mega-feature">
+        <div class="ph"><img src="assets/area-welfare.png" alt="Student holding books"></div>
+        <div class="txt"><h3>My SCEI-HE</h3><p>Log in to the student portal.</p><a class="btn btn-white" href="#">Log in to My SCEI-HE</a></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mega menu: About -->
+  <div class="mega" id="mm-about">
+    <div class="mega-body">
+      <div class="mega-intro">
+        <p class="eyebrow">About</p>
+        <h2>About <span class="serif block">SCEI-HE</span></h2>
+        <div class="mega-quick boxed"><a href="about.html"><img src="assets/mm-grid.svg" width="16" height="16" alt=""><span>About overview</span><img class="arr" src="assets/mm-arrow.svg" width="14" height="14" alt=""></a></div>
+      </div>
+      <div class="mega-rule"></div>
+      <div class="mega-cols">
+        <div class="mega-col">
+          <div class="mega-col-head"><span class="mega-ic"><img src="assets/mm-users.svg" width="16" height="16" alt=""></span>Who we are</div>
+          <a class="mega-link" href="about.html"><span>About SCEI-HE</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="campuses.html"><span>Our campuses</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="governance.html"><span>Governance &amp; management</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+        </div>
+        <div class="mega-col">
+          <div class="mega-col-head"><span class="mega-ic"><img src="assets/mm-shield.svg" width="16" height="16" alt=""></span>Trust &amp; compliance</div>
+          <a class="mega-link" href="about.html#accreditation"><span>Accreditation &amp; registration</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="financial-standing.html"><span>Financial standing</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="enrolment-history.html"><span>Enrolment history</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="#"><span>Records verification</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+        </div>
+      </div>
+      <div class="mega-feature">
+        <div class="ph"><img src="assets/mm-about.png" alt="SCEI-HE campus"></div>
+        <div class="txt"><h3>TEQSA PRV14066</h3><p>Nationally recognised, quality assured higher education provider.</p><a class="btn btn-white" href="about.html">Explore</a></div>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="scrim" id="scrim"></div>
+
+<main>
+<section class="wrap p-hero">
+<nav class="crumb" aria-label="Breadcrumb"><a href="index.html">Home</a><svg class="i" width="12" height="12" aria-hidden="true"><use href="assets/icons.svg#chev"/></svg><span>Apply &amp; Fees</span><svg class="i" width="12" height="12" aria-hidden="true"><use href="assets/icons.svg#chev"/></svg><span aria-current="page">Fees &amp; FEE-HELP</span></nav>
+<div class="p-top"><div class="p-copy"><h1>Fees &amp; <span class="serif">FEE-HELP</span></h1><p class="b20" data-when="student:domestic">The fees below apply to domestic students. Fees are subject to change. FEE-HELP is available for eligible applicants, see the section below on how to apply.</p><p class="b20" data-when="student:international" hidden>The fees below apply to international students in 2026. Fees are subject to change.</p>
+<div class="pt" data-group="student" role="group" aria-label="Student type"><button data-val="domestic"><svg class="i" width="16" height="16" aria-hidden="true"><use href="assets/icons.svg#user"/></svg>Domestic students</button><button data-val="international"><svg class="i" width="16" height="16" aria-hidden="true"><use href="assets/icons.svg#globe"/></svg>International students</button></div></div>
+<div class="bx n fh"><span class="ci" style="width:48px;height:48px"><svg class="i" width="22" height="22" aria-hidden="true"><use href="assets/icons.svg#wallet"/></svg></span><h2 class="t40">FEE-HELP <span class="serif">loans</span></h2><p class="b16">For eligible domestic students. The Australian Government pays your tuition fees directly to SCEI-HE, and you repay through the ATO.</p><a class="lk" style="padding-top:8px" href="#apply">How to apply for FEE-HELP<svg class="i" width="16" height="16" aria-hidden="true"><use href="assets/icons.svg#arrow"/></svg></a></div></div>
+<nav class="onpage" aria-label="On this page"><span class="eyebrow">On this page</span><a href="#fees"><span data-when="student:domestic">Domestic student fees</span><span data-when="student:international" hidden>International student fees</span></a><a href="#other">Other fees and charges</a><a href="#fee-help">What is FEE-HELP</a><a href="#apply">How to apply</a><a href="#census">Census date</a><p class="rev"><svg class="i" width="14" height="14" aria-hidden="true"><use href="assets/icons.svg#cal"/></svg>Last reviewed 24 Nov 2026</p></nav>
+</section>
+<div id="fees">
+<section class="pad wrap" data-when="student:domestic">
+<div class="sec-head"><h2 class="h1">Domestic <span class="serif">student fees</span></h2><p class="lede">Full course fees for 2026. Fees are subject to change.</p></div>
+<table class="tb ft mt48"><colgroup><col><col style="width:128px"><col style="width:146px"><col style="width:116px"><col style="width:146px"><col style="width:146px"><col style="width:190px"></colgroup><thead><tr><th>Course</th><th>Duration</th><th>Per subject</th><th>Subjects</th><th>Tuition fee</th><th>Other fees</th><th>Total fee</th></tr></thead><tbody id="dt"></tbody></table>
+<p class="b13 mt48">Other fees cover library and application fees. All amounts in AUD.</p></section>
+<section class="pad wrap" data-when="student:international" hidden>
+<div class="sec-head"><h2 class="h1">International <span class="serif">student fees</span></h2><p class="lede">Fees for 2026, shown per course. Fees are subject to change.</p></div>
+<div class="col g16 mt48" id="it"></div></section>
+</div>
+<section class="pad wrap" id="other">
+<div class="sec-head"><h2 class="h1">Other fees <span class="serif">and charges</span></h2><p class="lede">Administration fees for documents, changes to your enrolment and assessments.</p></div>
+<div class="c2 mt48"><div class="bx w of"><div class="row ac g12" style="padding-bottom:16px"><span class="ci" style="width:40px;height:40px"><svg class="i" width="18" height="18" aria-hidden="true"><use href="assets/icons.svg#doc"/></svg></span><h3 class="t24">Documents and letters</h3></div><dl id="o1"></dl></div><div class="bx w of"><div class="row ac g12" style="padding-bottom:16px"><span class="ci" style="width:40px;height:40px"><svg class="i" width="18" height="18" aria-hidden="true"><use href="assets/icons.svg#clip"/></svg></span><h3 class="t24">Enrolment and assessment</h3></div><dl id="o2"></dl></div></div>
+</section>
+<section class="pad wrap" id="fee-help"><div class="bx n g48" style="padding:64px"><div class="row g80"><div class="col g16" style="width:460px;flex-shrink:0"><p class="eyebrow">Domestic students</p><h2 class="h1">What is <span class="serif">FEE-HELP?</span></h2></div><div class="col g16"><p class="b20 xx">FEE-HELP is a loan program to assist eligible fee paying domestic students to pay their tuition fees in Higher Education. If you take out a FEE-HELP loan, the Australian Government pays the loan amount directly to SCEI-HE on your behalf.</p><p class="b16">You will be responsible for any gap amount in the tuition fees which is not covered by the loan. You will owe a debt to the Australian Government for the loan, which will be managed by the Australian Taxation Office (ATO).</p><p class="b16">FEE-HELP is only available to eligible fee paying domestic students. These students are enrolled in fee paying places at providers and charged tuition fees for their studies.</p></div></div>
+<div class="c3"><div class="bx p24 g14" style="background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12)"><span class="ci" style="width:40px;height:40px"><svg class="i" width="18" height="18" aria-hidden="true"><use href="assets/icons.svg#bank"/></svg></span><h3 class="t24">Paid directly to us</h3><p class="b14">The Australian Government pays the loan amount straight to SCEI-HE on your behalf.</p></div><div class="bx p24 g14" style="background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12)"><span class="ci" style="width:40px;height:40px"><svg class="i" width="18" height="18" aria-hidden="true"><use href="assets/icons.svg#split"/></svg></span><h3 class="t24">Your choice of how to pay</h3><p class="b14">Pay all your fees upfront, pay some upfront and borrow the rest, or borrow it all, up to your FEE-HELP limit.</p></div><div class="bx p24 g14" style="background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12)"><span class="ci" style="width:40px;height:40px"><svg class="i" width="18" height="18" aria-hidden="true"><use href="assets/icons.svg#receipt"/></svg></span><h3 class="t24">Repaid through the ATO</h3><p class="b14">Your debt to the Australian Government is managed by the Australian Taxation Office.</p></div></div></div></section>
+<section class="pad wrap" id="apply">
+<div class="sec-head"><h2 class="h1">How to <span class="serif">apply</span></h2><p class="lede">Three steps to get your FEE-HELP loan in place before your census date.</p></div>
+<div class="col g16 mt48">
+<div class="w stp" style="border-radius:8px"><span class="ci t24" style="width:56px;height:56px;background:var(--primary);color:#fff">01</span><div class="col g8"><p class="eyebrow">Step 1</p><h3 class="t30">Before you apply</h3><p class="b14">Check you meet the requirements and have your USI and TFN ready.</p></div><ul>
+<li><span class="ci ck"><svg class="i" width="13" height="13" aria-hidden="true"><use href="assets/icons.svg#check"/></svg></span><div><p class="m15">Read the government information booklet</p><a class="lk" href="https://www.studyassist.gov.au" target="_blank" rel="noopener">2025 FEE-HELP information booklet – Study Assist, Australian Government<svg class="i" width="14" height="14" aria-hidden="true"><use href="assets/icons.svg#ext"/></svg></a></div></li>
+<li><span class="ci ck"><svg class="i" width="13" height="13" aria-hidden="true"><use href="assets/icons.svg#check"/></svg></span><div><p class="m15">Meet the citizenship requirements. You must be:</p><ul class="dots"><li><svg class="i" width="16" height="16" aria-hidden="true"><use href="assets/icons.svg#dot"/></svg><span>An Australian citizen, who studies at least one unit of your course while living in Australia</span></li><li><svg class="i" width="16" height="16" aria-hidden="true"><use href="assets/icons.svg#dot"/></svg><span>A New Zealand Special Category Visa (SCV) holder, or an eligible former New Zealand SCV holder, who meets the long-term residency requirements, and who studies your entire course while living in Australia</span></li><li><svg class="i" width="16" height="16" aria-hidden="true"><use href="assets/icons.svg#dot"/></svg><span>A permanent humanitarian visa holder, or an eligible former permanent humanitarian visa holder, who studies your entire course while living in Australia</span></li><li><svg class="i" width="16" height="16" aria-hidden="true"><use href="assets/icons.svg#dot"/></svg><span>A Pacific Engagement Visa (PEV) holder, who studies your entire course while living in Australia</span></li></ul></div></li>
+<li><span class="ci ck"><svg class="i" width="13" height="13" aria-hidden="true"><use href="assets/icons.svg#check"/></svg></span><div><p class="m15">Have a valid USI (Unique Student Identifier)</p><p class="b14">From 1 January 2023, all higher education students, including those who commenced prior to 2021, must have a USI in order to graduate and receive their award. This includes all onshore international students. Continuing students should also get their USI as soon as possible. A USI is a student’s lifelong education number.</p><a class="lk" href="https://www.usi.gov.au" target="_blank" rel="noopener">Create and submit your USI for verification – Australian Government – USI<svg class="i" width="14" height="14" aria-hidden="true"><use href="assets/icons.svg#ext"/></svg></a></div></li>
+<li><span class="ci ck"><svg class="i" width="13" height="13" aria-hidden="true"><use href="assets/icons.svg#check"/></svg></span><div><p class="m15">Have a valid TFN (Tax File Number)</p><p class="b14">When we submit your HELP loan data to the government, your TFN is verified against Australian Taxation Office data. Your TFN must be verified before your census date for you to be eligible to receive the loan.</p><a class="lk" href="https://www.ato.gov.au" target="_blank" rel="noopener">Apply for a tax file number on the ATO website<svg class="i" width="14" height="14" aria-hidden="true"><use href="assets/icons.svg#ext"/></svg></a></div></li>
+<li><span class="ci ck"><svg class="i" width="13" height="13" aria-hidden="true"><use href="assets/icons.svg#check"/></svg></span><div><p class="m15">Check your FEE-HELP loan limit</p><p class="b14">There’s a combined limit to how much you can borrow under HECS-HELP, FEE-HELP and VET Student Loans. This is called your HELP loan limit.</p><ul class="dots"><li><svg class="i" width="16" height="16" aria-hidden="true"><use href="assets/icons.svg#dot"/></svg><span>If you’ve reached your combined HELP loan limit, you’ll need to pay your tuition fees before the census date to ensure that your enrolment isn’t cancelled.</span></li><li><svg class="i" width="16" height="16" aria-hidden="true"><use href="assets/icons.svg#dot"/></svg><span>Find out your current HELP limit, and how much of your HELP balance you have left to borrow, on the myHELP balance portal.</span></li></ul><a class="lk" href="https://www.studyassist.gov.au" target="_blank" rel="noopener">How to check your combined HELP loan limit – Study Assist<svg class="i" width="14" height="14" aria-hidden="true"><use href="assets/icons.svg#ext"/></svg></a></div></li></ul></div>
+<div class="w stp" style="border-radius:8px"><span class="ci t24" style="width:56px;height:56px;background:var(--primary);color:#fff">02</span><div class="col g8"><p class="eyebrow">Step 2</p><h3 class="t30">Apply to the course</h3><p class="b14">Tell us you want FEE-HELP, then complete your eCAF before the census date.</p></div><ul>
+<li><span class="ci ck"><svg class="i" width="13" height="13" aria-hidden="true"><use href="assets/icons.svg#check"/></svg></span><div><p class="m15">Let us know if you intend to apply for FEE-HELP</p><p class="b14">Let us know through <a class="tl" href="how-to-apply.html">Apply now</a> that you intend to apply for FEE-HELP.</p></div></li>
+<li><span class="ci ck"><svg class="i" width="13" height="13" aria-hidden="true"><use href="assets/icons.svg#check"/></svg></span><div><p class="m15">Confirm your application via the government eCAF portal</p><p class="b14">If you indicated you want to access a loan, the Department of Education will send instructions to your SCEI-HE student email account. Follow these to log in to the government’s eCAF portal.</p></div></li>
+<li><span class="ci ck"><svg class="i" width="13" height="13" aria-hidden="true"><use href="assets/icons.svg#check"/></svg></span><div><p class="m15">Submit the Request for FEE-HELP eCAF by the census date</p><p class="b14">Once you submit your eCAF with a validated Tax File Number, it will be approved and a loan approval letter will be issued to you the next day.</p></div></li></ul></div>
+<div class="w stp" style="border-radius:8px"><span class="ci t24" style="width:56px;height:56px;background:var(--primary);color:#fff">03</span><div class="col g8"><p class="eyebrow">Step 3</p><h3 class="t30">Track your invoice, CAN and census date</h3></div><ul><li><span class="ci ck"><svg class="i" width="13" height="13" aria-hidden="true"><use href="assets/icons.svg#check"/></svg></span><div><p class="m15">Keep an eye on three things</p><ul class="dots"><li><svg class="i" width="16" height="16" aria-hidden="true"><use href="assets/icons.svg#dot"/></svg><span>Your invoice</span></li><li><svg class="i" width="16" height="16" aria-hidden="true"><use href="assets/icons.svg#dot"/></svg><span>Your Commonwealth Assistance Notice (CAN)</span></li><li><svg class="i" width="16" height="16" aria-hidden="true"><use href="assets/icons.svg#dot"/></svg><span>The census date for each unit you study</span></li></ul></div></li></ul></div>
+</div></section>
+<section class="pad wrap" id="census">
+<div class="sec-head"><h2 class="h1">Your CAN and <span class="serif">census date</span></h2><p class="lede">Two dates and documents that affect your enrolment, fees and academic record.</p></div>
+<div class="c2 mt48"><div class="bx w p32 g16"><span class="ci" style="width:48px;height:48px"><svg class="i" width="22" height="22" aria-hidden="true"><use href="assets/icons.svg#notice"/></svg></span><h3 class="t30">Commonwealth Assistance Notice (CAN)</h3><p class="b16">SCEI-HE will issue students the CAN within 28 days of the earliest census date indicated in the CAN. A notification email will be sent to your SCEI-HE student email account and your nominated personal email when your CAN is available.</p><p class="row g12 p16 g r6 b14 xx" style="align-items:flex-start"><span class="pill" style="padding:4px 10px;background:var(--accent);color:#fff">14 days</span>If you believe the information on your CAN is incorrect, you may ask in writing for it to be corrected within 14 days of the CAN being given.</p></div>
+<div class="bx t p32 g16"><span class="ci" style="width:48px;height:48px"><svg class="i" width="22" height="22" aria-hidden="true"><use href="assets/icons.svg#cal"/></svg></span><h3 class="t30">Census date</h3><p class="b16">SCEI-HE sets a census date for each unit of study it provides, or proposes to provide, during a year. It is important to be aware of your subject census date(s) and how they impact your enrolment, fees and academic record. The census date is:</p><ul class="dots" style="gap:10px"><li><svg class="i" width="16" height="16" aria-hidden="true"><use href="assets/icons.svg#dot"/></svg><span>The last date before which you can withdraw from a unit and not incur a HELP debt for that unit</span></li><li><svg class="i" width="16" height="16" aria-hidden="true"><use href="assets/icons.svg#dot"/></svg><span>The last date before which you must submit requests for FEE-HELP</span></li><li><svg class="i" width="16" height="16" aria-hidden="true"><use href="assets/icons.svg#dot"/></svg><span>The date by which you must submit a ‘request for Commonwealth assistance’ form, or SCEI-HE will cancel your enrolment in the unit</span></li><li><svg class="i" width="16" height="16" aria-hidden="true"><use href="assets/icons.svg#dot"/></svg><span>The date after which any special circumstances are taken to apply</span></li></ul></div></div>
+</section>
+<section class="pad wrap"><div class="bx a p-cta"><div class="msg"><p class="eyebrow">Admissions</p><h2 class="h1">Questions about <span class="serif">fees?</span></h2><p class="b20">Talk to our team about course fees and FEE-HELP, or start your application today.</p><div class="btns"><a class="btn btn-white btn-lg" href="how-to-apply.html">Apply now</a><a class="btn btn-outline-light" href="contact.html#enquiry">Enquire</a></div></div><ul>
+<li><span class="ci" style="width:44px;height:44px"><svg class="i" width="18" height="18" aria-hidden="true"><use href="assets/icons.svg#mail"/></svg></span><span><small>Email</small><a class="m15" href="mailto:enrol@scei-he.edu.au">enrol@scei-he.edu.au</a></span></li><li><span class="ci" style="width:44px;height:44px"><svg class="i" width="18" height="18" aria-hidden="true"><use href="assets/icons.svg#phone"/></svg></span><span><small>Call</small><a class="m15" href="tel:0396024110">(03) 9602 4110</a></span></li><li><span class="ci" style="width:44px;height:44px"><svg class="i" width="18" height="18" aria-hidden="true"><use href="assets/icons.svg#clock"/></svg></span><span><small>Office hours</small><span class="m15">Mon – Fri · 08:00 – 17:00</span></span></li></ul></div></section>
+</main>
+
+<div class="stripe" aria-hidden="true"><div class="ticker" data-clone></div></div>
+
+<footer>
+  <div class="wrap">
+    <div class="f-top">
+      <div class="f-brand">
+        <img src="assets/logo-sche-dark.svg" alt="SCEI Higher Education" style="width:199.758px;height:64px">
+        <p>SCEI-HE acknowledges the Traditional Custodians of the lands on which we live, work and learn, and pays respect to Elders past and present.</p>
+        <div><p class="eyebrow" style="color:rgba(255,255,255,.55);font-size:12px;line-height:16px">Our partner</p><img src="assets/logo-scei-dark.svg" alt="SCEI" style="width:128.451px;height:48px;margin-top:10px"></div>
+      </div>
+      <div class="f-cols">
+        <nav class="f-col"><h4>Courses</h4><a href="courses.html#finder">Course finder</a><a href="courses.html#areas">Education Services</a><a href="courses.html#areas">Human Welfare Services</a></nav>
+        <nav class="f-col"><h4>Apply &amp; Fees</h4><a href="how-to-apply.html">How to apply</a><a href="fees.html">Fees &amp; FEE-HELP</a><a href="key-dates.html">Intakes &amp; key dates</a><a href="pathways.html">Pathways</a><a href="credit.html">Credit for prior study</a><a href="#">Student Handbook</a></nav>
+        <nav class="f-col"><h4>Students</h4><a href="student-support.html">Student support</a><a href="professional-practice.html">Professional practice</a><a href="policies.html">Policies &amp; forms</a><a href="student-support.html#policies">Rights &amp; responsibilities</a><a href="#">Safety (SASH)</a><a href="#">Complaints &amp; appeals</a></nav>
+        <nav class="f-col"><h4>About</h4><a href="about.html">About SCEI-HE</a><a href="campuses.html">Our campuses</a><a href="governance.html">Governance &amp; management</a><a href="about.html#accreditation">Accreditation &amp; registration</a><a href="financial-standing.html">Financial standing</a><a href="enrolment-history.html">Enrolment history</a><a href="#">Records verification</a></nav>
+        <nav class="f-col"><h4>Contact</h4><a href="contact.html">Contact us</a><a href="contact.html#enquiry">Enquire</a><a href="find-an-agent.html">Find an agent</a><a href="living-in-australia.html">Living in Australia</a><a href="#">My SCEI-HE</a></nav>
+      </div>
+    </div>
+    <div class="f-bottom">
+      <div class="f-legal"><a href="#">Privacy</a><a href="esos.html">ESOS &amp; tuition protection</a><a href="#">Accessibility</a><a href="#">Complaints &amp; appeals</a><a href="#">Staff</a><a href="#">Sitemap</a></div>
+      <div class="f-meta"><p>TEQSA Provider Number PRV14066 | CRICOS Provider Code 03739K | ABN Number 79 605 294 997</p><p>© 2026 Southern Cross Education Institute – Higher Education. All rights reserved.</p></div>
+    </div>
+  </div>
+</footer>
+
+<script src="js/site.js?v=202612221600"></script>
+<script src="js/courses.js?v=202612221600"></script>
+<script src="js/pages.js?v=202612221600"></script>
+<script>
+const $=id=>document.getElementById(id);
+$("dt").innerHTML=`Bachelor of Human and Community Services|CRS1400527|3 years|$2,033.35|24|$48,800|$1,800|$50,600
+Bachelor of Early Childhood Education|CRS1400780|3 years|$1,943.75|24|$46,650|$1,800|$48,450
+Graduate Diploma in Early Childhood Education|CRS1401060|1 year|$2,025|8|$16,200|$1,800|$18,000
+Master of Social Work (Qualifying)|CRS1401276|2 years|$2,000|16|$32,000|$1,800|$39,800
+Master of Teaching (Early Childhood and Primary)|CRS1401286|2 years|$1,894.74|19|$36,000|$1,800|$41,800`.split("\n").map(l=>{const c=l.split("|");return `<tr><td><span class="m15" style="display:block">${c[0]}</span><span class="b13" style="display:block;margin-top:4px">${c[1]}</span></td>${c.slice(2).map(x=>`<td>${x}</td>`).join("")}</tr>`}).join("");
+const dl=s=>s.split("\n").map(l=>{const [a,b]=l.split("|");return `<div><dt>${a}</dt><dd>${b}</dd></div>`}).join("");
+$("o1").innerHTML=dl(`Re-issue of Testamur|$200
+Re-issue of Academic Transcript|$100
+Re-issue Letter of Course Completion|$100
+Re-issue Letter of Placement Completion|$100
+Issue of Statement of Results|$100
+Other letters (confirmation of holiday or studies, 50% course progress, etc.)|$50 per letter
+Re-issue Student ID Card|$30
+Units Outline / Course Syllabus|$300`);
+$("o2").innerHTML=dl(`Grade Review Fee|$200
+Re-taking Additional Placement|$250 per week
+Re-taking Assessments|$250 per week
+Late Payment of Fees|$200 per week
+Reinstatement of Enrolment|$300
+Deferment Administration Fee|$300
+Withdrawal Administration Fee|$300
+Change of Course|$300
+Course Extension Fee|$300`);
+// Each row: tuition per semester; placement; total tuition; total fees (indicative, onshore, offshore, then temporary visa holders where offered)
+const W="Professional Practice / Work Integrated Learning";
+const INT=[["Bachelor of Human and Community Services",W,"15,000 8,000 8,000","3,000 3,000 3,000","93,000 51,000 51,000","94,800 52,800 52,800"],
+["Bachelor of Early Childhood Education",W,"15,000 9,000 9,000","4,000 4,000 4,000","94,000 58,000 58,000","95,800 59,800 59,800"],
+["Graduate Diploma in Early Childhood Education",W,"15,000 11,000 11,000 9,000","2,500 2,500 2,500 2,500","32,500 24,500 24,500 20,500","34,300 26,300 26,300 22,300"],
+["Master of Social Work (Qualifying)","Field Placement Fee","15,000 8,000 11,500","6,000 6,000 6,000","66,000 38,000 52,000","67,800 39,800 53,800"],
+["Master of Teaching (Early Childhood and Primary)","Professional Practice","15,000 9,000 12,500","4,000 4,000 4,000","64,000 40,000 54,000","65,800 41,800 55,800"]];
+$("it").innerHTML=INT.map(([n,w,a,b,c,t])=>{const T=t.split(" "),k=T.length,rep=v=>Array(k).fill(v).join(" ");
+  const row=(l,v)=>`<tr><td>${l}</td>${v.split(" ").map(x=>`<td>$${x}</td>`).join("")}</tr>`;
+  return `<article class="bx w ift"><div class="col g12 f1"><p class="eyebrow">Course</p><h3 class="t30">${n}</h3><div class="col g4 p16 g r6"><span class="b13">Onshore discounted total</span><span class="t40 tl">$${T[1]}</span><span class="b13">Indicative total $${T[0]}</span></div></div>
+<table class="it"><colgroup><col>${`<col style="width:${k>3?124:142}px">`.repeat(k-1)}<col style="width:${k>3?138:156}px"></colgroup><thead><tr><th>Fees</th>${["Indicative","Onshore discounted","Offshore discounted","Temporary visa holders"].slice(0,k).map(x=>`<th>${x}</th>`).join("")}</tr></thead><tbody>${row("Tuition fee per semester",a)+row(w,b)+row("Total tuition fee (incl. work placement)",c)+row("Application fee",rep("300"))+row("Library fee",rep("1,500"))+row("Non-tuition fee total",rep("1,800"))+row("Total fees",t)}</tbody></table></article>`}).join("");
+</script>
+</body>
+</html>

@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SCEI-HE — Search results (prototype)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css?v=202612221600">
+<link rel="stylesheet" href="css/pages.css?v=202612221600">
+<style>
+.p-hero{gap:28px;padding-bottom:40px}
+.p-hero h1{font-weight:300;font-size:84px;line-height:88px;letter-spacing:-2.1px;color:var(--primary)}.p-hero h1 .serif{font-size:90px;letter-spacing:-.9px;color:var(--accent)}
+.sb1{display:flex;align-items:center;gap:12px;width:820px;padding:8px 8px 8px 20px;background:#fff;border:1px solid #d1d6db;border-radius:8px}.sb1:focus-within{border-color:var(--accent);box-shadow:0 0 0 3px rgba(42,111,125,.15)}.sb1 input{flex:1;border:0;outline:0;font:inherit;font-weight:300;font-size:20px;line-height:31px;color:var(--text)}.sb1 input::-webkit-search-cancel-button{display:none}
+.pop{padding:5px 12px;border:1px solid var(--line);border-radius:999px;background:#fff;font-weight:500;font-size:14px;line-height:20px;color:var(--primary)}.pop:hover{background:var(--tint)}
+.fs{appearance:none;-webkit-appearance:none;padding:9px 34px 9px 14px;border:1px solid #d1d6db;border-radius:999px;background:#fff url(assets/k-chev.svg) no-repeat right 12px center/14px 14px;font:inherit;font-weight:500;font-size:14px;line-height:20px;color:var(--primary);cursor:pointer}.fs.on{background-color:var(--primary);border-color:var(--primary);color:#fff;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23a9dbe3' stroke-width='1.75' stroke-linecap='round'%3E%3Cpath d='M4 6l4 4 4-4'/%3E%3C/svg%3E")}.fs option{background:#fff;color:var(--text)}
+.pgs a{display:flex;align-items:center;gap:16px;padding:18px 24px;background:#fff;border-radius:8px}.pgs a:hover{background:var(--tint)}
+</style>
+</head>
+<body>
+<!-- Header -->
+<header>
+  <div class="utility">
+    <div class="wrap">
+      <div class="left">
+        <a class="item" href="tel:0396024110"><img src="assets/util-phone.svg" width="16" height="16" alt="">(03) 9602 4110</a>
+        <a class="item" href="mailto:enrol@scei-he.edu.au"><img src="assets/util-mail.svg" width="16" height="16" alt="">enrol@scei-he.edu.au</a>
+        <span class="item"><img src="assets/util-clock.svg" width="16" height="16" alt="">Mon - Fri : 08.00-17.00</span>
+      </div>
+      <div class="right">
+        <a href="find-an-agent.html">International Agents</a>
+        <a href="#">My SCEI-HE <img src="assets/icon-ext.svg" width="12" height="12" alt=""></a>
+        <a href="#">Staff logins <img src="assets/icon-ext.svg" width="12" height="12" alt=""></a>
+      </div>
+    </div>
+  </div>
+</header>
+<div class="mainbar">
+  <div class="wrap">
+    <a class="logo" href="index.html" aria-label="SCEI-HE home"><img src="assets/logo.svg" alt="SCEI Higher Education"></a>
+    <nav class="menu" aria-label="Main">
+      <button type="button" aria-expanded="false" aria-controls="mm-courses">Courses <img src="assets/icon-chev-nav.svg" width="14" height="14" alt=""></button>
+      <button type="button" aria-expanded="false" aria-controls="mm-apply">Apply &amp; Fees <img src="assets/icon-chev-nav.svg" width="14" height="14" alt=""></button>
+      <button type="button" aria-expanded="false" aria-controls="mm-intl">International <img src="assets/icon-chev-nav.svg" width="14" height="14" alt=""></button>
+      <button type="button" aria-expanded="false" aria-controls="mm-students">Students <img src="assets/icon-chev-nav.svg" width="14" height="14" alt=""></button>
+      <button type="button" aria-expanded="false" aria-controls="mm-about">About <img src="assets/icon-chev-nav.svg" width="14" height="14" alt=""></button>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="actions">
+      <a class="icon-btn" aria-label="Search" href="search.html"><img src="assets/icon-search-nav.svg" width="18" height="18" alt=""></a>
+      <a class="btn btn-outline" href="contact.html#enquiry">Enquire</a>
+      <a class="btn btn-teal btn-lg" href="how-to-apply.html">Apply now</a>
+    </div>
+  </div>
+
+  <!-- Mega menu: Courses -->
+  <div class="mega" id="mm-courses">
+    <div class="mega-body">
+      <div class="mega-intro">
+        <p class="eyebrow">Courses</p>
+        <h2>Explore our <span class="serif">courses</span></h2>
+        <p>Prepare for a career in early childhood and teaching or human and community services, or build your English for degree study.</p>
+        <div class="mega-quick pt">
+          <a href="courses.html"><img src="assets/mm-grid-a.svg" width="16" height="16" alt=""><span>Courses overview</span><img class="arr" src="assets/mm-arrow-a.svg" width="14" height="14" alt=""></a>
+          <a href="courses.html#finder"><img src="assets/mm-search.svg" width="16" height="16" alt=""><span>Course finder (all courses)</span><img class="arr" src="assets/mm-arrow-a.svg" width="14" height="14" alt=""></a>
+        </div>
+      </div>
+      <div class="mega-rule"></div>
+      <div class="mega-cols">
+        <div class="mega-col by-area">
+          <div class="mega-col-head"><span class="mega-ic"><img src="assets/mm-cap.svg" width="16" height="16" alt=""></span><span>Education Services<small>3 courses</small></span></div>
+          <a class="mega-link" href="course-details.html"><span>Bachelor of Early Childhood Education (3 Years)<small>Bachelor · AQF 7</small></span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="courses.html#finder"><span>Graduate Diploma in Early Childhood Education<small>Graduate Diploma · AQF 8</small></span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="courses.html#finder"><span>Master of Teaching (Early Childhood and Primary)<small>Master · AQF 9</small></span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-all" href="courses.html"><span>View all Education Services</span><img src="assets/mm-arrow-a.svg" width="14" height="14" alt=""></a>
+        </div>
+        <div class="mega-col by-area">
+          <div class="mega-col-head"><span class="mega-ic"><img src="assets/mm-heart-a.svg" width="16" height="16" alt=""></span><span>Human Welfare Services<small>2 courses</small></span></div>
+          <a class="mega-link" href="courses.html#finder"><span>Bachelor of Human and Community Services<small>Bachelor · AQF 7</small></span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="courses.html#finder"><span>Master of Social Work (Qualifying)<small>Master · AQF 9</small></span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-all" href="courses.html"><span>View all Human Welfare Services</span><img src="assets/mm-arrow-a.svg" width="14" height="14" alt=""></a>
+        </div>
+        <div class="mega-col by-area">
+          <div class="mega-col-head"><span class="mega-ic"><img src="assets/mm-globe-a.svg" width="16" height="16" alt=""></span><span>ELICOS<small>1 course</small></span></div>
+          <a class="mega-link" href="courses.html"><span>English for Academic Purposes<small>English language</small></span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-all" href="courses.html"><span>View all ELICOS</span><img src="assets/mm-arrow-a.svg" width="14" height="14" alt=""></a>
+        </div>
+      </div>
+      <div class="mega-feature tall">
+        <div class="ph"><img class="crop" src="assets/mm-courses.png" alt="Group of smiling students"></div>
+        <div class="txt"><h3>Not sure where to start?</h3><p>Filter by study area, level, campus and intake to find your match.</p><a class="btn btn-white" href="courses.html#finder">Course finder (all courses)</a></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mega menu: Apply & Fees -->
+  <div class="mega" id="mm-apply">
+    <div class="mega-body">
+      <div class="mega-intro">
+        <p class="eyebrow">Apply &amp; Fees</p>
+        <h2>Apply <span class="serif">&amp; fees</span></h2>
+        <div class="mega-quick boxed"><a href="how-to-apply.html"><img src="assets/mm-grid.svg" width="16" height="16" alt=""><span>Apply &amp; Fees overview</span><img class="arr" src="assets/mm-arrow.svg" width="14" height="14" alt=""></a></div>
+      </div>
+      <div class="mega-rule"></div>
+      <div class="mega-cols">
+        <div class="mega-col">
+          <div class="mega-col-head"><span class="mega-ic"><img src="assets/mm-pen.svg" width="16" height="16" alt=""></span>Apply</div>
+          <a class="mega-link" href="how-to-apply.html"><span>How to apply</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="key-dates.html"><span>Intakes &amp; key dates</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="pathways.html"><span>Pathways</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="credit.html"><span>Credit for prior study</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+        </div>
+        <div class="mega-col">
+          <div class="mega-col-head"><span class="mega-ic"><img src="assets/mm-card.svg" width="16" height="16" alt=""></span>Fees</div>
+          <a class="mega-link" href="fees.html"><span>Fees &amp; FEE-HELP</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="fees.html"><span>Domestic fees</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="fees.html?student=international"><span>International fees</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+        </div>
+        <div class="mega-col">
+          <div class="mega-col-head"><span class="mega-ic"><img src="assets/mm-msg.svg" width="16" height="16" alt=""></span>Next steps</div>
+          <a class="mega-link" href="contact.html#enquiry"><span>Enquire</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="contact.html"><span>Contact us</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+        </div>
+      </div>
+      <div class="mega-feature">
+        <div class="ph"><img src="assets/enrol-intl.png" alt="Students working together"></div>
+        <div class="txt"><h3>Ready to apply?</h3><p>Start your application for the next intake.</p><a class="btn btn-white" href="how-to-apply.html">Apply now</a></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mega menu: International -->
+  <div class="mega" id="mm-intl">
+    <div class="mega-body">
+      <div class="mega-intro">
+        <p class="eyebrow">International</p>
+        <h2>International <span class="serif block">students</span></h2>
+        <div class="mega-quick boxed"><a href="living-in-australia.html"><img src="assets/mm-grid.svg" width="16" height="16" alt=""><span>International overview</span><img class="arr" src="assets/mm-arrow.svg" width="14" height="14" alt=""></a></div>
+      </div>
+      <div class="mega-rule"></div>
+      <div class="mega-cols">
+        <div class="mega-col">
+          <div class="mega-col-head"><span class="mega-ic"><img src="assets/mm-globe.svg" width="16" height="16" alt=""></span>Study in Australia</div>
+          <a class="mega-link" href="living-in-australia.html"><span>Living in Australia</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="index.html#courses"><span>International courses</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="fees.html?student=international"><span>International fees</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+        </div>
+        <div class="mega-col">
+          <div class="mega-col-head"><span class="mega-ic"><img src="assets/mm-users.svg" width="16" height="16" alt=""></span>Support</div>
+          <a class="mega-link" href="find-an-agent.html"><span>Find an agent</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="esos.html"><span>ESOS framework</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="student-support.html"><span>Student support</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+        </div>
+      </div>
+      <div class="mega-feature">
+        <div class="ph"><img src="assets/area-elicos.png" alt="Smiling student in a classroom"></div>
+        <div class="txt"><h3>CRICOS 03739K</h3><p>Our courses are registered for international students.</p><a class="btn btn-white" href="how-to-apply.html?student=international">Explore</a></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mega menu: Students -->
+  <div class="mega" id="mm-students">
+    <div class="mega-body">
+      <div class="mega-intro">
+        <p class="eyebrow">Students</p>
+        <h2>For <span class="serif">students</span></h2>
+        <div class="mega-quick boxed"><a href="student-support.html"><img src="assets/mm-grid.svg" width="16" height="16" alt=""><span>Students overview</span><img class="arr" src="assets/mm-arrow.svg" width="14" height="14" alt=""></a></div>
+      </div>
+      <div class="mega-rule"></div>
+      <div class="mega-cols">
+        <div class="mega-col">
+          <div class="mega-col-head"><span class="mega-ic"><img src="assets/mm-heart.svg" width="16" height="16" alt=""></span>Support</div>
+          <a class="mega-link" href="student-support.html"><span>Student support</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="professional-practice.html"><span>Professional practice</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="#"><span>Safety (SASH)</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+        </div>
+        <div class="mega-col">
+          <div class="mega-col-head"><span class="mega-ic"><img src="assets/mm-book.svg" width="16" height="16" alt=""></span>Policies</div>
+          <a class="mega-link" href="policies.html"><span>Policies &amp; forms</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="student-support.html#policies"><span>Rights &amp; responsibilities</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="#"><span>Complaints &amp; appeals</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+        </div>
+      </div>
+      <div class="mega-feature">
+        <div class="ph"><img src="assets/area-welfare.png" alt="Student holding books"></div>
+        <div class="txt"><h3>My SCEI-HE</h3><p>Log in to the student portal.</p><a class="btn btn-white" href="#">Log in to My SCEI-HE</a></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mega menu: About -->
+  <div class="mega" id="mm-about">
+    <div class="mega-body">
+      <div class="mega-intro">
+        <p class="eyebrow">About</p>
+        <h2>About <span class="serif block">SCEI-HE</span></h2>
+        <div class="mega-quick boxed"><a href="about.html"><img src="assets/mm-grid.svg" width="16" height="16" alt=""><span>About overview</span><img class="arr" src="assets/mm-arrow.svg" width="14" height="14" alt=""></a></div>
+      </div>
+      <div class="mega-rule"></div>
+      <div class="mega-cols">
+        <div class="mega-col">
+          <div class="mega-col-head"><span class="mega-ic"><img src="assets/mm-users.svg" width="16" height="16" alt=""></span>Who we are</div>
+          <a class="mega-link" href="about.html"><span>About SCEI-HE</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="campuses.html"><span>Our campuses</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="governance.html"><span>Governance &amp; management</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+        </div>
+        <div class="mega-col">
+          <div class="mega-col-head"><span class="mega-ic"><img src="assets/mm-shield.svg" width="16" height="16" alt=""></span>Trust &amp; compliance</div>
+          <a class="mega-link" href="about.html#accreditation"><span>Accreditation &amp; registration</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="financial-standing.html"><span>Financial standing</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="enrolment-history.html"><span>Enrolment history</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="#"><span>Records verification</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+        </div>
+      </div>
+      <div class="mega-feature">
+        <div class="ph"><img src="assets/mm-about.png" alt="SCEI-HE campus"></div>
+        <div class="txt"><h3>TEQSA PRV14066</h3><p>Nationally recognised, quality assured higher education provider.</p><a class="btn btn-white" href="about.html">Explore</a></div>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="scrim" id="scrim"></div>
+
+<main>
+<section class="wrap p-hero"><nav class="crumb" aria-label="Breadcrumb"><a href="index.html">Home</a><svg class="i" width="12" height="12" aria-hidden="true"><use href="assets/icons.svg#chev"/></svg><span aria-current="page">Search</span></nav>
+<h1>Search <span class="serif">results</span></h1>
+<form class="sb1" id="sf" role="search"><svg class="i b16" width="20" height="20" aria-hidden="true"><use href="assets/icons.svg#search"/></svg><input id="sq" type="search" aria-label="Search the site" placeholder="Search courses and pages"><button type="button" id="sx" class="ci g" style="width:32px;height:32px;background:var(--page);color:var(--text-soft)" aria-label="Clear search"><svg class="i" width="14" height="14" aria-hidden="true"><use href="assets/icons.svg#x"/></svg></button><button class="btn btn-teal btn-lg">Search</button></form>
+<div class="row ac g8"><span class="b13">Popular:</span><button class="pop">Social work</button><button class="pop">Teaching</button><button class="pop">Fees</button><button class="pop">Intakes</button></div></section>
+<section class="wrap col g24"><div class="row ac g10"><span class="row ac g8 m15"><svg class="i" width="16" height="16" aria-hidden="true"><use href="assets/icons.svg#sliders"/></svg>Filter</span>
+<select class="fs" id="f-area" aria-label="Study area"><option value="">Study area</option><option value="Education Services">Study area: Education</option><option value="Human Welfare Services">Study area: Human Welfare</option></select>
+<select class="fs" id="f-level" aria-label="Level"><option value="">Level</option><option>Bachelor</option><option>Graduate Diploma</option><option>Master</option></select>
+<select class="fs" id="f-campus" aria-label="Campus"><option value="">Campus</option><option>Melbourne</option><option>Adelaide</option></select>
+<select class="fs" id="f-open" aria-label="Applications"><option value="">Applications</option><option value="1">Open</option><option value="0">Closed</option></select>
+<button class="m14 tl" id="clr">Clear all</button>
+<select class="fs" id="so" style="margin-left:auto;border-radius:6px" aria-label="Sort"><option value="">Sort: Relevance</option><option value="az">Sort: A–Z</option></select></div>
+<div class="col g20" style="padding-top:24px"><h2 class="t30" id="rc" role="status"></h2><div class="c4" id="rs"></div>
+<div class="col ac g14" id="mr" style="padding-top:24px"><p class="b14" id="mc"></p><button class="btn btn-line btn-lg" style="padding:12px 20px" id="mb">Show more courses</button></div>
+<div class="col g12" id="pw"><h2 class="t30">Pages</h2><div class="col g8 pgs" id="pgs"></div></div></div></section>
+<section class="pad wrap"><div class="bx a p-cta"><div class="msg"><p class="eyebrow">Still searching?</p><h2 class="h1">Not sure where <span class="serif">to start?</span></h2><p class="b20">Talk to our enrolment team. We’ll help you choose a course, check your pathway and find an intake that suits you.</p><div class="btns"><a class="btn btn-white btn-lg" href="contact.html#enquiry">Make an enquiry</a><a class="btn btn-outline-light" href="key-dates.html">See key dates</a></div></div><ul>
+<li><span class="ci" style="width:44px;height:44px"><svg class="i" width="18" height="18" aria-hidden="true"><use href="assets/icons.svg#phone"/></svg></span><span><small>Call</small><a class="m15" href="tel:0396024110">(03) 9602 4110</a></span></li><li><span class="ci" style="width:44px;height:44px"><svg class="i" width="18" height="18" aria-hidden="true"><use href="assets/icons.svg#mail"/></svg></span><span><small>Email</small><a class="m15" href="mailto:enrol@scei-he.edu.au">enrol@scei-he.edu.au</a></span></li><li><span class="ci" style="width:44px;height:44px"><svg class="i" width="18" height="18" aria-hidden="true"><use href="assets/icons.svg#clock"/></svg></span><span><small>Hours</small><span class="m15">Mon–Fri, 8:30am–4:30pm</span></span></li></ul></div></section>
+</main>
+
+<div class="stripe" aria-hidden="true"><div class="ticker" data-clone></div></div>
+
+<footer>
+  <div class="wrap">
+    <div class="f-top">
+      <div class="f-brand">
+        <img src="assets/logo-sche-dark.svg" alt="SCEI Higher Education" style="width:199.758px;height:64px">
+        <p>SCEI-HE acknowledges the Traditional Custodians of the lands on which we live, work and learn, and pays respect to Elders past and present.</p>
+        <div><p class="eyebrow" style="color:rgba(255,255,255,.55);font-size:12px;line-height:16px">Our partner</p><img src="assets/logo-scei-dark.svg" alt="SCEI" style="width:128.451px;height:48px;margin-top:10px"></div>
+      </div>
+      <div class="f-cols">
+        <nav class="f-col"><h4>Courses</h4><a href="courses.html#finder">Course finder</a><a href="courses.html#areas">Education Services</a><a href="courses.html#areas">Human Welfare Services</a></nav>
+        <nav class="f-col"><h4>Apply &amp; Fees</h4><a href="how-to-apply.html">How to apply</a><a href="fees.html">Fees &amp; FEE-HELP</a><a href="key-dates.html">Intakes &amp; key dates</a><a href="pathways.html">Pathways</a><a href="credit.html">Credit for prior study</a><a href="#">Student Handbook</a></nav>
+        <nav class="f-col"><h4>Students</h4><a href="student-support.html">Student support</a><a href="professional-practice.html">Professional practice</a><a href="policies.html">Policies &amp; forms</a><a href="student-support.html#policies">Rights &amp; responsibilities</a><a href="#">Safety (SASH)</a><a href="#">Complaints &amp; appeals</a></nav>
+        <nav class="f-col"><h4>About</h4><a href="about.html">About SCEI-HE</a><a href="campuses.html">Our campuses</a><a href="governance.html">Governance &amp; management</a><a href="about.html#accreditation">Accreditation &amp; registration</a><a href="financial-standing.html">Financial standing</a><a href="enrolment-history.html">Enrolment history</a><a href="#">Records verification</a></nav>
+        <nav class="f-col"><h4>Contact</h4><a href="contact.html">Contact us</a><a href="contact.html#enquiry">Enquire</a><a href="find-an-agent.html">Find an agent</a><a href="living-in-australia.html">Living in Australia</a><a href="#">My SCEI-HE</a></nav>
+      </div>
+    </div>
+    <div class="f-bottom">
+      <div class="f-legal"><a href="#">Privacy</a><a href="esos.html">ESOS &amp; tuition protection</a><a href="#">Accessibility</a><a href="#">Complaints &amp; appeals</a><a href="#">Staff</a><a href="#">Sitemap</a></div>
+      <div class="f-meta"><p>TEQSA Provider Number PRV14066 | CRICOS Provider Code 03739K | ABN Number 79 605 294 997</p><p>© 2026 Southern Cross Education Institute – Higher Education. All rights reserved.</p></div>
+    </div>
+  </div>
+</footer>
+
+<script src="js/site.js?v=202612221600"></script>
+<script src="js/courses.js?v=202612221600"></script>
+<script src="js/pages.js?v=202612221600"></script>
+<script>
+const PAGES=[["How to apply","how-to-apply.html","Six steps from choosing your course to your first day.","apply application enrolment form offer visa"],["Fees & FEE-HELP","fees.html","Domestic and international fees, and how FEE-HELP works.","fees cost tuition loan fee-help"],["Intakes & key dates","key-dates.html","Orientation, start, census and break dates.","intakes dates semester census orientation"],["Pathways","pathways.html","Find the way into our courses that matches your background.","pathway entry requirements"],["Credit for prior study","credit.html","Reduce your study time with credit or RPL.","credit rpl prior learning"],["Find an agent","find-an-agent.html","Approved education agents in Australia and overseas.","agent international"],["Living in Australia","living-in-australia.html","Currency, cost of living and getting around.","living cost accommodation transport myki international"],["ESOS Framework","esos.html","How international students are protected.","esos rights visa international"],["Student support","student-support.html","Wellbeing, study skills and support services.","support counselling welfare disability help complaints"],["Professional practice","professional-practice.html","Placements and the checks you need first.","placement police check wwcc children"],["Policies and forms","policies.html","Policies, procedures and forms.","policy policies forms"],["Our campuses","campuses.html","Campuses in Melbourne and Adelaide.","campus melbourne adelaide gold coast address"],["Governance & management","governance.html","Our boards and teams.","governance board staff people"],["Financial standing","financial-standing.html","Statements and declarations.","financial tuition assurance"],["Enrolment history","enrolment-history.html","Student numbers from 2019 to 2024.","enrolment students numbers"],["About SCEI-HE","about.html","Who we are and how we teach.","about mission"],["Contact us","contact.html","Call, email or visit us.","contact phone email enquiry"]];
+const $=id=>document.getElementById(id),F=["area","level","campus","open"];
+const P=new URLSearchParams(location.search);$("sq").value=P.has("q")?P.get("q"):"early childhood";
+let shown=4;
+const hit=(t,q)=>q.split(/\s+/).every(w=>t.toLowerCase().includes(w));
+function draw(){
+  const raw=$("sq").value.trim(),q=raw.toLowerCase(),v=Object.fromEntries(F.map(f=>[f,$("f-"+f).value]));
+  let L=COURSES.filter(c=>(!q||hit(c.name+" "+c.area,q))&&(!v.area||c.area===v.area)&&(!v.level||c.level===v.level)&&(!v.campus||c.campus.includes(v.campus))&&(v.open===""||c.open===(v.open==="1")));
+  if($("so").value)L.sort((a,b)=>a.name.localeCompare(b.name));
+  const G=q?PAGES.filter(p=>hit(p[0]+" "+p[3],q)):[];
+  $("rc").textContent=`${L.length} course${L.length===1?"":"s"}`+(raw?` for “${raw}”`:"");
+  $("rs").innerHTML=L.slice(0,shown).map(card).join("");
+  $("mr").hidden=!L.length;$("mb").hidden=L.length<=shown&&L.length===COURSES.length;
+  $("mc").textContent=`Showing ${Math.min(shown,L.length)} of ${COURSES.length} courses`;
+  $("pw").hidden=!G.length;
+  $("pgs").innerHTML=G.map(p=>`<a href="${p[1]}"><span class="f1"><span class="m15" style="display:block">${esc(p[0])}</span><span class="b14">${p[2]}</span></span>${ic("arrow",16)}</a>`).join("");
+  F.forEach(f=>$("f-"+f).classList.toggle("on",!!$("f-"+f).value));$("sx").style.visibility=raw?"":"hidden";
+}
+const reset=()=>{F.forEach(f=>$("f-"+f).value="");shown=4};
+const go=s=>{$("sq").value=s;reset();history.replaceState(null,"","?q="+encodeURIComponent(s));draw()};
+$("sf").onsubmit=e=>{e.preventDefault();go($("sq").value.trim())};
+$("sx").onclick=()=>{go("");$("sq").focus()};
+$("clr").onclick=()=>{reset();draw()};
+$("mb").onclick=()=>{if($("sq").value.trim()||F.some(f=>$("f-"+f).value))go("");shown=99;draw()};
+document.querySelectorAll(".pop").forEach(b=>b.onclick=()=>go(b.textContent.toLowerCase()));
+F.concat("so").forEach(f=>($("f-"+f)||$(f)).onchange=draw);
+draw();
+</script>
+</body>
+</html>

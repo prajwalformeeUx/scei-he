@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SCEI-HE — Living in Australia (prototype)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css?v=202612221600">
+<link rel="stylesheet" href="css/pages.css?v=202612221600">
+<style>
+.p-stat.v{left:-14px;flex-direction:column;align-items:flex-start;gap:2px;padding:14px 18px;font-weight:400;font-size:12px;line-height:16px}.p-stat.v .serif{font-size:39px;line-height:41px}
+.coin{display:flex;flex-direction:column;align-items:center;gap:8px;font-size:13px;line-height:18px;color:var(--text-soft)}.coin b{width:76px;height:76px;border-radius:50%;border:1px solid var(--line);background:var(--page);display:flex;align-items:center;justify-content:center;font-weight:300;font-size:24px;letter-spacing:-.36px;color:var(--primary)}.coin.au b{background:var(--tint);color:var(--accent)}
+.note{flex:1;display:flex;flex-direction:column;gap:8px;font-size:13px;line-height:18px;color:var(--text-soft)}.note b{height:64px;padding:10px;border-radius:6px;font-weight:300;font-size:24px;line-height:30px;letter-spacing:-.36px;color:var(--primary)}
+#rg,.mb,.tips{display:flex;flex-direction:column;gap:4px}
+.rg{display:grid;grid-template-columns:110px 1fr 110px;gap:20px;align-items:center;padding:14px 0;border-top:1px solid var(--line)}.rg i{position:relative;height:8px;border-radius:4px;background:var(--page)}.rg i::after{content:"";position:absolute;top:0;height:8px;border-radius:4px;left:var(--l);width:var(--r);background:var(--accent);opacity:.3}.rg.on i::after{opacity:1}.rg.on span:first-child{color:var(--accent)}.rg span:last-child{white-space:nowrap}
+.mb div{display:flex;justify-content:space-between;padding:14px 0;border-top:1px solid var(--line);font-size:16px;line-height:25px;color:var(--text)}.mb dd{font-weight:500;font-size:15px;color:var(--primary)}.mb div:last-child{background:var(--tint);border:0;border-radius:6px;padding:14px 16px;align-items:center}
+.tips li{padding:14px 0;border-top:1px solid var(--line);font-size:16px;line-height:25px;color:var(--text)}
+.cks li{align-items:flex-start!important;gap:10px!important;padding:10px 0;border-top:1px solid var(--line);font-size:14px;line-height:20px;color:var(--text)}
+</style>
+</head>
+<body>
+<!-- Header -->
+<header>
+  <div class="utility">
+    <div class="wrap">
+      <div class="left">
+        <a class="item" href="tel:0396024110"><img src="assets/util-phone.svg" width="16" height="16" alt="">(03) 9602 4110</a>
+        <a class="item" href="mailto:enrol@scei-he.edu.au"><img src="assets/util-mail.svg" width="16" height="16" alt="">enrol@scei-he.edu.au</a>
+        <span class="item"><img src="assets/util-clock.svg" width="16" height="16" alt="">Mon - Fri : 08.00-17.00</span>
+      </div>
+      <div class="right">
+        <a href="find-an-agent.html">International Agents</a>
+        <a href="#">My SCEI-HE <img src="assets/icon-ext.svg" width="12" height="12" alt=""></a>
+        <a href="#">Staff logins <img src="assets/icon-ext.svg" width="12" height="12" alt=""></a>
+      </div>
+    </div>
+  </div>
+</header>
+<div class="mainbar">
+  <div class="wrap">
+    <a class="logo" href="index.html" aria-label="SCEI-HE home"><img src="assets/logo.svg" alt="SCEI Higher Education"></a>
+    <nav class="menu" aria-label="Main">
+      <button type="button" aria-expanded="false" aria-controls="mm-courses">Courses <img src="assets/icon-chev-nav.svg" width="14" height="14" alt=""></button>
+      <button type="button" aria-expanded="false" aria-controls="mm-apply">Apply &amp; Fees <img src="assets/icon-chev-nav.svg" width="14" height="14" alt=""></button>
+      <button type="button" aria-expanded="false" aria-controls="mm-intl" aria-current="page">International <img src="assets/icon-chev-nav.svg" width="14" height="14" alt=""></button>
+      <button type="button" aria-expanded="false" aria-controls="mm-students">Students <img src="assets/icon-chev-nav.svg" width="14" height="14" alt=""></button>
+      <button type="button" aria-expanded="false" aria-controls="mm-about">About <img src="assets/icon-chev-nav.svg" width="14" height="14" alt=""></button>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="actions">
+      <a class="icon-btn" aria-label="Search" href="search.html"><img src="assets/icon-search-nav.svg" width="18" height="18" alt=""></a>
+      <a class="btn btn-outline" href="contact.html#enquiry">Enquire</a>
+      <a class="btn btn-teal btn-lg" href="how-to-apply.html">Apply now</a>
+    </div>
+  </div>
+
+  <!-- Mega menu: Courses -->
+  <div class="mega" id="mm-courses">
+    <div class="mega-body">
+      <div class="mega-intro">
+        <p class="eyebrow">Courses</p>
+        <h2>Explore our <span class="serif">courses</span></h2>
+        <p>Prepare for a career in early childhood and teaching or human and community services, or build your English for degree study.</p>
+        <div class="mega-quick pt">
+          <a href="courses.html"><img src="assets/mm-grid-a.svg" width="16" height="16" alt=""><span>Courses overview</span><img class="arr" src="assets/mm-arrow-a.svg" width="14" height="14" alt=""></a>
+          <a href="courses.html#finder"><img src="assets/mm-search.svg" width="16" height="16" alt=""><span>Course finder (all courses)</span><img class="arr" src="assets/mm-arrow-a.svg" width="14" height="14" alt=""></a>
+        </div>
+      </div>
+      <div class="mega-rule"></div>
+      <div class="mega-cols">
+        <div class="mega-col by-area">
+          <div class="mega-col-head"><span class="mega-ic"><img src="assets/mm-cap.svg" width="16" height="16" alt=""></span><span>Education Services<small>3 courses</small></span></div>
+          <a class="mega-link" href="course-details.html"><span>Bachelor of Early Childhood Education (3 Years)<small>Bachelor · AQF 7</small></span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="courses.html#finder"><span>Graduate Diploma in Early Childhood Education<small>Graduate Diploma · AQF 8</small></span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="courses.html#finder"><span>Master of Teaching (Early Childhood and Primary)<small>Master · AQF 9</small></span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-all" href="courses.html"><span>View all Education Services</span><img src="assets/mm-arrow-a.svg" width="14" height="14" alt=""></a>
+        </div>
+        <div class="mega-col by-area">
+          <div class="mega-col-head"><span class="mega-ic"><img src="assets/mm-heart-a.svg" width="16" height="16" alt=""></span><span>Human Welfare Services<small>2 courses</small></span></div>
+          <a class="mega-link" href="courses.html#finder"><span>Bachelor of Human and Community Services<small>Bachelor · AQF 7</small></span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="courses.html#finder"><span>Master of Social Work (Qualifying)<small>Master · AQF 9</small></span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-all" href="courses.html"><span>View all Human Welfare Services</span><img src="assets/mm-arrow-a.svg" width="14" height="14" alt=""></a>
+        </div>
+        <div class="mega-col by-area">
+          <div class="mega-col-head"><span class="mega-ic"><img src="assets/mm-globe-a.svg" width="16" height="16" alt=""></span><span>ELICOS<small>1 course</small></span></div>
+          <a class="mega-link" href="courses.html"><span>English for Academic Purposes<small>English language</small></span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-all" href="courses.html"><span>View all ELICOS</span><img src="assets/mm-arrow-a.svg" width="14" height="14" alt=""></a>
+        </div>
+      </div>
+      <div class="mega-feature tall">
+        <div class="ph"><img class="crop" src="assets/mm-courses.png" alt="Group of smiling students"></div>
+        <div class="txt"><h3>Not sure where to start?</h3><p>Filter by study area, level, campus and intake to find your match.</p><a class="btn btn-white" href="courses.html#finder">Course finder (all courses)</a></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mega menu: Apply & Fees -->
+  <div class="mega" id="mm-apply">
+    <div class="mega-body">
+      <div class="mega-intro">
+        <p class="eyebrow">Apply &amp; Fees</p>
+        <h2>Apply <span class="serif">&amp; fees</span></h2>
+        <div class="mega-quick boxed"><a href="how-to-apply.html"><img src="assets/mm-grid.svg" width="16" height="16" alt=""><span>Apply &amp; Fees overview</span><img class="arr" src="assets/mm-arrow.svg" width="14" height="14" alt=""></a></div>
+      </div>
+      <div class="mega-rule"></div>
+      <div class="mega-cols">
+        <div class="mega-col">
+          <div class="mega-col-head"><span class="mega-ic"><img src="assets/mm-pen.svg" width="16" height="16" alt=""></span>Apply</div>
+          <a class="mega-link" href="how-to-apply.html"><span>How to apply</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="key-dates.html"><span>Intakes &amp; key dates</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="pathways.html"><span>Pathways</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="credit.html"><span>Credit for prior study</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+        </div>
+        <div class="mega-col">
+          <div class="mega-col-head"><span class="mega-ic"><img src="assets/mm-card.svg" width="16" height="16" alt=""></span>Fees</div>
+          <a class="mega-link" href="fees.html"><span>Fees &amp; FEE-HELP</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="fees.html"><span>Domestic fees</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="fees.html?student=international"><span>International fees</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+        </div>
+        <div class="mega-col">
+          <div class="mega-col-head"><span class="mega-ic"><img src="assets/mm-msg.svg" width="16" height="16" alt=""></span>Next steps</div>
+          <a class="mega-link" href="contact.html#enquiry"><span>Enquire</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="contact.html"><span>Contact us</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+        </div>
+      </div>
+      <div class="mega-feature">
+        <div class="ph"><img src="assets/enrol-intl.png" alt="Students working together"></div>
+        <div class="txt"><h3>Ready to apply?</h3><p>Start your application for the next intake.</p><a class="btn btn-white" href="how-to-apply.html">Apply now</a></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mega menu: International -->
+  <div class="mega" id="mm-intl">
+    <div class="mega-body">
+      <div class="mega-intro">
+        <p class="eyebrow">International</p>
+        <h2>International <span class="serif block">students</span></h2>
+        <div class="mega-quick boxed"><a href="living-in-australia.html"><img src="assets/mm-grid.svg" width="16" height="16" alt=""><span>International overview</span><img class="arr" src="assets/mm-arrow.svg" width="14" height="14" alt=""></a></div>
+      </div>
+      <div class="mega-rule"></div>
+      <div class="mega-cols">
+        <div class="mega-col">
+          <div class="mega-col-head"><span class="mega-ic"><img src="assets/mm-globe.svg" width="16" height="16" alt=""></span>Study in Australia</div>
+          <a class="mega-link" href="living-in-australia.html"><span>Living in Australia</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="index.html#courses"><span>International courses</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="fees.html?student=international"><span>International fees</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+        </div>
+        <div class="mega-col">
+          <div class="mega-col-head"><span class="mega-ic"><img src="assets/mm-users.svg" width="16" height="16" alt=""></span>Support</div>
+          <a class="mega-link" href="find-an-agent.html"><span>Find an agent</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="esos.html"><span>ESOS framework</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="student-support.html"><span>Student support</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+        </div>
+      </div>
+      <div class="mega-feature">
+        <div class="ph"><img src="assets/area-elicos.png" alt="Smiling student in a classroom"></div>
+        <div class="txt"><h3>CRICOS 03739K</h3><p>Our courses are registered for international students.</p><a class="btn btn-white" href="how-to-apply.html?student=international">Explore</a></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mega menu: Students -->
+  <div class="mega" id="mm-students">
+    <div class="mega-body">
+      <div class="mega-intro">
+        <p class="eyebrow">Students</p>
+        <h2>For <span class="serif">students</span></h2>
+        <div class="mega-quick boxed"><a href="student-support.html"><img src="assets/mm-grid.svg" width="16" height="16" alt=""><span>Students overview</span><img class="arr" src="assets/mm-arrow.svg" width="14" height="14" alt=""></a></div>
+      </div>
+      <div class="mega-rule"></div>
+      <div class="mega-cols">
+        <div class="mega-col">
+          <div class="mega-col-head"><span class="mega-ic"><img src="assets/mm-heart.svg" width="16" height="16" alt=""></span>Support</div>
+          <a class="mega-link" href="student-support.html"><span>Student support</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="professional-practice.html"><span>Professional practice</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="#"><span>Safety (SASH)</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+        </div>
+        <div class="mega-col">
+          <div class="mega-col-head"><span class="mega-ic"><img src="assets/mm-book.svg" width="16" height="16" alt=""></span>Policies</div>
+          <a class="mega-link" href="policies.html"><span>Policies &amp; forms</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="student-support.html#policies"><span>Rights &amp; responsibilities</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="#"><span>Complaints &amp; appeals</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+        </div>
+      </div>
+      <div class="mega-feature">
+        <div class="ph"><img src="assets/area-welfare.png" alt="Student holding books"></div>
+        <div class="txt"><h3>My SCEI-HE</h3><p>Log in to the student portal.</p><a class="btn btn-white" href="#">Log in to My SCEI-HE</a></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mega menu: About -->
+  <div class="mega" id="mm-about">
+    <div class="mega-body">
+      <div class="mega-intro">
+        <p class="eyebrow">About</p>
+        <h2>About <span class="serif block">SCEI-HE</span></h2>
+        <div class="mega-quick boxed"><a href="about.html"><img src="assets/mm-grid.svg" width="16" height="16" alt=""><span>About overview</span><img class="arr" src="assets/mm-arrow.svg" width="14" height="14" alt=""></a></div>
+      </div>
+      <div class="mega-rule"></div>
+      <div class="mega-cols">
+        <div class="mega-col">
+          <div class="mega-col-head"><span class="mega-ic"><img src="assets/mm-users.svg" width="16" height="16" alt=""></span>Who we are</div>
+          <a class="mega-link" href="about.html"><span>About SCEI-HE</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="campuses.html"><span>Our campuses</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="governance.html"><span>Governance &amp; management</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+        </div>
+        <div class="mega-col">
+          <div class="mega-col-head"><span class="mega-ic"><img src="assets/mm-shield.svg" width="16" height="16" alt=""></span>Trust &amp; compliance</div>
+          <a class="mega-link" href="about.html#accreditation"><span>Accreditation &amp; registration</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="financial-standing.html"><span>Financial standing</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="enrolment-history.html"><span>Enrolment history</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="#"><span>Records verification</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+        </div>
+      </div>
+      <div class="mega-feature">
+        <div class="ph"><img src="assets/mm-about.png" alt="SCEI-HE campus"></div>
+        <div class="txt"><h3>TEQSA PRV14066</h3><p>Nationally recognised, quality assured higher education provider.</p><a class="btn btn-white" href="about.html">Explore</a></div>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="scrim" id="scrim"></div>
+
+<main>
+<section class="wrap p-hero">
+<nav class="crumb" aria-label="Breadcrumb"><a href="index.html">Home</a><svg class="i" width="12" height="12" aria-hidden="true"><use href="assets/icons.svg#chev"/></svg><span>International</span><svg class="i" width="12" height="12" aria-hidden="true"><use href="assets/icons.svg#chev"/></svg><span aria-current="page">Living in Australia</span></nav>
+<div class="p-top"><div class="p-copy"><h1>Living in <span class="serif">Australia</span></h1><p class="b20">Everything you need to know about life in Australia, from currency and the cost of living to getting around Melbourne.</p></div>
+<div class="p-photo tall"><img src="assets/campus-wide.png" alt="Melbourne city skyline over the Yarra River"><div class="p-stat v"><span>Typical student budget</span><span class="serif">$550 – $850 / week</span></div></div></div>
+<nav class="onpage" aria-label="On this page"><span class="eyebrow">On this page</span><a href="#glance">Australia at a glance</a><a href="#currency">Currency</a><a href="#cost">Cost of living</a><a href="#city">Melbourne</a><a href="#transport">Getting around</a></nav>
+</section>
+<section class="pad wrap" id="glance">
+<div class="sec-head"><h2 class="h1">Australia <span class="serif">at a glance</span></h2><p class="lede">The essentials about the country you’ll be calling home.</p></div>
+<div class="c3 mt48"><div class="bx n p32 g14"><span class="ci" style="width:48px;height:48px"><svg class="i" width="22" height="22" aria-hidden="true"><use href="assets/icons.svg#map"/></svg></span><h3 class="t30">Geography</h3><p class="b16">Australia is both an island and a continent. It is the largest island but the smallest continent in the world. It is about 3,700 kilometres from north to south and 4,000 kilometres from east to west, with an area of nearly 7.7 million square kilometres, the sixth largest nation on earth. It is the lowest of all the continents, with the highest point at only 2,228 metres. Climatic zones range from tropical rainforests to deserts, cool temperate forests and snow-covered mountains.</p></div>
+<div class="bx w p32 g14"><span class="ci" style="width:48px;height:48px"><svg class="i" width="22" height="22" aria-hidden="true"><use href="assets/icons.svg#music"/></svg></span><h3 class="t30">Culture and events</h3><p class="b16">Melbourne hosts a number of international cultural events and festivals each year. The Melbourne International Arts Festival and the Melbourne International Comedy Festival are favourites. Federation Square, in the heart of Melbourne, often holds free special events that celebrate the multicultural nature of the city.</p></div>
+<div class="bx w p32 g14"><span class="ci" style="width:48px;height:48px"><svg class="i" width="22" height="22" aria-hidden="true"><use href="assets/icons.svg#plug"/></svg></span><h3 class="t30">Appliances</h3><p class="b16">Appliances in Australia use 200 volts and 60 Hz. You can buy adapters to fit the Australian power points for your existing electronic items.</p></div></div>
+</section>
+<section class="pad wrap" id="currency"><div class="bx w p48 g64" style="flex-direction:row"><div class="col g20" style="width:440px;flex-shrink:0"><h2 class="h1">Australian <span class="serif">currency</span></h2><p class="b20">Australian currency is the Australian Dollar (AUD). Be sure to have cash for essential items when you arrive in Australia.</p><div class="bx a g14" style="flex-direction:row;align-items:center;padding:18px"><span class="ci" style="color:#fff"><svg class="i" width="20" height="20" aria-hidden="true"><use href="assets/icons.svg#cash"/></svg></span><div class="col g2"><span class="t24">Bring about A$500 cash</span><span class="b13">Recommended for essentials when you first arrive.</span></div></div><p class="row g12 b14"><svg class="i" width="20" height="20" aria-hidden="true"><use href="assets/icons.svg#card"/></svg>Debit and credit cards are widely accepted. Check with your bank at home to see if you will be charged a fee to use your card in Australia. Please avoid carrying large sums of cash for safety reasons.</p></div>
+<div class="col g32 f1"><div class="col g14"><p class="eyebrow">Coins</p><div class="row g12"><span class="coin"><b>5c</b>5 cents</span><span class="coin"><b>10c</b>10 cents</span><span class="coin"><b>20c</b>20 cents</span><span class="coin"><b>50c</b>50 cents</span><span class="coin au"><b>$1</b>1 dollar</span><span class="coin au"><b>$2</b>2 dollars</span></div></div><div class="col g14"><p class="eyebrow">Bank notes</p><div class="row g12"><span class="note"><b style="background:#edc7d9">$5</b>5 dollars</span><span class="note"><b style="background:#d1e0f2">$10</b>10 dollars</span><span class="note"><b style="background:#f2d9d1">$20</b>20 dollars</span><span class="note"><b style="background:#faedc7">$50</b>50 dollars</span><span class="note"><b style="background:#d9edd9">$100</b>100 dollars</span></div></div></div></div></section>
+<section class="pad wrap" id="cost">
+<div class="sec-head"><h2 class="h1">Cost of <span class="serif">living</span></h2><p class="lede">Costs vary by city and lifestyle. Approximate figures for a moderate lifestyle (2025 figures, AUD).</p></div>
+<div class="col g16 mt48"><div class="row g16"><div class="bx w g4 f1" style="padding:32px 32px 24px"><div class="row ac g12" style="padding-bottom:8px"><span class="ci" style="width:40px;height:40px"><svg class="i" width="18" height="18" aria-hidden="true"><use href="assets/icons.svg#pin"/></svg></span><h3 class="t24">Weekly cost by city</h3></div><div id="rg"></div></div>
+<div class="bx n p32 g12" style="width:440px;flex-shrink:0"><div class="row ac g12" style="padding-bottom:8px"><span class="ci" style="width:40px;height:40px"><svg class="i" width="18" height="18" aria-hidden="true"><use href="assets/icons.svg#wallet"/></svg></span><h3 class="t24">National average</h3></div><p class="s44" style="font-size:75px;line-height:84px;letter-spacing:-.9px;white-space:nowrap">$550 – $850</p><p class="t24">per week, or $29,000 – $44,000 per year</p><p class="b16">What most students need, covering rent, food, transport, phone and internet, and personal expenses.</p></div></div>
+<div class="c2" style="gap:16px"><div class="bx w g4" style="padding:32px 32px 24px"><div class="row ac g12" style="padding-bottom:8px"><span class="ci" style="width:40px;height:40px"><svg class="i" width="18" height="18" aria-hidden="true"><use href="assets/icons.svg#pie"/></svg></span><h3 class="t24">Typical monthly breakdown</h3></div><p class="b13">Capital city, shared housing</p><dl class="mb"><div><dt>Rent</dt><dd>$800 – $1,400</dd></div><div><dt>Food</dt><dd>$400 – $600</dd></div><div><dt>Transport</dt><dd>$150 – $200</dd></div><div><dt>Utilities and phone</dt><dd>$150 – $250</dd></div><div><dt>Entertainment</dt><dd>$200 – $400</dd></div><div><dt class="m15">Total per month</dt><dd class="t24 tl">$1,700 – $2,850</dd></div></dl></div>
+<div class="bx t g4" style="padding:32px 32px 24px"><div class="row ac g12" style="padding-bottom:8px"><span class="ci" style="width:40px;height:40px"><svg class="i" width="18" height="18" aria-hidden="true"><use href="assets/icons.svg#bulb"/></svg></span><h3 class="t24">Money-saving tips</h3></div><ul class="ul tips"><li><span class="ci ck"><svg class="i" width="13" height="13" aria-hidden="true"><use href="assets/icons.svg#check"/></svg></span><span>Share accommodation</span></li><li><span class="ci ck"><svg class="i" width="13" height="13" aria-hidden="true"><use href="assets/icons.svg#check"/></svg></span><span>Live outside the city centre</span></li><li><span class="ci ck"><svg class="i" width="13" height="13" aria-hidden="true"><use href="assets/icons.svg#check"/></svg></span><span>Cook at home and shop at discount supermarkets</span></li><li><span class="ci ck"><svg class="i" width="13" height="13" aria-hidden="true"><use href="assets/icons.svg#check"/></svg></span><span>Use student transport concessions</span></li><li><span class="ci ck"><svg class="i" width="13" height="13" aria-hidden="true"><use href="assets/icons.svg#check"/></svg></span><span>Work part-time (up to 48 hours per fortnight on a student visa)</span></li></ul></div></div>
+<div class="bx w g16" style="flex-direction:row;align-items:center;padding:20px 24px;border:1px solid var(--line)"><svg class="i" width="22" height="22" aria-hidden="true"><use href="assets/icons.svg#shield"/></svg><div class="col g2"><p class="m15">For visa purposes, the Australian Government usually requires proof of at least $29,710 per year (excluding tuition).</p><p class="b13">Costs are estimates and may change.</p></div></div></div>
+</section>
+<section class="pad wrap" id="city"><div class="sec-head"><h2 class="h1">Your <span class="serif">city</span></h2><div class="pt" data-group="city" role="group" aria-label="City"><button data-val="melbourne" style="padding:10px 22px">Melbourne</button><button data-val="adelaide" style="padding:10px 22px">Adelaide</button></div></div>
+<div class="bx w p48 g48 mt48" style="flex-direction:row" data-when="city:melbourne"><div class="col g16 f1"><h3 class="t40">Melbourne</h3><p class="b20">Melbourne is Australia’s second largest capital city and home to some of Australia’s best cafes and restaurants. Melbourne has great events and has a passion for food and wine.</p><h4 class="t24">Central Business District (CBD)</h4><p class="b16">One glance at a map and it is obvious that Melbourne is a planned city: a tidy, balanced grid of neatly angled streets. But beneath this sense of restraint lies a restless and creative energy pushing back at the city’s seeming conservatism. The CBD is made up of precincts, distinct enclaves each with its own flavour and charm. Some are just a lane or two, while others cover the banks of the Yarra River or a busy CBD street.</p></div>
+<div class="col g12" style="width:360px;flex-shrink:0"><div class="bx n g16 p20" style="flex-direction:row;align-items:center"><span class="ci" style="width:44px;height:44px"><svg class="i" width="20" height="20" aria-hidden="true"><use href="assets/icons.svg#users"/></svg></span><div class="col g2"><span class="s44">3,995,500</span><span class="b13">Population</span></div></div><div class="bx t g16 p20" style="flex-direction:row;align-items:center"><span class="ci" style="width:44px;height:44px"><svg class="i" width="20" height="20" aria-hidden="true"><use href="assets/icons.svg#coffee"/></svg></span><div class="col g2"><span class="s44">3,500+</span><span class="b13">Restaurants and cafes</span></div></div><div class="bx t g16 p20" style="flex-direction:row;align-items:center"><span class="ci" style="width:44px;height:44px"><svg class="i" width="20" height="20" aria-hidden="true"><use href="assets/icons.svg#waves"/></svg></span><div class="col g2"><span class="t24 tl">Port Phillip Bay</span><span class="b13">In Australia’s south east</span></div></div></div></div>
+<div class="bx w p48 g48 mt48" style="flex-direction:row" data-when="city:adelaide" hidden><div class="col g16 f1"><h3 class="t40">Adelaide</h3><p class="b20">Adelaide is one of the most ideal places to live and study in Australia. It is affordable, friendly and accessible, and is rated as one of the world’s most liveable cities.</p><p class="b16">With over 500 occupations available for international graduates, Adelaide is a great place in Australia to gain valuable post-study work experience.</p><div><a class="lk" href="campuses.html#adelaide">See our Adelaide campus<svg class="i" width="16" height="16" aria-hidden="true"><use href="assets/icons.svg#arrow"/></svg></a></div></div>
+<div class="col g12" style="width:360px;flex-shrink:0"><div class="bx n g16 p20" style="flex-direction:row;align-items:center"><span class="ci" style="width:44px;height:44px"><svg class="i" width="20" height="20" aria-hidden="true"><use href="assets/icons.svg#brief"/></svg></span><div class="col g2"><span class="s44">500+</span><span class="b13">Occupations for international graduates</span></div></div><div class="bx t g16 p20" style="flex-direction:row;align-items:center"><span class="ci" style="width:44px;height:44px"><svg class="i" width="20" height="20" aria-hidden="true"><use href="assets/icons.svg#wallet"/></svg></span><div class="col g2"><span class="t24 tl">$300 – $420</span><span class="b13">Typical weekly cost</span></div></div><div class="bx t g16 p20" style="flex-direction:row;align-items:center"><span class="ci" style="width:44px;height:44px"><svg class="i" width="20" height="20" aria-hidden="true"><use href="assets/icons.svg#pin"/></svg></span><div class="col g2"><span class="t24 tl">14–16 Grote Street</span><span class="b13">Our Adelaide campus</span></div></div></div></div>
+</section>
+<section class="pad wrap col g24" id="transport">
+<div class="sec-head"><h2 class="h1">Getting <span class="serif">around</span></h2><p class="lede">Trains, trams and buses cover the whole city, with shuttles and taxis to and from the airport.</p></div>
+<div class="bx w p40 g48" style="flex-direction:row"><div class="col g16" style="width:460px;flex-shrink:0"><div class="row ac g12"><span class="ci" style="width:44px;height:44px"><svg class="i" width="20" height="20" aria-hidden="true"><use href="assets/icons.svg#train"/></svg></span><h3 class="t30">Public transport</h3></div><p class="b16">Melbourne’s public transport is the easiest and best way to get around the city. Its network extends from the city centre in all directions, with trains, trams and buses offering comprehensive services. Information on destinations and schedules is available from the information desks at the airport or from ptv.vic.gov.au.</p><div class="bx n g8" style="padding:18px"><h4 class="row ac g10 t24"><svg class="i" width="18" height="18" aria-hidden="true"><use href="assets/icons.svg#card"/></svg>Buy a myki</h4><p class="b14">Myki is a reusable smart card that stores value. Keep it topped up, touch on and off when you travel, and myki will automatically calculate the lowest fare for you.</p></div></div>
+<div class="f1"><p class="eyebrow" style="padding-bottom:12px">Where to buy a myki</p><ul class="ul cks"><li><span class="ci ck s"><svg class="i" width="11" height="11" aria-hidden="true"><use href="assets/icons.svg#check"/></svg></span><span>Online at myki.com.au (allow at least 24 hours for processing)</span></li><li><span class="ci ck s"><svg class="i" width="11" height="11" aria-hidden="true"><use href="assets/icons.svg#check"/></svg></span><span>By calling 13 6954 (13 myki)</span></li><li><span class="ci ck s"><svg class="i" width="11" height="11" aria-hidden="true"><use href="assets/icons.svg#check"/></svg></span><span>At the myki discovery centre at Southern Cross Station</span></li><li><span class="ci ck s"><svg class="i" width="11" height="11" aria-hidden="true"><use href="assets/icons.svg#check"/></svg></span><span>At the myki ticket window at Flinders Street Station</span></li><li><span class="ci ck s"><svg class="i" width="11" height="11" aria-hidden="true"><use href="assets/icons.svg#check"/></svg></span><span>At the MetShop (Melbourne Town Hall, corner of Swanston and Little Collins streets)</span></li><li><span class="ci ck s"><svg class="i" width="11" height="11" aria-hidden="true"><use href="assets/icons.svg#check"/></svg></span><span>At myki machines at metropolitan train stations, selected tram platform stops and bus interchanges</span></li></ul><div style="padding-top:14px"><a class="lk" href="https://www.ptv.vic.gov.au" target="_blank" rel="noopener">Public transport ticketing across Victoria – metlinkmelbourne.com.au<svg class="i" width="14" height="14" aria-hidden="true"><use href="assets/icons.svg#ext"/></svg></a></div></div></div>
+<div class="c2" style="gap:16px"><div class="bx w p40 g14"><div class="row ac g12"><span class="ci" style="width:44px;height:44px"><svg class="i" width="20" height="20" aria-hidden="true"><use href="assets/icons.svg#bus"/></svg></span><h3 class="t30">Shuttle buses</h3></div><p class="b16">Skybus offers a shuttle bus service from the airport to Melbourne CBD and city hotels. Return transport to the airport departs from Southern Cross Station.</p><div class="c3" style="gap:10px"><div class="col g2 g r6" style="padding:14px"><span class="t24 tl">24/7</span><span class="b13">Service hours</span></div><div class="col g2 g r6" style="padding:14px"><span class="t24 tl">10–15 min</span><span class="b13">Daytime frequency</span></div><div class="col g2 g r6" style="padding:14px"><span class="t24 tl">30–60 min</span><span class="b13">Overnight</span></div></div><p class="b14">Skybus Hotel Shuttle operates from the city 06:00–22:30 Monday to Friday and 07:30–17:30 Saturday and Sunday.</p><ul class="ul cks"><li><span class="ci ck s"><svg class="i" width="11" height="11" aria-hidden="true"><use href="assets/icons.svg#check"/></svg></span><span>Purchase and print your ticket online</span></li><li><span class="ci ck s"><svg class="i" width="11" height="11" aria-hidden="true"><use href="assets/icons.svg#check"/></svg></span><span>Myki cards cannot be used on this service</span></li></ul><p class="m14 tl">Skybus: (613) 9335 2811 · melbourneairport.com.au</p></div>
+<div class="bx t p40 g14"><div class="row ac g12"><span class="ci" style="width:44px;height:44px"><svg class="i" width="20" height="20" aria-hidden="true"><use href="assets/icons.svg#taxi"/></svg></span><h3 class="t30">Taxis</h3></div><p class="b16">Taxis are available from the ground floor of Melbourne Airport, outside the International Terminal and both domestic terminals.</p><div class="bx w g2" style="padding:16px 18px"><span class="b13">CBD to Melbourne Airport</span><span class="s44">A$45 – A$55</span></div><h4 class="t24">Fares and surcharges</h4><p class="b14">Taxi meters are usually clearly visible so you can check your fare. Between 10pm and 5am, the driver will ask for an up-front deposit based on point-to-point estimates; use the fare estimator to work it out. Extra charges include a late night surcharge from midnight to 5am, phone booking fees, CityLink tolls and an airport rank fee.</p><p class="eyebrow">Major taxi companies</p><div class="row g8 wrapf"><a class="pill w" style="padding:8px 12px 8px 10px" href="tel:132227"><svg class="i" width="14" height="14" aria-hidden="true"><use href="assets/icons.svg#phone"/></svg>13 CABS · 13 22 27</a><a class="pill w" style="padding:8px 12px 8px 10px" href="tel:132211"><svg class="i" width="14" height="14" aria-hidden="true"><use href="assets/icons.svg#phone"/></svg>Arrow · 13 22 11</a><a class="pill w" style="padding:8px 12px 8px 10px" href="tel:131755"><svg class="i" width="14" height="14" aria-hidden="true"><use href="assets/icons.svg#phone"/></svg>Embassy Taxis · 13 17 55</a></div></div></div>
+<p class="rev"><svg class="i" width="14" height="14" aria-hidden="true"><use href="assets/icons.svg#cal"/></svg>Last reviewed 24 Nov 2026</p>
+</section>
+<section class="pad wrap"><div class="bx a p-cta"><div class="msg"><p class="eyebrow">International students</p><h2 class="h1">Questions about <span class="serif">living in Australia?</span></h2><p class="b20">Talk to our team about studying and living in Australia.</p><div class="btns"><a class="btn btn-white btn-lg" href="contact.html#enquiry">Enquire now</a><a class="btn btn-outline-light" href="find-an-agent.html">Find an agent</a></div></div><ul>
+<li><span class="ci" style="width:44px;height:44px"><svg class="i" width="18" height="18" aria-hidden="true"><use href="assets/icons.svg#phone"/></svg></span><span><small>Call</small><a class="m15" href="tel:0396024110">(03) 9602 4110</a></span></li><li><span class="ci" style="width:44px;height:44px"><svg class="i" width="18" height="18" aria-hidden="true"><use href="assets/icons.svg#mail"/></svg></span><span><small>Email</small><a class="m15" href="mailto:enrol@scei-he.edu.au">enrol@scei-he.edu.au</a></span></li><li><span class="ci" style="width:44px;height:44px"><svg class="i" width="18" height="18" aria-hidden="true"><use href="assets/icons.svg#clock"/></svg></span><span><small>Hours</small><span class="m15">Mon–Fri, 8:30am–4:30pm</span></span></li></ul></div></section>
+</main>
+
+<div class="stripe" aria-hidden="true"><div class="ticker" data-clone></div></div>
+
+<footer>
+  <div class="wrap">
+    <div class="f-top">
+      <div class="f-brand">
+        <img src="assets/logo-sche-dark.svg" alt="SCEI Higher Education" style="width:199.758px;height:64px">
+        <p>SCEI-HE acknowledges the Traditional Custodians of the lands on which we live, work and learn, and pays respect to Elders past and present.</p>
+        <div><p class="eyebrow" style="color:rgba(255,255,255,.55);font-size:12px;line-height:16px">Our partner</p><img src="assets/logo-scei-dark.svg" alt="SCEI" style="width:128.451px;height:48px;margin-top:10px"></div>
+      </div>
+      <div class="f-cols">
+        <nav class="f-col"><h4>Courses</h4><a href="courses.html#finder">Course finder</a><a href="courses.html#areas">Education Services</a><a href="courses.html#areas">Human Welfare Services</a></nav>
+        <nav class="f-col"><h4>Apply &amp; Fees</h4><a href="how-to-apply.html">How to apply</a><a href="fees.html">Fees &amp; FEE-HELP</a><a href="key-dates.html">Intakes &amp; key dates</a><a href="pathways.html">Pathways</a><a href="credit.html">Credit for prior study</a><a href="#">Student Handbook</a></nav>
+        <nav class="f-col"><h4>Students</h4><a href="student-support.html">Student support</a><a href="professional-practice.html">Professional practice</a><a href="policies.html">Policies &amp; forms</a><a href="student-support.html#policies">Rights &amp; responsibilities</a><a href="#">Safety (SASH)</a><a href="#">Complaints &amp; appeals</a></nav>
+        <nav class="f-col"><h4>About</h4><a href="about.html">About SCEI-HE</a><a href="campuses.html">Our campuses</a><a href="governance.html">Governance &amp; management</a><a href="about.html#accreditation">Accreditation &amp; registration</a><a href="financial-standing.html">Financial standing</a><a href="enrolment-history.html">Enrolment history</a><a href="#">Records verification</a></nav>
+        <nav class="f-col"><h4>Contact</h4><a href="contact.html">Contact us</a><a href="contact.html#enquiry">Enquire</a><a href="find-an-agent.html">Find an agent</a><a href="living-in-australia.html">Living in Australia</a><a href="#">My SCEI-HE</a></nav>
+      </div>
+    </div>
+    <div class="f-bottom">
+      <div class="f-legal"><a href="#">Privacy</a><a href="esos.html">ESOS &amp; tuition protection</a><a href="#">Accessibility</a><a href="#">Complaints &amp; appeals</a><a href="#">Staff</a><a href="#">Sitemap</a></div>
+      <div class="f-meta"><p>TEQSA Provider Number PRV14066 | CRICOS Provider Code 03739K | ABN Number 79 605 294 997</p><p>© 2026 Southern Cross Education Institute – Higher Education. All rights reserved.</p></div>
+    </div>
+  </div>
+</footer>
+
+<script src="js/site.js?v=202612221600"></script>
+<script src="js/courses.js?v=202612221600"></script>
+<script src="js/pages.js?v=202612221600"></script>
+<script>
+// Bars run on a shared $250 – $600 scale
+document.getElementById("rg").innerHTML=[["Sydney",450,550],["Melbourne",400,520,1],["Brisbane",350,480],["Perth",320,450],["Adelaide",300,420]].map(([n,a,b,on])=>`<div class="rg${on?" on":""}"><span class="m15">${n}</span><i style="--l:${(a-250)/3.5}%;--r:${(b-a)/3.5}%"></i><span class="m15">$${a} – $${b}</span></div>`).join("");
+</script>
+</body>
+</html>

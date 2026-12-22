@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SCEI-HE — Our campuses (prototype)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css?v=202612221600">
+<link rel="stylesheet" href="css/pages.css?v=202612221600">
+<style>
+.p-hero{padding-bottom:64px;gap:32px}
+.cl{width:480px;flex-shrink:0;border-top:1px solid var(--line)}
+.cl a{display:flex;align-items:center;gap:20px;height:100px;border-bottom:1px solid var(--line)}.cl .num{width:56px;font-weight:300;font-size:58px;line-height:63px;letter-spacing:-1.45px;color:var(--accent)}.cl a:hover .ci{background:var(--tint)}
+.cc{padding:8px}.cc .ph{position:relative;height:230px;border-radius:6px;overflow:hidden}.cc .ph img{width:100%;height:100%;object-fit:cover}.cc .ph span{position:absolute;left:10px;top:10px;padding:5px 12px;background:#fff;border-radius:999px;font-weight:500;font-size:14px;line-height:20px;color:var(--primary)}
+.cc .bd{padding:20px 16px 16px;display:flex;flex-direction:column;gap:12px;flex:1}
+</style>
+</head>
+<body>
+<!-- Header -->
+<header>
+  <div class="utility">
+    <div class="wrap">
+      <div class="left">
+        <a class="item" href="tel:0396024110"><img src="assets/util-phone.svg" width="16" height="16" alt="">(03) 9602 4110</a>
+        <a class="item" href="mailto:enrol@scei-he.edu.au"><img src="assets/util-mail.svg" width="16" height="16" alt="">enrol@scei-he.edu.au</a>
+        <span class="item"><img src="assets/util-clock.svg" width="16" height="16" alt="">Mon - Fri : 08.00-17.00</span>
+      </div>
+      <div class="right">
+        <a href="find-an-agent.html">International Agents</a>
+        <a href="#">My SCEI-HE <img src="assets/icon-ext.svg" width="12" height="12" alt=""></a>
+        <a href="#">Staff logins <img src="assets/icon-ext.svg" width="12" height="12" alt=""></a>
+      </div>
+    </div>
+  </div>
+</header>
+<div class="mainbar">
+  <div class="wrap">
+    <a class="logo" href="index.html" aria-label="SCEI-HE home"><img src="assets/logo.svg" alt="SCEI Higher Education"></a>
+    <nav class="menu" aria-label="Main">
+      <button type="button" aria-expanded="false" aria-controls="mm-courses">Courses <img src="assets/icon-chev-nav.svg" width="14" height="14" alt=""></button>
+      <button type="button" aria-expanded="false" aria-controls="mm-apply">Apply &amp; Fees <img src="assets/icon-chev-nav.svg" width="14" height="14" alt=""></button>
+      <button type="button" aria-expanded="false" aria-controls="mm-intl">International <img src="assets/icon-chev-nav.svg" width="14" height="14" alt=""></button>
+      <button type="button" aria-expanded="false" aria-controls="mm-students">Students <img src="assets/icon-chev-nav.svg" width="14" height="14" alt=""></button>
+      <button type="button" aria-expanded="false" aria-controls="mm-about" aria-current="page">About <img src="assets/icon-chev-nav.svg" width="14" height="14" alt=""></button>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="actions">
+      <a class="icon-btn" aria-label="Search" href="search.html"><img src="assets/icon-search-nav.svg" width="18" height="18" alt=""></a>
+      <a class="btn btn-outline" href="contact.html#enquiry">Enquire</a>
+      <a class="btn btn-teal btn-lg" href="how-to-apply.html">Apply now</a>
+    </div>
+  </div>
+
+  <!-- Mega menu: Courses -->
+  <div class="mega" id="mm-courses">
+    <div class="mega-body">
+      <div class="mega-intro">
+        <p class="eyebrow">Courses</p>
+        <h2>Explore our <span class="serif">courses</span></h2>
+        <p>Prepare for a career in early childhood and teaching or human and community services, or build your English for degree study.</p>
+        <div class="mega-quick pt">
+          <a href="courses.html"><img src="assets/mm-grid-a.svg" width="16" height="16" alt=""><span>Courses overview</span><img class="arr" src="assets/mm-arrow-a.svg" width="14" height="14" alt=""></a>
+          <a href="courses.html#finder"><img src="assets/mm-search.svg" width="16" height="16" alt=""><span>Course finder (all courses)</span><img class="arr" src="assets/mm-arrow-a.svg" width="14" height="14" alt=""></a>
+        </div>
+      </div>
+      <div class="mega-rule"></div>
+      <div class="mega-cols">
+        <div class="mega-col by-area">
+          <div class="mega-col-head"><span class="mega-ic"><img src="assets/mm-cap.svg" width="16" height="16" alt=""></span><span>Education Services<small>3 courses</small></span></div>
+          <a class="mega-link" href="course-details.html"><span>Bachelor of Early Childhood Education (3 Years)<small>Bachelor · AQF 7</small></span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="courses.html#finder"><span>Graduate Diploma in Early Childhood Education<small>Graduate Diploma · AQF 8</small></span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="courses.html#finder"><span>Master of Teaching (Early Childhood and Primary)<small>Master · AQF 9</small></span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-all" href="courses.html"><span>View all Education Services</span><img src="assets/mm-arrow-a.svg" width="14" height="14" alt=""></a>
+        </div>
+        <div class="mega-col by-area">
+          <div class="mega-col-head"><span class="mega-ic"><img src="assets/mm-heart-a.svg" width="16" height="16" alt=""></span><span>Human Welfare Services<small>2 courses</small></span></div>
+          <a class="mega-link" href="courses.html#finder"><span>Bachelor of Human and Community Services<small>Bachelor · AQF 7</small></span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="courses.html#finder"><span>Master of Social Work (Qualifying)<small>Master · AQF 9</small></span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-all" href="courses.html"><span>View all Human Welfare Services</span><img src="assets/mm-arrow-a.svg" width="14" height="14" alt=""></a>
+        </div>
+        <div class="mega-col by-area">
+          <div class="mega-col-head"><span class="mega-ic"><img src="assets/mm-globe-a.svg" width="16" height="16" alt=""></span><span>ELICOS<small>1 course</small></span></div>
+          <a class="mega-link" href="courses.html"><span>English for Academic Purposes<small>English language</small></span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-all" href="courses.html"><span>View all ELICOS</span><img src="assets/mm-arrow-a.svg" width="14" height="14" alt=""></a>
+        </div>
+      </div>
+      <div class="mega-feature tall">
+        <div class="ph"><img class="crop" src="assets/mm-courses.png" alt="Group of smiling students"></div>
+        <div class="txt"><h3>Not sure where to start?</h3><p>Filter by study area, level, campus and intake to find your match.</p><a class="btn btn-white" href="courses.html#finder">Course finder (all courses)</a></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mega menu: Apply & Fees -->
+  <div class="mega" id="mm-apply">
+    <div class="mega-body">
+      <div class="mega-intro">
+        <p class="eyebrow">Apply &amp; Fees</p>
+        <h2>Apply <span class="serif">&amp; fees</span></h2>
+        <div class="mega-quick boxed"><a href="how-to-apply.html"><img src="assets/mm-grid.svg" width="16" height="16" alt=""><span>Apply &amp; Fees overview</span><img class="arr" src="assets/mm-arrow.svg" width="14" height="14" alt=""></a></div>
+      </div>
+      <div class="mega-rule"></div>
+      <div class="mega-cols">
+        <div class="mega-col">
+          <div class="mega-col-head"><span class="mega-ic"><img src="assets/mm-pen.svg" width="16" height="16" alt=""></span>Apply</div>
+          <a class="mega-link" href="how-to-apply.html"><span>How to apply</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="key-dates.html"><span>Intakes &amp; key dates</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="pathways.html"><span>Pathways</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="credit.html"><span>Credit for prior study</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+        </div>
+        <div class="mega-col">
+          <div class="mega-col-head"><span class="mega-ic"><img src="assets/mm-card.svg" width="16" height="16" alt=""></span>Fees</div>
+          <a class="mega-link" href="fees.html"><span>Fees &amp; FEE-HELP</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="fees.html"><span>Domestic fees</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="fees.html?student=international"><span>International fees</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+        </div>
+        <div class="mega-col">
+          <div class="mega-col-head"><span class="mega-ic"><img src="assets/mm-msg.svg" width="16" height="16" alt=""></span>Next steps</div>
+          <a class="mega-link" href="contact.html#enquiry"><span>Enquire</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="contact.html"><span>Contact us</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+        </div>
+      </div>
+      <div class="mega-feature">
+        <div class="ph"><img src="assets/enrol-intl.png" alt="Students working together"></div>
+        <div class="txt"><h3>Ready to apply?</h3><p>Start your application for the next intake.</p><a class="btn btn-white" href="how-to-apply.html">Apply now</a></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mega menu: International -->
+  <div class="mega" id="mm-intl">
+    <div class="mega-body">
+      <div class="mega-intro">
+        <p class="eyebrow">International</p>
+        <h2>International <span class="serif block">students</span></h2>
+        <div class="mega-quick boxed"><a href="living-in-australia.html"><img src="assets/mm-grid.svg" width="16" height="16" alt=""><span>International overview</span><img class="arr" src="assets/mm-arrow.svg" width="14" height="14" alt=""></a></div>
+      </div>
+      <div class="mega-rule"></div>
+      <div class="mega-cols">
+        <div class="mega-col">
+          <div class="mega-col-head"><span class="mega-ic"><img src="assets/mm-globe.svg" width="16" height="16" alt=""></span>Study in Australia</div>
+          <a class="mega-link" href="living-in-australia.html"><span>Living in Australia</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="index.html#courses"><span>International courses</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="fees.html?student=international"><span>International fees</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+        </div>
+        <div class="mega-col">
+          <div class="mega-col-head"><span class="mega-ic"><img src="assets/mm-users.svg" width="16" height="16" alt=""></span>Support</div>
+          <a class="mega-link" href="find-an-agent.html"><span>Find an agent</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="esos.html"><span>ESOS framework</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="student-support.html"><span>Student support</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+        </div>
+      </div>
+      <div class="mega-feature">
+        <div class="ph"><img src="assets/area-elicos.png" alt="Smiling student in a classroom"></div>
+        <div class="txt"><h3>CRICOS 03739K</h3><p>Our courses are registered for international students.</p><a class="btn btn-white" href="how-to-apply.html?student=international">Explore</a></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mega menu: Students -->
+  <div class="mega" id="mm-students">
+    <div class="mega-body">
+      <div class="mega-intro">
+        <p class="eyebrow">Students</p>
+        <h2>For <span class="serif">students</span></h2>
+        <div class="mega-quick boxed"><a href="student-support.html"><img src="assets/mm-grid.svg" width="16" height="16" alt=""><span>Students overview</span><img class="arr" src="assets/mm-arrow.svg" width="14" height="14" alt=""></a></div>
+      </div>
+      <div class="mega-rule"></div>
+      <div class="mega-cols">
+        <div class="mega-col">
+          <div class="mega-col-head"><span class="mega-ic"><img src="assets/mm-heart.svg" width="16" height="16" alt=""></span>Support</div>
+          <a class="mega-link" href="student-support.html"><span>Student support</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="professional-practice.html"><span>Professional practice</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="#"><span>Safety (SASH)</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+        </div>
+        <div class="mega-col">
+          <div class="mega-col-head"><span class="mega-ic"><img src="assets/mm-book.svg" width="16" height="16" alt=""></span>Policies</div>
+          <a class="mega-link" href="policies.html"><span>Policies &amp; forms</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="student-support.html#policies"><span>Rights &amp; responsibilities</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="#"><span>Complaints &amp; appeals</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+        </div>
+      </div>
+      <div class="mega-feature">
+        <div class="ph"><img src="assets/area-welfare.png" alt="Student holding books"></div>
+        <div class="txt"><h3>My SCEI-HE</h3><p>Log in to the student portal.</p><a class="btn btn-white" href="#">Log in to My SCEI-HE</a></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mega menu: About -->
+  <div class="mega" id="mm-about">
+    <div class="mega-body">
+      <div class="mega-intro">
+        <p class="eyebrow">About</p>
+        <h2>About <span class="serif block">SCEI-HE</span></h2>
+        <div class="mega-quick boxed"><a href="about.html"><img src="assets/mm-grid.svg" width="16" height="16" alt=""><span>About overview</span><img class="arr" src="assets/mm-arrow.svg" width="14" height="14" alt=""></a></div>
+      </div>
+      <div class="mega-rule"></div>
+      <div class="mega-cols">
+        <div class="mega-col">
+          <div class="mega-col-head"><span class="mega-ic"><img src="assets/mm-users.svg" width="16" height="16" alt=""></span>Who we are</div>
+          <a class="mega-link" href="about.html"><span>About SCEI-HE</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="campuses.html"><span>Our campuses</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="governance.html"><span>Governance &amp; management</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+        </div>
+        <div class="mega-col">
+          <div class="mega-col-head"><span class="mega-ic"><img src="assets/mm-shield.svg" width="16" height="16" alt=""></span>Trust &amp; compliance</div>
+          <a class="mega-link" href="about.html#accreditation"><span>Accreditation &amp; registration</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="financial-standing.html"><span>Financial standing</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="enrolment-history.html"><span>Enrolment history</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+          <a class="mega-link" href="#"><span>Records verification</span><img class="chev" src="assets/mm-chevr.svg" width="16" height="16" alt=""></a>
+        </div>
+      </div>
+      <div class="mega-feature">
+        <div class="ph"><img src="assets/mm-about.png" alt="SCEI-HE campus"></div>
+        <div class="txt"><h3>TEQSA PRV14066</h3><p>Nationally recognised, quality assured higher education provider.</p><a class="btn btn-white" href="about.html">Explore</a></div>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="scrim" id="scrim"></div>
+
+<main>
+<section class="wrap p-hero">
+<nav class="crumb" aria-label="Breadcrumb"><a href="index.html">Home</a><svg class="i" width="12" height="12" aria-hidden="true"><use href="assets/icons.svg#chev"/></svg><span>About</span><svg class="i" width="12" height="12" aria-hidden="true"><use href="assets/icons.svg#chev"/></svg><span aria-current="page">Our campuses</span></nav>
+<div class="p-top"><div class="p-copy" style="gap:22px"><h1>Our <span class="serif">campuses</span></h1><p class="b20" style="max-width:560px">Study in the heart of two of Australia’s most liveable cities, with modern campuses close to public transport, shops and cafes.</p></div>
+<nav class="cl" aria-label="Campus locations"><a href="#melbourne"><span class="num">3</span><span class="f1"><span class="t30" style="display:block">Melbourne</span><span class="b14">Victoria · 3 campuses</span></span><span class="ci w" style="width:40px;height:40px;background:#fff;color:var(--primary)"><svg class="i" width="16" height="16" aria-hidden="true"><use href="assets/icons.svg#arrowd"/></svg></span></a><a href="#adelaide"><span class="num">1</span><span class="f1"><span class="t30" style="display:block">Adelaide</span><span class="b14">South Australia · 1 campus</span></span><span class="ci" style="width:40px;height:40px;background:#fff;color:var(--primary)"><svg class="i" width="16" height="16" aria-hidden="true"><use href="assets/icons.svg#arrowd"/></svg></span></a><a href="#gold-coast"><span class="num">1</span><span class="f1"><span class="t30" style="display:block">Gold Coast</span><span class="b14">Queensland</span></span><span class="ci" style="width:40px;height:40px;background:#fff;color:var(--primary)"><svg class="i" width="16" height="16" aria-hidden="true"><use href="assets/icons.svg#arrowd"/></svg></span></a></nav></div>
+</section>
+<section class="wrap col g16" id="melbourne" style="padding-top:64px;padding-bottom:80px">
+<div class="row g16"><img src="assets/city-melbourne.png" alt="Melbourne city skyline over the Yarra River" style="width:720px;height:480px;object-fit:cover;border-radius:8px;flex-shrink:1;min-width:0"><div class="bx t p40 g18" style="width:544px;flex-shrink:0;justify-content:center"><p class="eyebrow">Victoria</p><h2 class="h1">Melbourne, <span class="serif">Victoria</span></h2><p class="b16 xx">The Victorian education system is a leader in learning, offering dynamic learning environments and innovative teaching practices that lay the foundation for students to pursue their dreams at one of Melbourne’s world-ranking tertiary institutions.</p><p class="b16">For seven years in a row, Melbourne was named the World’s Most Liveable City, in areas such as general quality of life, culture, arts, healthcare, education systems and much more.</p></div></div>
+<div class="bx w g14" style="padding:28px 32px"><p class="eyebrow soft">Campus facilities</p><div class="fac" style="display:grid;grid-template-columns:repeat(6,1fr);gap:12px"><div class="row ac g10 g r6" style="padding:12px 14px 12px 12px"><span class="ci" style="width:36px;height:36px;background:#fff"><svg class="i" width="18" height="18" aria-hidden="true"><use href="assets/icons.svg#monitor"/></svg></span><span class="m14">Simulation rooms</span></div><div class="row ac g10 g r6" style="padding:12px 14px 12px 12px"><span class="ci" style="width:36px;height:36px;background:#fff"><svg class="i" width="18" height="18" aria-hidden="true"><use href="assets/icons.svg#utensils"/></svg></span><span class="m14">Meal areas</span></div><div class="row ac g10 g r6" style="padding:12px 14px 12px 12px"><span class="ci" style="width:36px;height:36px;background:#fff"><svg class="i" width="18" height="18" aria-hidden="true"><use href="assets/icons.svg#book"/></svg></span><span class="m14">Library</span></div><div class="row ac g10 g r6" style="padding:12px 14px 12px 12px"><span class="ci" style="width:36px;height:36px;background:#fff"><svg class="i" width="18" height="18" aria-hidden="true"><use href="assets/icons.svg#laptop"/></svg></span><span class="m14">Computer labs</span></div><div class="row ac g10 g r6" style="padding:12px 14px 12px 12px"><span class="ci" style="width:36px;height:36px;background:#fff"><svg class="i" width="18" height="18" aria-hidden="true"><use href="assets/icons.svg#board"/></svg></span><span class="m14">Classrooms</span></div><div class="row ac g10 g r6" style="padding:12px 14px 12px 12px"><span class="ci" style="width:36px;height:36px;background:#fff"><svg class="i" width="18" height="18" aria-hidden="true"><use href="assets/icons.svg#wifi"/></svg></span><span class="m14">Wi-Fi</span></div></div></div>
+</section>
+<section class="pad wrap">
+<div class="sec-head"><h2 class="h1">Our Melbourne <span class="serif">campuses</span></h2><p class="lede">Three campuses in North Melbourne, all close to the CBD and public transport.</p></div>
+<div class="c3 mt48" style="gap:24px">
+<article class="bx w cc f1"><div class="ph"><img src="assets/campus-530-victoria.png" alt="530 Victoria Street campus"><span>Main campus</span></div><div class="bd"><p class="row ac g8 eyebrow"><svg class="i" width="14" height="14" aria-hidden="true"><use href="assets/icons.svg#pin"/></svg>Melbourne</p><h3 class="t30">530 Victoria Street</h3><p class="b14">Our main campus is at the intersection of King Street and Errol Street, very close to Melbourne CBD.</p><p class="row g8 b13 g r6 xx" style="padding:10px 12px"><svg class="i" width="16" height="16" aria-hidden="true"><use href="assets/icons.svg#door"/></svg>15 training rooms · 1 computer lab · 1 quiet study room</p><i class="sp"></i><div class="row g20 ln" style="padding-top:12px"><a class="lk sm" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=530+Victoria+Street+North+Melbourne+VIC+3051"><svg class="i" width="15" height="15" aria-hidden="true"><use href="assets/icons.svg#nav"/></svg>Get directions</a><a class="lk sm" target="_blank" href="assets/campus-530-victoria.png"><svg class="i" width="15" height="15" aria-hidden="true"><use href="assets/icons.svg#image"/></svg>View photo</a></div></div></article>
+<article class="bx w cc f1"><div class="ph"><img src="assets/campus-41-boundary.png" alt="41 Boundary Road campus"></div><div class="bd"><p class="row ac g8 eyebrow"><svg class="i" width="14" height="14" aria-hidden="true"><use href="assets/icons.svg#pin"/></svg>Melbourne</p><h3 class="t30">41 Boundary Road</h3><p class="b14">Our second campus is a 25-minute walk from the main campus, also in North Melbourne, with break rooms and study spaces.</p><p class="row g8 b13 g r6 xx" style="padding:10px 12px"><svg class="i" width="16" height="16" aria-hidden="true"><use href="assets/icons.svg#door"/></svg>9 training rooms · 1 simulation room</p><i class="sp"></i><div class="row g20 ln" style="padding-top:12px"><a class="lk sm" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=41+Boundary+Road+North+Melbourne+VIC+3051"><svg class="i" width="15" height="15" aria-hidden="true"><use href="assets/icons.svg#nav"/></svg>Get directions</a><a class="lk sm" target="_blank" href="assets/campus-41-boundary.png"><svg class="i" width="15" height="15" aria-hidden="true"><use href="assets/icons.svg#image"/></svg>View photo</a></div></div></article>
+<article class="bx w cc f1"><div class="ph"><img src="assets/campus-155-boundary.png" alt="155 Boundary Road campus"></div><div class="bd"><p class="row ac g8 eyebrow"><svg class="i" width="14" height="14" aria-hidden="true"><use href="assets/icons.svg#pin"/></svg>Melbourne</p><h3 class="t30">155 Boundary Road</h3><p class="b14">Our third campus is ten minutes’ drive from Melbourne CBD. Trams run regularly to Racecourse Road, a short walk from the campus.</p><p class="row g8 b13 g r6 xx" style="padding:10px 12px"><svg class="i" width="16" height="16" aria-hidden="true"><use href="assets/icons.svg#door"/></svg>11 training rooms · 2 simulation rooms</p><i class="sp"></i><div class="row g20 ln" style="padding-top:12px"><a class="lk sm" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=155+Boundary+Road+North+Melbourne+VIC+3051"><svg class="i" width="15" height="15" aria-hidden="true"><use href="assets/icons.svg#nav"/></svg>Get directions</a><a class="lk sm" target="_blank" href="assets/campus-155-boundary.png"><svg class="i" width="15" height="15" aria-hidden="true"><use href="assets/icons.svg#image"/></svg>View photo</a></div></div></article>
+</div></section>
+<section class="pad wrap row g16" id="adelaide">
+<div class="bx t p40 g18 f1" style="justify-content:center"><p class="eyebrow">South Australia</p><h2 class="h1">Adelaide, <span class="serif">South Australia</span></h2><p class="b16 xx">Adelaide is one of the most ideal places to live and study in Australia. It is affordable, friendly and accessible, and is rated as one of the world’s most liveable cities.</p><p class="b16">With over 500 occupations available for international graduates, Adelaide is a great place in Australia to gain valuable post-study work experience.</p></div>
+<div class="col" style="width:520px">
+<article class="bx w cc f1"><div class="ph"><img src="assets/campus-adelaide.png" alt="14–16 Grote Street campus"><span>CBD campus</span></div><div class="bd"><p class="row ac g8 eyebrow"><svg class="i" width="14" height="14" aria-hidden="true"><use href="assets/icons.svg#pin"/></svg>Adelaide</p><h3 class="t30">14–16 Grote Street</h3><p class="b14">A vibrant multi-level campus at the edge of the Central Business District, close to shops, cafes and cultural attractions. Buses stop right at the front door every ten minutes.</p><p class="row g8 b13 g r6 xx" style="padding:10px 12px"><svg class="i" width="16" height="16" aria-hidden="true"><use href="assets/icons.svg#door"/></svg>Bus stop at the front door · Edge of the CBD</p><i class="sp"></i><div class="row g20 ln" style="padding-top:12px"><a class="lk sm" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=14-16+Grote+Street+Adelaide+SA+5000"><svg class="i" width="15" height="15" aria-hidden="true"><use href="assets/icons.svg#nav"/></svg>Get directions</a><a class="lk sm" target="_blank" href="assets/campus-adelaide.png"><svg class="i" width="15" height="15" aria-hidden="true"><use href="assets/icons.svg#image"/></svg>View photo</a></div></div></article>
+</div></section>
+<section class="wrap" id="gold-coast" style="padding-top:80px;padding-bottom:40px"><div class="bx n p48 g64" style="flex-direction:row;align-items:center"><div class="col g16" style="flex:0 1 900px"><span class="pill start" style="background:var(--aqua);color:var(--primary)"><svg class="i" style="color:inherit" width="14" height="14" aria-hidden="true"><use href="assets/icons.svg#clock"/></svg>Pending approval</span><h2 class="h1">Gold Coast, <span class="serif">Queensland</span></h2><p class="b16">The Gold Coast is one of Australia’s most popular study destinations, with high educational standards, great university facilities, a multicultural community and a relaxed lifestyle, with hot summers and mild winters. A Gold Coast campus is pending approval.</p></div><a class="btn btn-white btn-lg" style="margin-left:auto" href="contact.html#enquiry">Enquire about Gold Coast</a></div></section>
+<div style="margin-top:-40px">
+<section class="pad wrap" id="contact">
+  <div class="cta">
+    <div class="msg">
+      <p class="eyebrow">Get in touch</p>
+      <h2 class="h1 light">Not sure where <span class="serif">to start?</span></h2>
+      <p>Talk to our enrolment team. We’ll help you choose a course, check your pathway and find an intake that suits you.</p>
+      <div class="btns"><a class="btn btn-white btn-lg" href="contact.html#enquiry">Make an enquiry</a><a class="btn btn-outline-light" href="key-dates.html">See key dates</a></div>
+    </div>
+    <div class="contact">
+      <a href="tel:0396024110"><span class="ic"><img src="assets/cta-phone.svg" width="20" height="20" alt=""></span><span><small>Call us</small><span>(03) 9602 4110</span></span></a>
+      <a href="mailto:enrol@scei-he.edu.au"><span class="ic"><img src="assets/cta-mail.svg" width="20" height="20" alt=""></span><span><small>Email</small><span>enrol@scei-he.edu.au</span></span></a>
+      <div class="ci"><span class="ic"><img src="assets/cta-clock.svg" width="20" height="20" alt=""></span><span><small>Office hours</small><span>Mon - Fri : 08.00-17.00</span></span></div>
+    </div>
+  </div>
+</section>
+</div>
+</main>
+
+<div class="stripe" aria-hidden="true"><div class="ticker" data-clone></div></div>
+
+<footer>
+  <div class="wrap">
+    <div class="f-top">
+      <div class="f-brand">
+        <img src="assets/logo-sche-dark.svg" alt="SCEI Higher Education" style="width:199.758px;height:64px">
+        <p>SCEI-HE acknowledges the Traditional Custodians of the lands on which we live, work and learn, and pays respect to Elders past and present.</p>
+        <div><p class="eyebrow" style="color:rgba(255,255,255,.55);font-size:12px;line-height:16px">Our partner</p><img src="assets/logo-scei-dark.svg" alt="SCEI" style="width:128.451px;height:48px;margin-top:10px"></div>
+      </div>
+      <div class="f-cols">
+        <nav class="f-col"><h4>Courses</h4><a href="courses.html#finder">Course finder</a><a href="courses.html#areas">Education Services</a><a href="courses.html#areas">Human Welfare Services</a></nav>
+        <nav class="f-col"><h4>Apply &amp; Fees</h4><a href="how-to-apply.html">How to apply</a><a href="fees.html">Fees &amp; FEE-HELP</a><a href="key-dates.html">Intakes &amp; key dates</a><a href="pathways.html">Pathways</a><a href="credit.html">Credit for prior study</a><a href="#">Student Handbook</a></nav>
+        <nav class="f-col"><h4>Students</h4><a href="student-support.html">Student support</a><a href="professional-practice.html">Professional practice</a><a href="policies.html">Policies &amp; forms</a><a href="student-support.html#policies">Rights &amp; responsibilities</a><a href="#">Safety (SASH)</a><a href="#">Complaints &amp; appeals</a></nav>
+        <nav class="f-col"><h4>About</h4><a href="about.html">About SCEI-HE</a><a href="campuses.html">Our campuses</a><a href="governance.html">Governance &amp; management</a><a href="about.html#accreditation">Accreditation &amp; registration</a><a href="financial-standing.html">Financial standing</a><a href="enrolment-history.html">Enrolment history</a><a href="#">Records verification</a></nav>
+        <nav class="f-col"><h4>Contact</h4><a href="contact.html">Contact us</a><a href="contact.html#enquiry">Enquire</a><a href="find-an-agent.html">Find an agent</a><a href="living-in-australia.html">Living in Australia</a><a href="#">My SCEI-HE</a></nav>
+      </div>
+    </div>
+    <div class="f-bottom">
+      <div class="f-legal"><a href="#">Privacy</a><a href="esos.html">ESOS &amp; tuition protection</a><a href="#">Accessibility</a><a href="#">Complaints &amp; appeals</a><a href="#">Staff</a><a href="#">Sitemap</a></div>
+      <div class="f-meta"><p>TEQSA Provider Number PRV14066 | CRICOS Provider Code 03739K | ABN Number 79 605 294 997</p><p>© 2026 Southern Cross Education Institute – Higher Education. All rights reserved.</p></div>
+    </div>
+  </div>
+</footer>
+
+<script src="js/site.js?v=202612221600"></script>
+<script src="js/courses.js?v=202612221600"></script>
+<script src="js/pages.js?v=202612221600"></script>
+</body>
+</html>
