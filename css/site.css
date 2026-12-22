@@ -46,10 +46,9 @@ section.pad{padding-top:80px;padding-bottom:80px}
 .mainbar .wrap{height:84px;display:flex;justify-content:space-between;align-items:center}
 .logo img{width:150.5px;height:47.4px}
 .menu{display:flex;gap:4px}
-.menu>a,.menu>button{display:flex;align-items:center;gap:4px;padding:10px 14px;border-radius:6px;font-weight:500;font-size:15px;line-height:20px;color:var(--text);border-bottom:2px solid transparent}
-.menu>a:hover,.menu>button:hover{background:var(--tint)}
+.menu>a,.menu>button{display:flex;align-items:center;gap:4px;padding:10px 14px;font-weight:500;font-size:15px;line-height:20px;color:var(--text);border-bottom:2px solid transparent;transition:color .15s,border-color .15s}
+.menu>a:hover,.menu>button:hover,.menu>a[aria-current="page"],.menu>button[aria-expanded="true"]{color:var(--accent);border-bottom-color:var(--accent)}
 .menu>button img{transition:transform .2s}
-.menu>button[aria-expanded="true"]{color:var(--accent);border-bottom-color:var(--accent);border-radius:0;background:none}
 .menu>button[aria-expanded="true"] img{transform:rotate(180deg)}
 
 /* Mega menu */
